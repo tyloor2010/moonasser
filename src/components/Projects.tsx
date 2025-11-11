@@ -1,28 +1,55 @@
 import { ExternalLink } from "lucide-react";
 import { Card } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
+import truthlessTavern from "@/assets/projects/truthless-tavern.jpg";
+import logoDesign from "@/assets/projects/logo-design.jpg";
+import character3d from "@/assets/projects/3d-character.jpg";
+import aiProject from "@/assets/projects/ai-project.jpg";
+import animationWork from "@/assets/projects/animation-work.jpg";
+import marketing from "@/assets/projects/marketing.jpg";
 
 const Projects = () => {
   const projects = [
     {
       title: "Truthless Tavern",
-      description: "Dark comedy YouTube channel with neon-drenched storytelling",
-      image: "https://mir-s3-cdn-cf.behance.net/project_modules/max_1200/cf44a3215088743.67447f2d80b1c.jpg",
-      tags: ["Animation", "Content Creation", "Voice Over"],
+      description: "Dark comedy YouTube channel with neon-drenched storytelling and character animations",
+      image: truthlessTavern,
+      tags: ["Animation", "Content Creation", "Voice Over", "Branding"],
       link: "https://www.youtube.com/@TruthlessTavern",
     },
     {
-      title: "Brand Logos",
-      description: "Professional logo design services for modern brands",
-      image: "https://mir-s3-cdn-cf.behance.net/project_modules/max_1200/0e2f57215088743.67447f2d7fe1f.jpg",
-      tags: ["Graphic Design", "Branding"],
+      title: "3D Character Design",
+      description: "Cyberpunk-inspired 3D character modeling with detailed textures and lighting",
+      image: character3d,
+      tags: ["3D Modeling", "Character Design", "Rendering"],
       link: "https://www.behance.net/youssefsalama14",
     },
     {
-      title: "3D Character Models",
-      description: "Detailed 3D character design and modeling",
-      image: "https://mir-s3-cdn-cf.behance.net/project_modules/max_1200/56f6af215088743.67447f2d80511.jpg",
-      tags: ["3D Modeling", "Animation"],
+      title: "AI Engineering Projects",
+      description: "Neural networks, blockchain development, and intelligent system architecture",
+      image: aiProject,
+      tags: ["AI Engineering", "Blockchain", "Machine Learning"],
+      link: "https://www.behance.net/youssefsalama14",
+    },
+    {
+      title: "Animation Sequences",
+      description: "Character animation and motion design for storytelling and content",
+      image: animationWork,
+      tags: ["Animation", "Motion Design", "Storyboarding"],
+      link: "https://www.behance.net/youssefsalama14",
+    },
+    {
+      title: "Brand Logo Design",
+      description: "Modern logo design and brand identity systems for tech and gaming",
+      image: logoDesign,
+      tags: ["Graphic Design", "Branding", "Logo Design"],
+      link: "https://www.behance.net/youssefsalama14",
+    },
+    {
+      title: "Marketing & Content",
+      description: "Digital marketing graphics and social media content creation",
+      image: marketing,
+      tags: ["Marketing", "Content Creation", "Social Media"],
       link: "https://www.behance.net/youssefsalama14",
     },
   ];
