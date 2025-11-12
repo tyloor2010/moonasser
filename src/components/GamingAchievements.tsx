@@ -1,6 +1,7 @@
 import { Trophy, Target, Zap, Award, Gamepad2, Medal } from "lucide-react";
 import { Card } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
+import TrophyCase from "@/components/TrophyCase";
 
 const GamingAchievements = () => {
   const stats = [
@@ -162,6 +163,11 @@ const GamingAchievements = () => {
               </Card>
             ))}
           </div>
+        </div>
+
+        {/* Interactive Trophy Case */}
+        <div className="mb-12">
+          <TrophyCase />
         </div>
 
         {/* Performance Highlights */}
