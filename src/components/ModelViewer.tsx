@@ -1,5 +1,5 @@
 import { Canvas } from "@react-three/fiber";
-import { OrbitControls, Environment, PerspectiveCamera, Float } from "@react-three/drei";
+import { OrbitControls, PerspectiveCamera, Float } from "@react-three/drei";
 import { useState } from "react";
 import { Card } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
@@ -159,9 +159,6 @@ const ModelViewer = () => {
               <directionalLight position={[5, 5, 5]} intensity={1} color="#00ffff" />
               <directionalLight position={[-5, -5, -5]} intensity={0.5} color="#ff00ff" />
               <pointLight position={[0, 0, 5]} intensity={1} color="#00ffff" />
-              
-              {/* Environment */}
-              <Environment preset="night" />
               
               {/* Active Model */}
               <ActiveModelComponent />
