@@ -1,4 +1,4 @@
-import { Mail, Youtube, Facebook, Instagram } from "lucide-react";
+import { Mail, Youtube, Facebook } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
 
@@ -13,14 +13,8 @@ const Contact = () => {
     {
       icon: <Facebook className="w-6 h-6" />,
       label: "Facebook",
-      href: "#",
+      href: "https://www.facebook.com/profile.php?id=61583477663702",
       color: "hover:text-blue-500",
-    },
-    {
-      icon: <Instagram className="w-6 h-6" />,
-      label: "Instagram",
-      href: "#",
-      color: "hover:text-pink-500",
     },
   ];
 

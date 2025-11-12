@@ -1,4 +1,4 @@
-import { Code, Mic, Palette, Box, Film, Sparkles, TrendingUp, Cpu } from "lucide-react";
+import { Code, Mic, Palette, Box, Film, Sparkles, TrendingUp, Cpu, Gamepad2, TrendingUpDown, FileText } from "lucide-react";
 import { Card } from "@/components/ui/card";
 
 const Skills = () => {
@@ -7,6 +7,26 @@ const Skills = () => {
       icon: <Cpu className="w-8 h-8" />,
       title: "AI Engineering",
       description: "Building intelligent systems and blockchain solutions for the future",
+    },
+    {
+      icon: <TrendingUpDown className="w-8 h-8" />,
+      title: "Crypto Trading & Analysis",
+      description: "Cryptocurrency trading and market analysis expertise",
+    },
+    {
+      icon: <Gamepad2 className="w-8 h-8" />,
+      title: "EA Sports Player",
+      description: "Professional gaming and competitive esports",
+    },
+    {
+      icon: <Code className="w-8 h-8" />,
+      title: "Gaming Development",
+      description: "Creating immersive gaming experiences and mechanics",
+    },
+    {
+      icon: <FileText className="w-8 h-8" />,
+      title: "SEO Writing",
+      description: "Optimized content writing for search engines and engagement",
     },
     {
       icon: <Mic className="w-8 h-8" />,
@@ -32,11 +52,6 @@ const Skills = () => {
       icon: <Box className="w-8 h-8" />,
       title: "3D Modeling",
       description: "Creating immersive 3D assets and environments",
-    },
-    {
-      icon: <Code className="w-8 h-8" />,
-      title: "Programming",
-      description: "Full-stack development and technical solutions",
     },
     {
       icon: <Film className="w-8 h-8" />,
