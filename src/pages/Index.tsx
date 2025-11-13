@@ -5,6 +5,7 @@ import Projects from "@/components/Projects";
 import ModelViewer from "@/components/ModelViewer";
 import CryptoDashboard from "@/components/CryptoDashboard";
 import GamingAchievements from "@/components/GamingAchievements";
+import Testimonials from "@/components/Testimonials";
 import Blog from "@/components/Blog";
 import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
@@ -19,6 +20,7 @@ const Index = () => {
       <ModelViewer />
       <CryptoDashboard />
       <GamingAchievements />
+      <Testimonials />
       <Blog />
       <Contact />
       <Footer />
