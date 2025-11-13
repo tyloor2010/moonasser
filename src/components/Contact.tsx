@@ -1,4 +1,4 @@
-import { Mail, Youtube, Facebook } from "lucide-react";
+import { Mail, Youtube, Facebook, MessageCircle, Phone } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
 
@@ -32,17 +32,35 @@ const Contact = () => {
 
         <div className="max-w-2xl mx-auto">
           <Card className="p-8 bg-card border-border">
-            <div className="text-center mb-8">
-              <div className="inline-flex items-center justify-center w-16 h-16 bg-primary/10 rounded-full mb-4">
-                <Mail className="w-8 h-8 text-primary" />
+            <div className="grid md:grid-cols-2 gap-8 mb-8">
+              <div className="text-center">
+                <div className="inline-flex items-center justify-center w-16 h-16 bg-primary/10 rounded-full mb-4">
+                  <Mail className="w-8 h-8 text-primary" />
+                </div>
+                <h3 className="text-xl font-bold mb-2">Email Me</h3>
+                <a
+                  href="mailto:truthlesstavernoffical@gmail.com"
+                  className="text-sm text-primary hover:text-primary/80 transition-colors break-all"
+                >
+                  truthlesstavernoffical@gmail.com
+                </a>
               </div>
-              <h3 className="text-2xl font-bold mb-2">Email Me</h3>
-              <a
-                href="mailto:truthlesstavernoffical@gmail.com"
-                className="text-lg text-primary hover:text-primary/80 transition-colors"
-              >
-                truthlesstavernoffical@gmail.com
-              </a>
+
+              <div className="text-center">
+                <div className="inline-flex items-center justify-center w-16 h-16 bg-secondary/10 rounded-full mb-4">
+                  <MessageCircle className="w-8 h-8 text-secondary" />
+                </div>
+                <h3 className="text-xl font-bold mb-2">WhatsApp</h3>
+                <a
+                  href="https://wa.me/201500640603"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-sm text-secondary hover:text-secondary/80 transition-colors flex items-center justify-center gap-2"
+                >
+                  <Phone className="w-4 h-4" />
+                  +20 1500640603
+                </a>
+              </div>
             </div>
 
             <div className="border-t border-border pt-8">

@@ -70,7 +70,7 @@ const Projects = () => {
           {projects.map((project, index) => (
             <Card
               key={index}
-              className="overflow-hidden bg-card border-border hover:border-primary transition-all duration-300 group"
+              className="overflow-hidden bg-card border-border hover:border-primary transition-all duration-300 group hover:shadow-2xl hover:shadow-primary/20"
             >
               <div className="relative overflow-hidden aspect-video">
                 <img
@@ -78,18 +78,19 @@ const Projects = () => {
                   alt={project.title}
                   className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-background to-transparent opacity-60" />
+                <div className="absolute inset-0 bg-gradient-to-t from-background via-background/50 to-transparent opacity-70 group-hover:opacity-50 transition-opacity" />
+                <div className="absolute inset-0 bg-gradient-to-br from-primary/0 via-primary/0 to-primary/20 opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
               </div>
 
               <div className="p-6">
-                <h3 className="text-2xl font-bold mb-2">{project.title}</h3>
-                <p className="text-muted-foreground mb-4">{project.description}</p>
+                <h3 className="text-2xl font-bold mb-2 group-hover:text-primary transition-colors">{project.title}</h3>
+                <p className="text-muted-foreground mb-4 line-clamp-2">{project.description}</p>
 
                 <div className="flex flex-wrap gap-2 mb-4">
                   {project.tags.map((tag, i) => (
                     <span
                       key={i}
-                      className="text-xs px-3 py-1 bg-primary/10 text-primary rounded-full border border-primary/20"
+                      className="text-xs px-3 py-1 bg-primary/10 text-primary rounded-full border border-primary/20 group-hover:bg-primary/20 group-hover:border-primary/40 transition-all"
                     >
                       {tag}
                     </span>
@@ -98,7 +99,7 @@ const Projects = () => {
 
                 <Button
                   variant="outline"
-                  className="w-full border-primary text-primary hover:bg-primary/10"
+                  className="w-full border-primary text-primary hover:bg-primary hover:text-primary-foreground transition-all"
                   asChild
                 >
                   <a href={project.link} target="_blank" rel="noopener noreferrer">
