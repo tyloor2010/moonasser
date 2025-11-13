@@ -22,7 +22,7 @@ const Navigation = () => {
     { href: "#crypto-dashboard", label: "Crypto" },
     { href: "#gaming-achievements", label: "Gaming" },
     { href: "#testimonials", label: "Testimonials" },
-    { href: "#blog", label: "Blog" },
+    { href: "#faq", label: "FAQ" },
     { href: "#contact", label: "Contact" },
   ];
 
