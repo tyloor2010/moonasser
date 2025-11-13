@@ -21,6 +21,7 @@ const Navigation = () => {
     { href: "#3d-showcase", label: "3D Showcase" },
     { href: "#crypto-dashboard", label: "Crypto" },
     { href: "#gaming-achievements", label: "Gaming" },
+    { href: "#testimonials", label: "Testimonials" },
     { href: "#blog", label: "Blog" },
     { href: "#contact", label: "Contact" },
   ];
