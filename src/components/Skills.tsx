@@ -1,4 +1,4 @@
-import { Code, Mic, Palette, Box, Film, Sparkles, TrendingUp, Cpu, Gamepad2, TrendingUpDown, FileText } from "lucide-react";
+import { Code, Mic, Palette, Box, Film, Sparkles, TrendingUp, Cpu, Gamepad2, TrendingUpDown, FileText, Bug } from "lucide-react";
 import { Card } from "@/components/ui/card";
 import { Progress } from "@/components/ui/progress";
 
@@ -31,6 +31,13 @@ const Skills = () => {
       description: "Creating immersive gaming experiences and mechanics",
       proficiency: 85,
       tools: "Unity, Unreal Engine",
+    },
+    {
+      icon: <Bug className="w-8 h-8" />,
+      title: "Game Testing",
+      description: "Quality assurance and bug detection for gaming experiences",
+      proficiency: 89,
+      tools: "JIRA, TestRail, Bug Tracking",
     },
     {
       icon: <FileText className="w-8 h-8" />,
