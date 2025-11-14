@@ -23,6 +23,7 @@ const Navigation = () => {
     { href: "#gaming-achievements", label: "Gaming" },
     { href: "#timeline", label: "Journey" },
     { href: "#testimonials", label: "Testimonials" },
+    { href: "#pricing", label: "Pricing" },
     { href: "#faq", label: "FAQ" },
     { href: "#contact", label: "Contact" },
   ];
