@@ -1,4 +1,4 @@
-import { Code, Mic, Palette, Box, Film, Sparkles, TrendingUp, Cpu, Gamepad2, TrendingUpDown, FileText, Bug } from "lucide-react";
+import { Code, Mic, Palette, Box, Film, Sparkles, TrendingUp, Cpu, Gamepad2, TrendingUpDown, FileText, Bug, Shield } from "lucide-react";
 import { Card } from "@/components/ui/card";
 import { Progress } from "@/components/ui/progress";
 
@@ -10,6 +10,13 @@ const Skills = () => {
       description: "Building intelligent systems and blockchain solutions for the future",
       proficiency: 95,
       tools: "Solidity, Python, TensorFlow",
+    },
+    {
+      icon: <Shield className="w-8 h-8" />,
+      title: "Ethical Hacking",
+      description: "Cybersecurity expertise in penetration testing and security analysis",
+      proficiency: 92,
+      tools: "Kali Linux, Metasploit, Burp Suite",
     },
     {
       icon: <TrendingUpDown className="w-8 h-8" />,
