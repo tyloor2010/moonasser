@@ -1,4 +1,4 @@
-import { Mail, Youtube, Facebook, MessageCircle, Phone } from "lucide-react";
+import { Mail, Youtube, Facebook, MessageCircle, Phone, Linkedin } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
 
@@ -15,6 +15,12 @@ const Contact = () => {
       label: "Facebook",
       href: "https://www.facebook.com/profile.php?id=61583477663702",
       color: "hover:text-blue-500",
+    },
+    {
+      icon: <Linkedin className="w-6 h-6" />,
+      label: "LinkedIn",
+      href: "https://www.linkedin.com/in/youssef-salama-876959392",
+      color: "hover:text-blue-600",
     },
   ];
 
