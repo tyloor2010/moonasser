@@ -1,6 +1,6 @@
-import { useState } from "react";
+import { useState, useEffect, useCallback } from "react";
 import { Link } from "react-router-dom";
-import { ExternalLink, ArrowLeft, Grid3X3, LayoutGrid, Filter } from "lucide-react";
+import { ExternalLink, ArrowLeft, Grid3X3, LayoutGrid, Filter, X, ZoomIn, ZoomOut, ChevronLeft, ChevronRight, Maximize2 } from "lucide-react";
 import { Card } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
@@ -25,6 +25,9 @@ const Portfolio = () => {
   const [selectedTags, setSelectedTags] = useState<string[]>([]);
   const [layout, setLayout] = useState<LayoutType>("grid");
   const [selectedProject, setSelectedProject] = useState<any>(null);
+  const [lightboxOpen, setLightboxOpen] = useState(false);
+  const [lightboxIndex, setLightboxIndex] = useState(0);
+  const [zoom, setZoom] = useState(1);
 
   const categories = ["3D Design", "Animation", "Gaming", "Blockchain"];
   const allTags = ["Animation", "Content Creation", "Voice Over", "Branding", "3D Modeling", "Character Design", "Rendering", "AI Engineering", "Blockchain", "Machine Learning", "Motion Design", "Storyboarding", "Gaming", "EA Sports", "Streaming", "Competition", "Graphic Design", "Logo Design"];
@@ -124,6 +127,60 @@ const Portfolio = () => {
     setSelectedCategories([]);
     setSelectedTags([]);
   };
+
+  const openLightbox = (index: number, e?: React.MouseEvent) => {
+    if (e) e.stopPropagation();
+    setLightboxIndex(index);
+    setLightboxOpen(true);
+    setZoom(1);
+  };
+
+  const closeLightbox = () => {
+    setLightboxOpen(false);
+    setZoom(1);
+  };
+
+  const nextImage = useCallback(() => {
+    setLightboxIndex(prev => (prev + 1) % filteredProjects.length);
+    setZoom(1);
+  }, [filteredProjects.length]);
+
+  const prevImage = useCallback(() => {
+    setLightboxIndex(prev => (prev - 1 + filteredProjects.length) % filteredProjects.length);
+    setZoom(1);
+  }, [filteredProjects.length]);
+
+  const handleZoomIn = () => setZoom(prev => Math.min(prev + 0.5, 3));
+  const handleZoomOut = () => setZoom(prev => Math.max(prev - 0.5, 0.5));
+
+  // Keyboard navigation for lightbox
+  useEffect(() => {
+    if (!lightboxOpen) return;
+
+    const handleKeyDown = (e: KeyboardEvent) => {
+      switch (e.key) {
+        case "Escape":
+          closeLightbox();
+          break;
+        case "ArrowRight":
+          nextImage();
+          break;
+        case "ArrowLeft":
+          prevImage();
+          break;
+        case "+":
+        case "=":
+          handleZoomIn();
+          break;
+        case "-":
+          handleZoomOut();
+          break;
+      }
+    };
+
+    window.addEventListener("keydown", handleKeyDown);
+    return () => window.removeEventListener("keydown", handleKeyDown);
+  }, [lightboxOpen, nextImage, prevImage]);
 
   return (
     <div className="min-h-screen bg-background">
@@ -291,7 +348,15 @@ const Portfolio = () => {
                   </Badge>
                 </div>
 
-                <div className="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-all duration-500">
+                {/* Lightbox trigger */}
+                <button
+                  className="absolute top-4 right-4 p-2 bg-background/50 backdrop-blur-sm rounded-full opacity-0 group-hover:opacity-100 transition-opacity hover:bg-background/80"
+                  onClick={(e) => openLightbox(index, e)}
+                >
+                  <Maximize2 className="w-4 h-4" />
+                </button>
+
+                <div className="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-all duration-500 pointer-events-none">
                   <div className="transform translate-y-4 group-hover:translate-y-0 transition-transform duration-500">
                     <ExternalLink className="w-12 h-12 text-primary drop-shadow-lg" />
                   </div>
@@ -417,6 +482,83 @@ const Portfolio = () => {
             )}
           </DialogContent>
         </Dialog>
+
+        {/* Full-screen Lightbox */}
+        {lightboxOpen && filteredProjects[lightboxIndex] && (
+          <div 
+            className="fixed inset-0 z-[100] bg-background/95 backdrop-blur-xl flex items-center justify-center animate-fade-in"
+            onClick={closeLightbox}
+          >
+            {/* Close button */}
+            <button
+              className="absolute top-4 right-4 z-10 p-3 bg-card/80 backdrop-blur-sm rounded-full hover:bg-card transition-colors"
+              onClick={closeLightbox}
+            >
+              <X className="w-6 h-6" />
+            </button>
+
+            {/* Navigation arrows */}
+            <button
+              className="absolute left-4 top-1/2 -translate-y-1/2 z-10 p-3 bg-card/80 backdrop-blur-sm rounded-full hover:bg-card transition-colors"
+              onClick={(e) => { e.stopPropagation(); prevImage(); }}
+            >
+              <ChevronLeft className="w-6 h-6" />
+            </button>
+            <button
+              className="absolute right-4 top-1/2 -translate-y-1/2 z-10 p-3 bg-card/80 backdrop-blur-sm rounded-full hover:bg-card transition-colors"
+              onClick={(e) => { e.stopPropagation(); nextImage(); }}
+            >
+              <ChevronRight className="w-6 h-6" />
+            </button>
+
+            {/* Zoom controls */}
+            <div className="absolute bottom-4 left-1/2 -translate-x-1/2 z-10 flex items-center gap-2 p-2 bg-card/80 backdrop-blur-sm rounded-full">
+              <button
+                className="p-2 hover:bg-background/50 rounded-full transition-colors"
+                onClick={(e) => { e.stopPropagation(); handleZoomOut(); }}
+              >
+                <ZoomOut className="w-5 h-5" />
+              </button>
+              <span className="text-sm font-medium px-2">{Math.round(zoom * 100)}%</span>
+              <button
+                className="p-2 hover:bg-background/50 rounded-full transition-colors"
+                onClick={(e) => { e.stopPropagation(); handleZoomIn(); }}
+              >
+                <ZoomIn className="w-5 h-5" />
+              </button>
+            </div>
+
+            {/* Image counter */}
+            <div className="absolute top-4 left-1/2 -translate-x-1/2 z-10 px-4 py-2 bg-card/80 backdrop-blur-sm rounded-full">
+              <span className="text-sm font-medium">
+                {lightboxIndex + 1} / {filteredProjects.length}
+              </span>
+            </div>
+
+            {/* Image */}
+            <div 
+              className="max-w-[90vw] max-h-[80vh] overflow-auto"
+              onClick={(e) => e.stopPropagation()}
+            >
+              <img
+                src={filteredProjects[lightboxIndex].image}
+                alt={filteredProjects[lightboxIndex].title}
+                className="max-w-none transition-transform duration-300"
+                style={{ transform: `scale(${zoom})`, transformOrigin: "center center" }}
+              />
+            </div>
+
+            {/* Project title */}
+            <div className="absolute bottom-20 left-1/2 -translate-x-1/2 z-10 text-center">
+              <h3 className="text-2xl font-bold glow-text-magenta">
+                {filteredProjects[lightboxIndex].title}
+              </h3>
+              <p className="text-muted-foreground">
+                {filteredProjects[lightboxIndex].category} • {filteredProjects[lightboxIndex].year}
+              </p>
+            </div>
+          </div>
+        )}
       </main>
     </div>
   );
