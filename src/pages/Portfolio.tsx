@@ -28,6 +28,7 @@ const Portfolio = () => {
   const [lightboxOpen, setLightboxOpen] = useState(false);
   const [lightboxIndex, setLightboxIndex] = useState(0);
   const [zoom, setZoom] = useState(1);
+  const [imageLoading, setImageLoading] = useState(true);
 
   const categories = ["3D Design", "Animation", "Gaming", "Blockchain"];
   const allTags = ["Animation", "Content Creation", "Voice Over", "Branding", "3D Modeling", "Character Design", "Rendering", "AI Engineering", "Blockchain", "Machine Learning", "Motion Design", "Storyboarding", "Gaming", "EA Sports", "Streaming", "Competition", "Graphic Design", "Logo Design"];
@@ -131,6 +132,7 @@ const Portfolio = () => {
   const openLightbox = (index: number, e?: React.MouseEvent) => {
     if (e) e.stopPropagation();
     setLightboxIndex(index);
+    setImageLoading(true);
     setLightboxOpen(true);
     setZoom(1);
   };
@@ -143,11 +145,13 @@ const Portfolio = () => {
   const nextImage = useCallback(() => {
     setLightboxIndex(prev => (prev + 1) % filteredProjects.length);
     setZoom(1);
+    setImageLoading(true);
   }, [filteredProjects.length]);
 
   const prevImage = useCallback(() => {
     setLightboxIndex(prev => (prev - 1 + filteredProjects.length) % filteredProjects.length);
     setZoom(1);
+    setImageLoading(true);
   }, [filteredProjects.length]);
 
   const handleZoomIn = () => setZoom(prev => Math.min(prev + 0.5, 3));
@@ -537,14 +541,26 @@ const Portfolio = () => {
 
             {/* Image */}
             <div 
-              className="max-w-[90vw] max-h-[60vh] overflow-auto"
+              className="max-w-[90vw] max-h-[60vh] overflow-auto relative"
               onClick={(e) => e.stopPropagation()}
             >
+              {/* Loading skeleton */}
+              {imageLoading && (
+                <div className="absolute inset-0 flex items-center justify-center">
+                  <div className="w-[60vw] h-[50vh] bg-muted/30 rounded-lg animate-pulse flex items-center justify-center">
+                    <div className="flex flex-col items-center gap-4">
+                      <div className="w-16 h-16 border-4 border-primary/30 border-t-primary rounded-full animate-spin" />
+                      <span className="text-muted-foreground text-sm">Loading image...</span>
+                    </div>
+                  </div>
+                </div>
+              )}
               <img
                 src={filteredProjects[lightboxIndex].image}
                 alt={filteredProjects[lightboxIndex].title}
-                className="max-w-none transition-transform duration-300"
+                className={`max-w-none transition-all duration-300 ${imageLoading ? "opacity-0" : "opacity-100"}`}
                 style={{ transform: `scale(${zoom})`, transformOrigin: "center center" }}
+                onLoad={() => setImageLoading(false)}
               />
             </div>
 
@@ -567,7 +583,7 @@ const Portfolio = () => {
                 {filteredProjects.map((project, idx) => (
                   <button
                     key={idx}
-                    onClick={() => { setLightboxIndex(idx); setZoom(1); }}
+                    onClick={() => { setLightboxIndex(idx); setZoom(1); setImageLoading(true); }}
                     className={`relative flex-shrink-0 w-16 h-12 rounded-md overflow-hidden transition-all ${
                       idx === lightboxIndex 
                         ? "ring-2 ring-primary scale-105" 
