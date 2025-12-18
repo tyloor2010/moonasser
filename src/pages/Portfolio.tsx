@@ -512,7 +512,7 @@ const Portfolio = () => {
             </button>
 
             {/* Zoom controls */}
-            <div className="absolute bottom-4 left-1/2 -translate-x-1/2 z-10 flex items-center gap-2 p-2 bg-card/80 backdrop-blur-sm rounded-full">
+            <div className="absolute bottom-2 left-1/2 -translate-x-1/2 z-10 flex items-center gap-2 p-2 bg-card/80 backdrop-blur-sm rounded-full">
               <button
                 className="p-2 hover:bg-background/50 rounded-full transition-colors"
                 onClick={(e) => { e.stopPropagation(); handleZoomOut(); }}
@@ -537,7 +537,7 @@ const Portfolio = () => {
 
             {/* Image */}
             <div 
-              className="max-w-[90vw] max-h-[80vh] overflow-auto"
+              className="max-w-[90vw] max-h-[60vh] overflow-auto"
               onClick={(e) => e.stopPropagation()}
             >
               <img
@@ -549,13 +549,39 @@ const Portfolio = () => {
             </div>
 
             {/* Project title */}
-            <div className="absolute bottom-20 left-1/2 -translate-x-1/2 z-10 text-center">
+            <div className="absolute bottom-44 left-1/2 -translate-x-1/2 z-10 text-center">
               <h3 className="text-2xl font-bold glow-text-magenta">
                 {filteredProjects[lightboxIndex].title}
               </h3>
               <p className="text-muted-foreground">
                 {filteredProjects[lightboxIndex].category} • {filteredProjects[lightboxIndex].year}
               </p>
+            </div>
+
+            {/* Thumbnail strip */}
+            <div 
+              className="absolute bottom-16 left-1/2 -translate-x-1/2 z-10 max-w-[90vw] overflow-x-auto"
+              onClick={(e) => e.stopPropagation()}
+            >
+              <div className="flex gap-2 p-2 bg-card/80 backdrop-blur-sm rounded-lg">
+                {filteredProjects.map((project, idx) => (
+                  <button
+                    key={idx}
+                    onClick={() => { setLightboxIndex(idx); setZoom(1); }}
+                    className={`relative flex-shrink-0 w-16 h-12 rounded-md overflow-hidden transition-all ${
+                      idx === lightboxIndex 
+                        ? "ring-2 ring-primary scale-105" 
+                        : "opacity-60 hover:opacity-100"
+                    }`}
+                  >
+                    <img
+                      src={project.image}
+                      alt={project.title}
+                      className="w-full h-full object-cover"
+                    />
+                  </button>
+                ))}
+              </div>
             </div>
           </div>
         )}
