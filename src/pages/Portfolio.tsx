@@ -162,8 +162,10 @@ const Portfolio = () => {
   const [touchEnd, setTouchEnd] = useState<number | null>(null);
   const [initialPinchDistance, setInitialPinchDistance] = useState<number | null>(null);
   const [initialZoom, setInitialZoom] = useState<number>(1);
+  const [lastTapTime, setLastTapTime] = useState<number>(0);
 
   const minSwipeDistance = 50;
+  const doubleTapDelay = 300; // ms
 
   const getDistance = (touches: React.TouchList) => {
     const [touch1, touch2] = [touches[0], touches[1]];
@@ -177,6 +179,16 @@ const Portfolio = () => {
       setInitialPinchDistance(distance);
       setInitialZoom(zoom);
     } else if (e.touches.length === 1) {
+      // Check for double-tap
+      const currentTime = Date.now();
+      if (currentTime - lastTapTime < doubleTapDelay) {
+        // Double-tap detected - toggle zoom
+        setZoom(prev => prev === 1 ? 2 : 1);
+        setLastTapTime(0); // Reset to prevent triple-tap
+        return;
+      }
+      setLastTapTime(currentTime);
+      
       // Swipe gesture started
       setTouchEnd(null);
       setTouchStart(e.targetTouches[0].clientX);
