@@ -135,27 +135,37 @@ const Portfolio = () => {
     setImageLoading(true);
     setLightboxOpen(true);
     setZoom(1);
+    setPanPosition({ x: 0, y: 0 });
   };
 
   const closeLightbox = () => {
     setLightboxOpen(false);
     setZoom(1);
+    setPanPosition({ x: 0, y: 0 });
   };
 
   const nextImage = useCallback(() => {
     setLightboxIndex(prev => (prev + 1) % filteredProjects.length);
     setZoom(1);
+    setPanPosition({ x: 0, y: 0 });
     setImageLoading(true);
   }, [filteredProjects.length]);
 
   const prevImage = useCallback(() => {
     setLightboxIndex(prev => (prev - 1 + filteredProjects.length) % filteredProjects.length);
     setZoom(1);
+    setPanPosition({ x: 0, y: 0 });
     setImageLoading(true);
   }, [filteredProjects.length]);
 
   const handleZoomIn = () => setZoom(prev => Math.min(prev + 0.5, 3));
-  const handleZoomOut = () => setZoom(prev => Math.max(prev - 0.5, 0.5));
+  const handleZoomOut = () => {
+    setZoom(prev => {
+      const newZoom = Math.max(prev - 0.5, 0.5);
+      if (newZoom <= 1) setPanPosition({ x: 0, y: 0 });
+      return newZoom;
+    });
+  };
 
   // Touch/swipe state
   const [touchStart, setTouchStart] = useState<number | null>(null);
@@ -163,6 +173,12 @@ const Portfolio = () => {
   const [initialPinchDistance, setInitialPinchDistance] = useState<number | null>(null);
   const [initialZoom, setInitialZoom] = useState<number>(1);
   const [lastTapTime, setLastTapTime] = useState<number>(0);
+  
+  // Pan/drag state
+  const [panPosition, setPanPosition] = useState<{ x: number; y: number }>({ x: 0, y: 0 });
+  const [panStart, setPanStart] = useState<{ x: number; y: number } | null>(null);
+  const [initialPan, setInitialPan] = useState<{ x: number; y: number }>({ x: 0, y: 0 });
+  const [isPanning, setIsPanning] = useState(false);
 
   const minSwipeDistance = 50;
   const doubleTapDelay = 300; // ms
@@ -182,16 +198,24 @@ const Portfolio = () => {
       // Check for double-tap
       const currentTime = Date.now();
       if (currentTime - lastTapTime < doubleTapDelay) {
-        // Double-tap detected - toggle zoom
+        // Double-tap detected - toggle zoom and reset pan
         setZoom(prev => prev === 1 ? 2 : 1);
+        setPanPosition({ x: 0, y: 0 });
         setLastTapTime(0); // Reset to prevent triple-tap
         return;
       }
       setLastTapTime(currentTime);
       
-      // Swipe gesture started
-      setTouchEnd(null);
-      setTouchStart(e.targetTouches[0].clientX);
+      // If zoomed in, start panning; otherwise, start swipe detection
+      if (zoom > 1) {
+        setIsPanning(true);
+        setPanStart({ x: e.touches[0].clientX, y: e.touches[0].clientY });
+        setInitialPan({ ...panPosition });
+      } else {
+        // Swipe gesture started
+        setTouchEnd(null);
+        setTouchStart(e.targetTouches[0].clientX);
+      }
     }
   };
 
@@ -203,8 +227,18 @@ const Portfolio = () => {
       const newZoom = Math.min(Math.max(initialZoom * scale, 0.5), 3);
       setZoom(newZoom);
     } else if (e.touches.length === 1) {
-      // Swipe gesture in progress
-      setTouchEnd(e.targetTouches[0].clientX);
+      if (isPanning && panStart) {
+        // Pan gesture in progress
+        const deltaX = e.touches[0].clientX - panStart.x;
+        const deltaY = e.touches[0].clientY - panStart.y;
+        setPanPosition({
+          x: initialPan.x + deltaX,
+          y: initialPan.y + deltaY
+        });
+      } else {
+        // Swipe gesture in progress
+        setTouchEnd(e.targetTouches[0].clientX);
+      }
     }
   };
 
@@ -212,6 +246,13 @@ const Portfolio = () => {
     // Reset pinch state
     if (initialPinchDistance !== null) {
       setInitialPinchDistance(null);
+      return;
+    }
+    
+    // Reset pan state
+    if (isPanning) {
+      setIsPanning(false);
+      setPanStart(null);
       return;
     }
     
@@ -635,8 +676,11 @@ const Portfolio = () => {
               <img
                 src={filteredProjects[lightboxIndex].image}
                 alt={filteredProjects[lightboxIndex].title}
-                className={`max-w-none transition-all duration-300 ${imageLoading ? "opacity-0" : "opacity-100"}`}
-                style={{ transform: `scale(${zoom})`, transformOrigin: "center center" }}
+                className={`max-w-none transition-opacity duration-300 ${imageLoading ? "opacity-0" : "opacity-100"} ${zoom > 1 ? "cursor-grab active:cursor-grabbing" : ""}`}
+                style={{ 
+                  transform: `scale(${zoom}) translate(${panPosition.x / zoom}px, ${panPosition.y / zoom}px)`, 
+                  transformOrigin: "center center" 
+                }}
                 onLoad={() => setImageLoading(false)}
               />
             </div>
