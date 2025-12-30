@@ -1,4 +1,6 @@
-import { Gamepad2, Brain, Cpu, Sparkles, Zap, MessageCircle } from "lucide-react";
+import { Link } from "react-router-dom";
+import { Gamepad2, Brain, Cpu, Sparkles, Zap, MessageCircle, ArrowRight } from "lucide-react";
+import { Button } from "@/components/ui/button";
 
 const About = () => {
   const techStack = [
@@ -83,6 +85,15 @@ const About = () => {
                     <p className="text-sm text-muted-foreground">Adapts to player choices</p>
                   </div>
                 </div>
+              </div>
+              
+              <div className="mt-6">
+                <Link to="/x-zen">
+                  <Button variant="outline" className="border-cyan-500/50 hover:bg-cyan-500/10 group">
+                    Learn More About X Zen
+                    <ArrowRight className="w-4 h-4 ml-2 group-hover:translate-x-1 transition-transform" />
+                  </Button>
+                </Link>
               </div>
             </div>
           </div>
