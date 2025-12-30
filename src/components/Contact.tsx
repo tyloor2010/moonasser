@@ -1,9 +1,15 @@
-import { Mail, Youtube, Facebook, MessageCircle, Phone, Linkedin } from "lucide-react";
+import { Mail, Youtube, Facebook, MessageCircle, Phone, Linkedin, Github } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
 
 const Contact = () => {
   const socialLinks = [
+    {
+      icon: <Github className="w-6 h-6" />,
+      label: "GitHub",
+      href: "https://github.com/svicko71",
+      color: "hover:text-foreground",
+    },
     {
       icon: <Youtube className="w-6 h-6" />,
       label: "YouTube",
