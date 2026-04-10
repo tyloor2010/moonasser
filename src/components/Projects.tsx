@@ -3,6 +3,7 @@ import { ExternalLink, Globe } from "lucide-react";
 import { Card } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
+import ScrollReveal from "./ScrollReveal";
 import { Dialog, DialogContent, DialogHeader, DialogTitle } from "@/components/ui/dialog";
 import truthlessTavern from "@/assets/projects/truthless-tavern.jpg";
 import logoDesign from "@/assets/projects/logo-design.jpg";
