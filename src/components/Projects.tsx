@@ -3,6 +3,7 @@ import { ExternalLink, Globe } from "lucide-react";
 import { Card } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
+import ScrollReveal from "./ScrollReveal";
 import { Dialog, DialogContent, DialogHeader, DialogTitle } from "@/components/ui/dialog";
 import truthlessTavern from "@/assets/projects/truthless-tavern.jpg";
 import logoDesign from "@/assets/projects/logo-design.jpg";
@@ -95,21 +96,22 @@ const Projects = () => {
       </div>
 
       <div className="container mx-auto px-4 relative z-10">
-        {/* Story intro */}
-        <div className="max-w-3xl mx-auto text-center mb-12">
-          <p className="text-muted-foreground text-lg leading-relaxed">
-            Each project is a chapter of its own — a problem solved, a world built, 
-            a vision brought to life. Here are the creations that define my journey.
-          </p>
-        </div>
+        <ScrollReveal>
+          <div className="max-w-3xl mx-auto text-center mb-12">
+            <p className="text-muted-foreground text-lg leading-relaxed">
+              Each project is a chapter of its own — a problem solved, a world built, 
+              a vision brought to life. Here are the creations that define my journey.
+            </p>
+          </div>
+        </ScrollReveal>
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {projects.map((project, index) => (
-            <Card
-              key={index}
-              className="overflow-hidden bg-card/50 backdrop-blur-sm border-border/50 hover:border-primary transition-all duration-500 group hover:shadow-2xl hover:shadow-primary/20 cursor-pointer hover:-translate-y-2"
-              onClick={() => setSelectedProject(project)}
-            >
+            <ScrollReveal key={index} delay={index * 100} direction={index % 3 === 0 ? "left" : index % 3 === 1 ? "up" : "right"}>
+              <Card
+                className="overflow-hidden bg-card/50 backdrop-blur-sm border-border/50 hover:border-primary transition-all duration-500 group hover:shadow-2xl hover:shadow-primary/20 cursor-pointer hover:-translate-y-2 h-full"
+                onClick={() => setSelectedProject(project)}
+              >
               <div className="relative overflow-hidden aspect-[4/3]">
                 <img
                   src={project.image}
@@ -145,7 +147,8 @@ const Projects = () => {
                   ))}
                 </div>
               </div>
-            </Card>
+              </Card>
+            </ScrollReveal>
           ))}
         </div>
 

@@ -1,6 +1,7 @@
 import { Award, Shield, Lock, Key } from "lucide-react";
 import { Card } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
+import ScrollReveal from "./ScrollReveal";
 
 const Certifications = () => {
   const certifications = [
@@ -45,38 +46,41 @@ const Certifications = () => {
   return (
     <section id="certifications" className="relative py-20 bg-background">
       <div className="container mx-auto px-4">
-        <div className="text-center mb-12">
-          <h2 className="text-4xl md:text-5xl font-bold mb-4 glow-text">
-            Certifications
-          </h2>
-          <p className="text-muted-foreground text-lg max-w-2xl mx-auto">
-            Industry-recognized credentials demonstrating expertise in cybersecurity
-          </p>
-        </div>
+        <ScrollReveal>
+          <div className="text-center mb-12">
+            <h2 className="text-4xl md:text-5xl font-bold mb-4 glow-text">
+              Certifications
+            </h2>
+            <p className="text-muted-foreground text-lg max-w-2xl mx-auto">
+              Industry-recognized credentials demonstrating expertise in cybersecurity
+            </p>
+          </div>
+        </ScrollReveal>
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 max-w-7xl mx-auto">
           {certifications.map((cert, index) => (
-            <Card
-              key={index}
-              className="p-6 bg-card border-border hover:border-primary transition-all duration-300 group hover:scale-105"
-            >
-              <div className={`${cert.color} mb-4 group-hover:scale-110 transition-transform flex justify-center`}>
-                {cert.icon}
-              </div>
-              <div className="text-center space-y-3">
-                <h3 className="text-xl font-bold">{cert.name}</h3>
-                <p className="text-sm text-muted-foreground">{cert.fullName}</p>
-                <div className="space-y-2">
-                  <p className="text-sm font-medium">{cert.issuer}</p>
-                  <div className="flex items-center justify-center gap-2">
-                    <Badge variant={cert.status === "Active" ? "default" : "secondary"}>
-                      {cert.status}
-                    </Badge>
-                    <span className="text-sm text-muted-foreground">{cert.year}</span>
+            <ScrollReveal key={index} delay={index * 100} direction="up">
+              <Card
+                className="p-6 bg-card border-border hover:border-primary transition-all duration-300 group hover:scale-105 h-full"
+              >
+                <div className={`${cert.color} mb-4 group-hover:scale-110 transition-transform flex justify-center`}>
+                  {cert.icon}
+                </div>
+                <div className="text-center space-y-3">
+                  <h3 className="text-xl font-bold">{cert.name}</h3>
+                  <p className="text-sm text-muted-foreground">{cert.fullName}</p>
+                  <div className="space-y-2">
+                    <p className="text-sm font-medium">{cert.issuer}</p>
+                    <div className="flex items-center justify-center gap-2">
+                      <Badge variant={cert.status === "Active" ? "default" : "secondary"}>
+                        {cert.status}
+                      </Badge>
+                      <span className="text-sm text-muted-foreground">{cert.year}</span>
+                    </div>
                   </div>
                 </div>
-              </div>
-            </Card>
+              </Card>
+            </ScrollReveal>
           ))}
         </div>
       </div>

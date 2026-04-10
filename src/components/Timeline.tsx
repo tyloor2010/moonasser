@@ -1,5 +1,6 @@
 import { Briefcase, Trophy, Palette, Code, Zap, Rocket } from "lucide-react";
 import { Card } from "@/components/ui/card";
+import ScrollReveal from "./ScrollReveal";
 import { Badge } from "@/components/ui/badge";
 
 const Timeline = () => {
@@ -106,14 +107,16 @@ const Timeline = () => {
   return (
     <section id="timeline" className="relative py-20 bg-card/30">
       <div className="container mx-auto px-4">
-        <div className="text-center mb-12">
-          <h2 className="text-4xl md:text-5xl font-bold mb-4 glow-text">
-            Professional Journey
-          </h2>
-          <p className="text-muted-foreground text-lg max-w-2xl mx-auto">
-            Career milestones and achievements across gaming, design, and development
-          </p>
-        </div>
+        <ScrollReveal>
+          <div className="text-center mb-12">
+            <h2 className="text-4xl md:text-5xl font-bold mb-4 glow-text">
+              Professional Journey
+            </h2>
+            <p className="text-muted-foreground text-lg max-w-2xl mx-auto">
+              Career milestones and achievements across gaming, design, and development
+            </p>
+          </div>
+        </ScrollReveal>
 
         <div className="max-w-4xl mx-auto">
           <div className="relative">
@@ -149,7 +152,8 @@ const Timeline = () => {
                   </div>
 
                   {/* Content Card */}
-                  <div className="ml-16 md:ml-0 md:w-1/2 animate-fade-in">
+                  <div className="ml-16 md:ml-0 md:w-1/2">
+                    <ScrollReveal delay={index * 150} direction={index % 2 === 0 ? "left" : "right"}>
                     <Card
                       className={`p-6 bg-card border-border hover:${exp.borderColor} transition-all duration-300 hover:shadow-lg hover:shadow-primary/20 group`}
                     >
@@ -181,6 +185,7 @@ const Timeline = () => {
                         </div>
                       </div>
                     </Card>
+                    </ScrollReveal>
                   </div>
 
                   {/* Year Badge (right side) */}
