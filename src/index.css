@@ -101,3 +101,32 @@ All colors MUST be HSL.
   }
 }
 
+@layer utilities {
+  /* Story fade-in on scroll */
+  .story-fade {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+  }
+  .story-fade.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  
+  /* Cinematic letterbox bars */
+  .cinematic-bar {
+    position: relative;
+  }
+  .cinematic-bar::before,
+  .cinematic-bar::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    right: 0;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, hsl(var(--primary) / 0.15), transparent);
+  }
+  .cinematic-bar::before { top: 0; }
+  .cinematic-bar::after { bottom: 0; }
+}
+
