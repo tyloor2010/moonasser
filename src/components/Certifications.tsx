@@ -46,17 +46,20 @@ const Certifications = () => {
   return (
     <section id="certifications" className="relative py-20 bg-background">
       <div className="container mx-auto px-4">
-        <div className="text-center mb-12">
-          <h2 className="text-4xl md:text-5xl font-bold mb-4 glow-text">
-            Certifications
-          </h2>
-          <p className="text-muted-foreground text-lg max-w-2xl mx-auto">
-            Industry-recognized credentials demonstrating expertise in cybersecurity
-          </p>
-        </div>
+        <ScrollReveal>
+          <div className="text-center mb-12">
+            <h2 className="text-4xl md:text-5xl font-bold mb-4 glow-text">
+              Certifications
+            </h2>
+            <p className="text-muted-foreground text-lg max-w-2xl mx-auto">
+              Industry-recognized credentials demonstrating expertise in cybersecurity
+            </p>
+          </div>
+        </ScrollReveal>
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 max-w-7xl mx-auto">
           {certifications.map((cert, index) => (
+            <ScrollReveal key={index} delay={index * 100} direction="up">
             <Card
               key={index}
               className="p-6 bg-card border-border hover:border-primary transition-all duration-300 group hover:scale-105"
