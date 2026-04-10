@@ -107,14 +107,16 @@ const Timeline = () => {
   return (
     <section id="timeline" className="relative py-20 bg-card/30">
       <div className="container mx-auto px-4">
-        <div className="text-center mb-12">
-          <h2 className="text-4xl md:text-5xl font-bold mb-4 glow-text">
-            Professional Journey
-          </h2>
-          <p className="text-muted-foreground text-lg max-w-2xl mx-auto">
-            Career milestones and achievements across gaming, design, and development
-          </p>
-        </div>
+        <ScrollReveal>
+          <div className="text-center mb-12">
+            <h2 className="text-4xl md:text-5xl font-bold mb-4 glow-text">
+              Professional Journey
+            </h2>
+            <p className="text-muted-foreground text-lg max-w-2xl mx-auto">
+              Career milestones and achievements across gaming, design, and development
+            </p>
+          </div>
+        </ScrollReveal>
 
         <div className="max-w-4xl mx-auto">
           <div className="relative">
