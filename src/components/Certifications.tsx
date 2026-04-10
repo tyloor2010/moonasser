@@ -1,6 +1,7 @@
 import { Award, Shield, Lock, Key } from "lucide-react";
 import { Card } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
+import ScrollReveal from "./ScrollReveal";
 
 const Certifications = () => {
   const certifications = [
