@@ -147,7 +147,8 @@ const Projects = () => {
                   ))}
                 </div>
               </div>
-            </Card>
+              </Card>
+            </ScrollReveal>
           ))}
         </div>
 
