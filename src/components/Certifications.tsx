@@ -60,27 +60,27 @@ const Certifications = () => {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 max-w-7xl mx-auto">
           {certifications.map((cert, index) => (
             <ScrollReveal key={index} delay={index * 100} direction="up">
-            <Card
-              key={index}
-              className="p-6 bg-card border-border hover:border-primary transition-all duration-300 group hover:scale-105"
-            >
-              <div className={`${cert.color} mb-4 group-hover:scale-110 transition-transform flex justify-center`}>
-                {cert.icon}
-              </div>
-              <div className="text-center space-y-3">
-                <h3 className="text-xl font-bold">{cert.name}</h3>
-                <p className="text-sm text-muted-foreground">{cert.fullName}</p>
-                <div className="space-y-2">
-                  <p className="text-sm font-medium">{cert.issuer}</p>
-                  <div className="flex items-center justify-center gap-2">
-                    <Badge variant={cert.status === "Active" ? "default" : "secondary"}>
-                      {cert.status}
-                    </Badge>
-                    <span className="text-sm text-muted-foreground">{cert.year}</span>
+              <Card
+                className="p-6 bg-card border-border hover:border-primary transition-all duration-300 group hover:scale-105 h-full"
+              >
+                <div className={`${cert.color} mb-4 group-hover:scale-110 transition-transform flex justify-center`}>
+                  {cert.icon}
+                </div>
+                <div className="text-center space-y-3">
+                  <h3 className="text-xl font-bold">{cert.name}</h3>
+                  <p className="text-sm text-muted-foreground">{cert.fullName}</p>
+                  <div className="space-y-2">
+                    <p className="text-sm font-medium">{cert.issuer}</p>
+                    <div className="flex items-center justify-center gap-2">
+                      <Badge variant={cert.status === "Active" ? "default" : "secondary"}>
+                        {cert.status}
+                      </Badge>
+                      <span className="text-sm text-muted-foreground">{cert.year}</span>
+                    </div>
                   </div>
                 </div>
-              </div>
-            </Card>
+              </Card>
+            </ScrollReveal>
           ))}
         </div>
       </div>
