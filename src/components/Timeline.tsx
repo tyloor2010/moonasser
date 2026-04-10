@@ -152,7 +152,8 @@ const Timeline = () => {
                   </div>
 
                   {/* Content Card */}
-                  <div className="ml-16 md:ml-0 md:w-1/2 animate-fade-in">
+                  <div className="ml-16 md:ml-0 md:w-1/2">
+                    <ScrollReveal delay={index * 150} direction={index % 2 === 0 ? "left" : "right"}>
                     <Card
                       className={`p-6 bg-card border-border hover:${exp.borderColor} transition-all duration-300 hover:shadow-lg hover:shadow-primary/20 group`}
                     >
