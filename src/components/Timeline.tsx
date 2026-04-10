@@ -1,5 +1,6 @@
 import { Briefcase, Trophy, Palette, Code, Zap, Rocket } from "lucide-react";
 import { Card } from "@/components/ui/card";
+import ScrollReveal from "./ScrollReveal";
 import { Badge } from "@/components/ui/badge";
 
 const Timeline = () => {
