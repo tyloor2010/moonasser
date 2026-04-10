@@ -185,6 +185,7 @@ const Timeline = () => {
                         </div>
                       </div>
                     </Card>
+                    </ScrollReveal>
                   </div>
 
                   {/* Year Badge (right side) */}
