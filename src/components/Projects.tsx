@@ -97,10 +97,20 @@ const Projects = () => {
 
       <div className="container mx-auto px-4 relative z-10">
         <ScrollReveal>
-          <div className="max-w-3xl mx-auto text-center mb-12">
-            <p className="text-muted-foreground text-lg leading-relaxed">
-              Each project is a chapter of its own — a problem solved, a world built, 
-              a vision brought to life. Here are the creations that define my journey.
+          <div className="mb-12 md:mb-16">
+            <span
+              className="font-handwritten text-2xl md:text-4xl text-primary inline-block mb-2"
+              style={{ transform: "rotate(-2deg)" }}
+            >
+              the creations
+            </span>
+            <h2 className="font-display text-6xl md:text-8xl lg:text-[9rem] text-foreground leading-[0.85]">
+              <span className="block">WORLDS</span>
+              <span className="block text-stroke">I'VE</span>
+              <span className="block">SHIPPED.</span>
+            </h2>
+            <p className="mt-6 text-muted-foreground text-lg max-w-2xl">
+              Each project is a chapter — a problem solved, a world built, a vision shipped.
             </p>
           </div>
         </ScrollReveal>

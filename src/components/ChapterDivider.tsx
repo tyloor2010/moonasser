@@ -9,24 +9,26 @@ interface ChapterDividerProps {
 const ChapterDivider = ({ chapter, title, subtitle }: ChapterDividerProps) => {
   return (
     <ScrollReveal direction="scale">
-      <div className="relative py-16 flex items-center justify-center overflow-hidden">
-        <div className="absolute left-0 top-1/2 w-1/3 h-px bg-gradient-to-r from-transparent via-primary/50 to-primary/80" />
-        
+      <div className="relative py-20 md:py-28 flex items-center justify-center overflow-hidden">
+        <div className="absolute left-0 top-1/2 w-1/4 h-px bg-gradient-to-r from-transparent to-primary/60" />
+        <div className="absolute right-0 top-1/2 w-1/4 h-px bg-gradient-to-l from-transparent to-primary/60" />
+
         <div className="relative z-10 text-center px-8">
-          <span className="block text-xs tracking-[0.4em] uppercase text-primary/60 mb-2 font-mono">
-            Chapter {String(chapter).padStart(2, '0')}
+          <span className="block font-mono-tech text-[10px] tracking-[0.5em] uppercase text-primary/70 mb-4">
+            ● Chapter {String(chapter).padStart(2, "0")}
           </span>
-          <h2 className="text-3xl md:text-4xl font-bold">
-            <span className="glow-text">{title}</span>
+          <h2 className="font-display text-5xl md:text-7xl lg:text-8xl text-foreground leading-[0.9]">
+            {title.toUpperCase()}
           </h2>
           {subtitle && (
-            <p className="mt-2 text-muted-foreground text-sm italic max-w-md mx-auto">
+            <p
+              className="mt-4 font-handwritten text-2xl md:text-3xl text-primary inline-block"
+              style={{ transform: "rotate(-2deg)" }}
+            >
               {subtitle}
             </p>
           )}
         </div>
-        
-        <div className="absolute right-0 top-1/2 w-1/3 h-px bg-gradient-to-l from-transparent via-secondary/50 to-secondary/80" />
       </div>
     </ScrollReveal>
   );

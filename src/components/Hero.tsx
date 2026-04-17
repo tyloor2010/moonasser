@@ -1,6 +1,7 @@
-import { Home, Layers, Briefcase, FileText, Mail, Sun } from "lucide-react";
-import profileImg from "@/assets/profile-new.png";
+import { Home, Layers, Briefcase, FileText, Mail } from "lucide-react";
+import profileImg from "@/assets/profile-studio.png";
 import { useEffect, useState } from "react";
+import ThemeToggle from "./ThemeToggle";
 
 const Hero = () => {
   const [mounted, setMounted] = useState(false);
@@ -129,14 +130,14 @@ const Hero = () => {
               </div>
 
               {/* Photo */}
-              <div className="relative w-72 h-96 md:w-80 md:h-[28rem] rounded-2xl overflow-hidden bg-card border border-border animate-float">
+              <div className="relative w-80 h-[26rem] md:w-96 md:h-[32rem] lg:w-[26rem] lg:h-[34rem] rounded-2xl overflow-hidden bg-card border border-border animate-float">
                 <img
                   src={profileImg}
-                  alt="Youssef Salama"
-                  className="w-full h-full object-cover"
+                  alt="Youssef Salama in his studio"
+                  className="w-full h-full object-cover object-top"
                 />
                 {/* Subtle vignette */}
-                <div className="absolute inset-0 bg-gradient-to-t from-background/40 via-transparent to-transparent" />
+                <div className="absolute inset-0 bg-gradient-to-t from-background/60 via-transparent to-transparent" />
               </div>
 
               {/* Floating tag */}
@@ -162,12 +163,7 @@ const Hero = () => {
             </a>
           ))}
           <div className="w-px h-6 bg-border mx-1" />
-          <button
-            aria-label="Theme"
-            className="w-11 h-11 rounded-full flex items-center justify-center text-muted-foreground hover:text-primary hover:bg-primary/10 transition-all"
-          >
-            <Sun className="w-5 h-5" />
-          </button>
+          <ThemeToggle />
         </div>
       </div>
     </section>
