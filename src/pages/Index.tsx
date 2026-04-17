@@ -1,5 +1,7 @@
+import { useState } from "react";
 import Navigation from "@/components/Navigation";
 import Hero from "@/components/Hero";
+import Intro from "@/components/Intro";
 import About from "@/components/About";
 import ChapterDivider from "@/components/ChapterDivider";
 import Skills from "@/components/Skills";
@@ -17,8 +19,11 @@ import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
 
 const Index = () => {
+  const [introDone, setIntroDone] = useState(false);
+
   return (
     <div className="relative">
+      {!introDone && <Intro onComplete={() => setIntroDone(true)} />}
       <Navigation />
       
       {/* Prologue */}
