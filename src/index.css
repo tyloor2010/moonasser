@@ -1,64 +1,62 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Caveat:wght@400;700&family=Permanent+Marker&family=JetBrains+Mono:wght@400;500&display=swap');
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
-/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
-All colors MUST be HSL.
-*/
+/* Bold editorial dark theme — inspired by hand-drawn typographic portfolios */
 
 @layer base {
   :root {
-    /* Cyberpunk dark theme */
-    --background: 225 30% 6%;
-    --foreground: 180 100% 90%;
+    /* Pure dark canvas */
+    --background: 0 0% 4%;
+    --foreground: 0 0% 98%;
 
-    --card: 225 25% 10%;
-    --card-foreground: 180 100% 90%;
+    --card: 0 0% 7%;
+    --card-foreground: 0 0% 98%;
 
-    --popover: 225 30% 8%;
-    --popover-foreground: 180 100% 90%;
+    --popover: 0 0% 6%;
+    --popover-foreground: 0 0% 98%;
 
-    /* Neon cyan primary */
-    --primary: 190 100% 50%;
-    --primary-foreground: 225 30% 6%;
+    /* Bold electric blue — the signature accent */
+    --primary: 220 100% 60%;
+    --primary-foreground: 0 0% 100%;
 
-    /* Electric magenta secondary */
-    --secondary: 330 100% 50%;
-    --secondary-foreground: 225 30% 6%;
+    /* Soft white secondary */
+    --secondary: 0 0% 95%;
+    --secondary-foreground: 0 0% 4%;
 
-    /* Muted darker surfaces */
-    --muted: 225 20% 15%;
-    --muted-foreground: 180 50% 70%;
+    --muted: 0 0% 12%;
+    --muted-foreground: 0 0% 65%;
 
-    /* Electric blue accent */
-    --accent: 215 100% 60%;
-    --accent-foreground: 225 30% 6%;
+    --accent: 220 100% 60%;
+    --accent-foreground: 0 0% 100%;
 
     --destructive: 0 85% 60%;
     --destructive-foreground: 0 0% 98%;
 
-    --border: 225 20% 20%;
-    --input: 225 20% 18%;
-    --ring: 190 100% 50%;
+    --border: 0 0% 15%;
+    --input: 0 0% 12%;
+    --ring: 220 100% 60%;
 
-    --radius: 0.75rem;
+    --radius: 1rem;
 
-    /* Custom cyberpunk colors */
-    --neon-cyan: 190 100% 50%;
-    --neon-magenta: 330 100% 50%;
-    --neon-blue: 215 100% 60%;
-    --cyber-grid: 190 100% 50%;
-    
+    /* Custom tokens */
+    --neon-cyan: 220 100% 60%;
+    --neon-magenta: 220 100% 60%;
+    --neon-blue: 220 100% 60%;
+    --ink-blue: 220 100% 60%;
+    --available-green: 142 76% 45%;
+
     /* Gradients */
-    --gradient-neon: linear-gradient(135deg, hsl(190 100% 50%), hsl(330 100% 50%));
-    --gradient-dark: linear-gradient(180deg, hsl(225 30% 6%), hsl(225 30% 10%));
-    
-    /* Shadows and glows */
-    --glow-cyan: 0 0 20px hsl(190 100% 50% / 0.5);
-    --glow-magenta: 0 0 20px hsl(330 100% 50% / 0.5);
-    --glow-blue: 0 0 30px hsl(215 100% 60% / 0.4);
-    
-    /* Transitions */
+    --gradient-neon: linear-gradient(135deg, hsl(220 100% 60%), hsl(220 100% 70%));
+    --gradient-dark: linear-gradient(180deg, hsl(0 0% 4%), hsl(0 0% 7%));
+
+    /* Glows */
+    --glow-cyan: 0 0 30px hsl(220 100% 60% / 0.4);
+    --glow-magenta: 0 0 20px hsl(220 100% 60% / 0.3);
+    --glow-blue: 0 0 40px hsl(220 100% 60% / 0.5);
+
     --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
   }
 }
@@ -71,38 +69,68 @@ All colors MUST be HSL.
   body {
     @apply bg-background text-foreground;
     font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    font-feature-settings: "ss01", "cv01";
+    -webkit-font-smoothing: antialiased;
   }
-  
-  /* Cyberpunk grid background */
+
   body::before {
     content: '';
     position: fixed;
     inset: 0;
-    background-image: 
-      linear-gradient(hsl(190 100% 50% / 0.03) 1px, transparent 1px),
-      linear-gradient(90deg, hsl(190 100% 50% / 0.03) 1px, transparent 1px);
-    background-size: 50px 50px;
+    background-image:
+      linear-gradient(hsl(220 100% 60% / 0.025) 1px, transparent 1px),
+      linear-gradient(90deg, hsl(220 100% 60% / 0.025) 1px, transparent 1px);
+    background-size: 60px 60px;
     pointer-events: none;
     z-index: 0;
   }
-  
-  /* Smooth scrolling */
+
   html {
     scroll-behavior: smooth;
   }
-  
-  /* Glow text effect class */
-  .glow-text {
-    text-shadow: 0 0 10px hsl(var(--primary) / 0.5);
+
+  /* Display typography helpers */
+  .font-display {
+    font-family: 'Inter', sans-serif;
+    font-weight: 900;
+    letter-spacing: -0.04em;
+    line-height: 0.85;
   }
-  
+
+  .font-handwritten {
+    font-family: 'Permanent Marker', 'Caveat', cursive;
+    font-weight: 400;
+    letter-spacing: 0.01em;
+  }
+
+  .font-mono-tech {
+    font-family: 'JetBrains Mono', monospace;
+  }
+
+  /* Inky blue handwritten text */
+  .ink-text {
+    font-family: 'Permanent Marker', cursive;
+    color: hsl(var(--ink-blue));
+    transform: rotate(-2deg);
+    display: inline-block;
+  }
+
+  .glow-text {
+    text-shadow: 0 0 20px hsl(var(--primary) / 0.4);
+  }
+
   .glow-text-magenta {
-    text-shadow: 0 0 10px hsl(var(--secondary) / 0.5);
+    text-shadow: 0 0 20px hsl(var(--primary) / 0.4);
+  }
+
+  /* Outlined display text */
+  .text-stroke {
+    -webkit-text-stroke: 2px hsl(var(--foreground));
+    color: transparent;
   }
 }
 
 @layer utilities {
-  /* Story fade-in on scroll */
   .story-fade {
     opacity: 0;
     transform: translateY(20px);
@@ -112,8 +140,7 @@ All colors MUST be HSL.
     opacity: 1;
     transform: translateY(0);
   }
-  
-  /* Cinematic letterbox bars */
+
   .cinematic-bar {
     position: relative;
   }
@@ -124,9 +151,61 @@ All colors MUST be HSL.
     left: 0;
     right: 0;
     height: 2px;
-    background: linear-gradient(90deg, transparent, hsl(var(--primary) / 0.15), transparent);
+    background: linear-gradient(90deg, transparent, hsl(var(--primary) / 0.2), transparent);
   }
   .cinematic-bar::before { top: 0; }
   .cinematic-bar::after { bottom: 0; }
-}
 
+  /* Dot grid decoration */
+  .dot-grid {
+    background-image: radial-gradient(circle, hsl(var(--primary) / 0.4) 1.5px, transparent 1.5px);
+    background-size: 16px 16px;
+  }
+
+  /* Marquee */
+  @keyframes marquee {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-50%); }
+  }
+  .animate-marquee {
+    animation: marquee 30s linear infinite;
+  }
+
+  /* Intro letter reveal */
+  @keyframes letter-up {
+    0% { transform: translateY(110%); opacity: 0; }
+    100% { transform: translateY(0); opacity: 1; }
+  }
+  .animate-letter {
+    display: inline-block;
+    animation: letter-up 0.7s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+  }
+
+  @keyframes intro-shrink {
+    0% { transform: scale(1); }
+    100% { transform: scale(0.3); opacity: 0; }
+  }
+
+  @keyframes draw-line {
+    from { transform: scaleX(0); }
+    to { transform: scaleX(1); }
+  }
+  .animate-draw {
+    transform-origin: left;
+    animation: draw-line 1.2s cubic-bezier(0.65, 0, 0.35, 1) forwards;
+  }
+
+  /* Subtle floating */
+  @keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-8px); }
+  }
+  .animate-float {
+    animation: float 4s ease-in-out infinite;
+  }
+
+  /* Dock floating */
+  .dock-shadow {
+    box-shadow: 0 20px 60px -10px hsl(0 0% 0% / 0.6), 0 0 0 1px hsl(var(--border));
+  }
+}
