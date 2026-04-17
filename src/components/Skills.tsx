@@ -21,13 +21,23 @@ const Skills = () => {
   ];
 
   return (
-    <section id="about" className="relative py-20 bg-card/50">
+    <section id="about" className="relative py-24 md:py-32">
       <div className="container mx-auto px-4">
         <ScrollReveal>
-          <div className="text-center mb-12">
-            <h2 className="text-4xl md:text-5xl font-bold mb-4 glow-text">Skills & Expertise</h2>
-            <p className="text-muted-foreground text-lg max-w-2xl mx-auto">
-              A versatile creator with expertise across multiple disciplines
+          <div className="mb-12 md:mb-16">
+            <span
+              className="font-handwritten text-2xl md:text-4xl text-primary inline-block mb-2"
+              style={{ transform: "rotate(-2deg)" }}
+            >
+              the arsenal
+            </span>
+            <h2 className="font-display text-6xl md:text-8xl lg:text-[9rem] text-foreground leading-[0.85]">
+              <span className="block">SKILLS</span>
+              <span className="block text-stroke">FORGED</span>
+              <span className="block">IN CHAOS.</span>
+            </h2>
+            <p className="mt-6 text-muted-foreground text-lg max-w-2xl">
+              A versatile creator with deep expertise across thirteen disciplines.
             </p>
           </div>
         </ScrollReveal>
