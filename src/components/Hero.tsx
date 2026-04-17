@@ -1,6 +1,7 @@
-import { Home, Layers, Briefcase, FileText, Mail, Sun } from "lucide-react";
-import profileImg from "@/assets/profile-new.png";
+import { Home, Layers, Briefcase, FileText, Mail } from "lucide-react";
+import profileImg from "@/assets/profile-studio.png";
 import { useEffect, useState } from "react";
+import ThemeToggle from "./ThemeToggle";
 
 const Hero = () => {
   const [mounted, setMounted] = useState(false);
@@ -162,12 +163,7 @@ const Hero = () => {
             </a>
           ))}
           <div className="w-px h-6 bg-border mx-1" />
-          <button
-            aria-label="Theme"
-            className="w-11 h-11 rounded-full flex items-center justify-center text-muted-foreground hover:text-primary hover:bg-primary/10 transition-all"
-          >
-            <Sun className="w-5 h-5" />
-          </button>
+          <ThemeToggle />
         </div>
       </div>
     </section>
