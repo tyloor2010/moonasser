@@ -130,14 +130,14 @@ const Hero = () => {
               </div>
 
               {/* Photo */}
-              <div className="relative w-72 h-96 md:w-80 md:h-[28rem] rounded-2xl overflow-hidden bg-card border border-border animate-float">
+              <div className="relative w-80 h-[26rem] md:w-96 md:h-[32rem] lg:w-[26rem] lg:h-[34rem] rounded-2xl overflow-hidden bg-card border border-border animate-float">
                 <img
                   src={profileImg}
-                  alt="Youssef Salama"
-                  className="w-full h-full object-cover"
+                  alt="Youssef Salama in his studio"
+                  className="w-full h-full object-cover object-top"
                 />
                 {/* Subtle vignette */}
-                <div className="absolute inset-0 bg-gradient-to-t from-background/40 via-transparent to-transparent" />
+                <div className="absolute inset-0 bg-gradient-to-t from-background/60 via-transparent to-transparent" />
               </div>
 
               {/* Floating tag */}
