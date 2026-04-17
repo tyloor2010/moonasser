@@ -1,101 +1,174 @@
-import { ArrowDown, ChevronDown } from "lucide-react";
-import { Button } from "@/components/ui/button";
-import heroBg from "@/assets/hero-bg.jpg";
+import { Home, Layers, Briefcase, FileText, Mail, Sun } from "lucide-react";
 import profileImg from "@/assets/profile-new.png";
 import { useEffect, useState } from "react";
 
 const Hero = () => {
-  const [showContent, setShowContent] = useState(false);
-  const [showSubtext, setShowSubtext] = useState(false);
-  const [showCTA, setShowCTA] = useState(false);
+  const [mounted, setMounted] = useState(false);
+  const [time, setTime] = useState("");
 
   useEffect(() => {
-    const t1 = setTimeout(() => setShowContent(true), 500);
-    const t2 = setTimeout(() => setShowSubtext(true), 1500);
-    const t3 = setTimeout(() => setShowCTA(true), 2500);
-    return () => { clearTimeout(t1); clearTimeout(t2); clearTimeout(t3); };
+    setMounted(true);
+    const updateTime = () => {
+      const now = new Date();
+      const offset = -now.getTimezoneOffset() / 60;
+      const sign = offset >= 0 ? "+" : "";
+      setTime(`UTC${sign}${offset}:00`);
+    };
+    updateTime();
+    const id = setInterval(updateTime, 60000);
+    return () => clearInterval(id);
   }, []);
+
+  const dockItems = [
+    { icon: Home, label: "Home", href: "#home" },
+    { icon: Layers, label: "Skills", href: "#skills" },
+    { icon: Briefcase, label: "Projects", href: "#projects" },
+    { icon: FileText, label: "About", href: "#about" },
+    { icon: Mail, label: "Contact", href: "#contact" },
+  ];
 
   return (
     <section
       id="home"
-      className="relative min-h-screen flex items-center justify-center overflow-hidden"
-      style={{
-        backgroundImage: `url(${heroBg})`,
-        backgroundSize: "cover",
-        backgroundPosition: "center",
-      }}
+      className="relative min-h-screen flex items-center justify-center overflow-hidden bg-background"
     >
-      {/* Dark cinematic overlay */}
-      <div className="absolute inset-0 bg-background/92" />
-      
-      {/* Animated grid lines */}
-      <div className="absolute inset-0 opacity-20">
-        <div className="absolute top-1/4 left-0 right-0 h-px bg-gradient-to-r from-transparent via-primary/40 to-transparent" />
-        <div className="absolute top-3/4 left-0 right-0 h-px bg-gradient-to-r from-transparent via-secondary/30 to-transparent" />
-        <div className="absolute left-1/4 top-0 bottom-0 w-px bg-gradient-to-b from-transparent via-primary/20 to-transparent" />
-        <div className="absolute right-1/4 top-0 bottom-0 w-px bg-gradient-to-b from-transparent via-secondary/20 to-transparent" />
+      {/* Top status bar */}
+      <div className="absolute top-6 left-6 right-6 flex items-center justify-between font-mono-tech text-[10px] tracking-[0.3em] text-muted-foreground z-20">
+        <span>● PORTFOLIO / 2026</span>
+        <span className="hidden md:inline">SCROLL TO EXPLORE ↓</span>
       </div>
 
-      {/* Floating particles */}
-      <div className="absolute inset-0 pointer-events-none">
-        <div className="absolute top-20 left-[15%] w-1 h-1 bg-primary rounded-full animate-pulse" />
-        <div className="absolute top-40 right-[20%] w-1.5 h-1.5 bg-secondary rounded-full animate-pulse" style={{ animationDelay: '1s' }} />
-        <div className="absolute bottom-32 left-[30%] w-1 h-1 bg-accent rounded-full animate-pulse" style={{ animationDelay: '2s' }} />
-        <div className="absolute top-60 right-[35%] w-0.5 h-0.5 bg-primary rounded-full animate-pulse" style={{ animationDelay: '0.5s' }} />
-      </div>
+      <div className="container mx-auto px-6 md:px-12 relative z-10 pt-20 pb-32">
+        <div className="grid lg:grid-cols-12 gap-8 items-center">
+          {/* LEFT: Massive typography */}
+          <div className="lg:col-span-7 space-y-2">
+            {/* Hand-drawn "THIS IS" */}
+            <div
+              className={`transition-all duration-1000 ${
+                mounted ? "opacity-100 translate-y-0" : "opacity-0 translate-y-6"
+              }`}
+            >
+              <span
+                className="font-handwritten text-3xl md:text-5xl text-primary inline-block"
+                style={{ transform: "rotate(-3deg)" }}
+              >
+                this is
+              </span>
+            </div>
 
-      {/* Content */}
-      <div className="relative z-10 container mx-auto px-4 text-center">
-        {/* Opening narration */}
-        <p className={`text-sm tracking-[0.3em] uppercase text-primary/60 font-mono mb-8 transition-all duration-1000 ${showContent ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-4'}`}>
-          Every story begins with a spark...
-        </p>
-        
-        {/* Profile image */}
-        <div className={`mb-8 inline-block transition-all duration-1000 delay-300 ${showContent ? 'opacity-100 scale-100' : 'opacity-0 scale-90'}`}>
-          <div className="relative w-40 h-40 mx-auto mb-6">
-            <div className="absolute inset-0 bg-gradient-to-r from-primary to-secondary rounded-full blur-xl opacity-40 animate-pulse" />
-            <div className="absolute -inset-1 bg-gradient-to-r from-primary via-secondary to-primary rounded-full opacity-60 animate-spin" style={{ animationDuration: '8s' }} />
-            <img
-              src={profileImg}
-              alt="Youssef Salama"
-              className="relative w-full h-full rounded-full object-cover border-2 border-primary/50"
-            />
+            {/* Massive name */}
+            <h1
+              className={`font-display text-7xl md:text-9xl lg:text-[11rem] text-foreground transition-all duration-1000 delay-200 ${
+                mounted ? "opacity-100 translate-y-0" : "opacity-0 translate-y-10"
+              }`}
+            >
+              <span className="block">YOUSSEF</span>
+              <span className="block">SALAMA</span>
+            </h1>
+
+            {/* Hand-drawn role */}
+            <div
+              className={`pt-2 transition-all duration-1000 delay-500 ${
+                mounted ? "opacity-100 translate-y-0" : "opacity-0 translate-y-6"
+              }`}
+            >
+              <span
+                className="font-handwritten text-2xl md:text-4xl text-primary inline-block"
+                style={{ transform: "rotate(-2deg)" }}
+              >
+                AI Products Expert
+              </span>
+            </div>
+
+            {/* Status pills */}
+            <div
+              className={`flex flex-wrap items-center gap-3 pt-8 transition-all duration-1000 delay-700 ${
+                mounted ? "opacity-100 translate-y-0" : "opacity-0 translate-y-6"
+              }`}
+            >
+              <div className="flex items-center gap-2 bg-card border border-border rounded-full px-5 py-2.5">
+                <span className="relative flex h-2 w-2">
+                  <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-green-400 opacity-75" />
+                  <span className="relative inline-flex rounded-full h-2 w-2 bg-green-500" />
+                </span>
+                <span className="text-sm font-medium text-foreground">Available</span>
+              </div>
+
+              <div className="bg-card border border-border rounded-full px-5 py-2.5">
+                <span className="font-mono-tech text-sm text-foreground">{time || "UTC+02:00"}</span>
+              </div>
+
+              <div className="hidden md:block bg-card border border-border rounded-full px-5 py-2.5">
+                <span className="font-mono-tech text-sm text-muted-foreground">
+                  Game Dev · AI · Storyteller
+                </span>
+              </div>
+            </div>
+
+            {/* Dot grid decoration */}
+            <div className="hidden lg:block absolute bottom-32 left-6 w-24 h-16 dot-grid opacity-50" />
+          </div>
+
+          {/* RIGHT: Photo card with frame */}
+          <div className="lg:col-span-5 flex justify-center lg:justify-end">
+            <div
+              className={`relative transition-all duration-1000 delay-300 ${
+                mounted ? "opacity-100 translate-y-0 rotate-0" : "opacity-0 translate-y-12 rotate-3"
+              }`}
+            >
+              {/* Frame brackets */}
+              <div className="absolute -top-4 -left-4 w-16 h-16 border-t-2 border-l-2 border-primary/60 rounded-tl-2xl" />
+              <div className="absolute -bottom-4 -right-4 w-16 h-16 border-b-2 border-r-2 border-primary/60 rounded-br-2xl" />
+
+              {/* Side numbers */}
+              <div className="absolute -left-10 top-1/2 -translate-y-1/2 font-mono-tech text-xs text-muted-foreground tracking-[0.3em] [writing-mode:vertical-rl] rotate-180">
+                4.0
+              </div>
+              <div className="absolute -right-10 bottom-0 font-mono-tech text-xs text-muted-foreground tracking-[0.3em] [writing-mode:vertical-rl]">
+                5.0
+              </div>
+
+              {/* Photo */}
+              <div className="relative w-72 h-96 md:w-80 md:h-[28rem] rounded-2xl overflow-hidden bg-card border border-border animate-float">
+                <img
+                  src={profileImg}
+                  alt="Youssef Salama"
+                  className="w-full h-full object-cover"
+                />
+                {/* Subtle vignette */}
+                <div className="absolute inset-0 bg-gradient-to-t from-background/40 via-transparent to-transparent" />
+              </div>
+
+              {/* Floating tag */}
+              <div className="absolute -top-3 -right-3 bg-primary text-primary-foreground font-mono-tech text-[10px] tracking-widest px-3 py-1.5 rounded-full">
+                CHAPTER 01
+              </div>
+            </div>
           </div>
         </div>
+      </div>
 
-        <h1 className={`text-5xl md:text-8xl font-bold mb-4 transition-all duration-1000 delay-500 ${showContent ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}>
-          <span className="glow-text">Youssef</span>{" "}
-          <span className="glow-text-magenta">Salama</span>
-        </h1>
-
-        <div className={`transition-all duration-1000 ${showSubtext ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-6'}`}>
-          <p className="text-lg md:text-xl text-muted-foreground mb-2">
-            Game Developer · AI Architect · Digital Storyteller
-          </p>
-          <p className="text-sm text-muted-foreground/70 max-w-xl mx-auto mb-8 italic">
-            "I don't just build games — I architect worlds where technology and creativity converge."
-          </p>
-        </div>
-
-        <div className={`flex flex-wrap gap-4 justify-center mb-16 transition-all duration-1000 ${showCTA ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-6'}`}>
-          <Button size="lg" className="bg-primary text-primary-foreground hover:bg-primary/90 shadow-lg shadow-primary/30">
-            <a href="#chapter-1">Begin The Story</a>
-          </Button>
-          <Button
-            size="lg"
-            variant="outline"
-            className="border-primary/50 text-primary hover:bg-primary/10"
+      {/* Floating dock */}
+      <div className="fixed bottom-6 left-1/2 -translate-x-1/2 z-30">
+        <div className="dock-shadow bg-card/90 backdrop-blur-xl rounded-full px-3 py-3 flex items-center gap-1">
+          {dockItems.map(({ icon: Icon, label, href }) => (
+            <a
+              key={label}
+              href={href}
+              aria-label={label}
+              className="w-11 h-11 rounded-full flex items-center justify-center text-muted-foreground hover:text-primary hover:bg-primary/10 transition-all hover:scale-110"
+            >
+              <Icon className="w-5 h-5" />
+            </a>
+          ))}
+          <div className="w-px h-6 bg-border mx-1" />
+          <button
+            aria-label="Theme"
+            className="w-11 h-11 rounded-full flex items-center justify-center text-muted-foreground hover:text-primary hover:bg-primary/10 transition-all"
           >
-            <a href="#contact">Get in Touch</a>
-          </Button>
+            <Sun className="w-5 h-5" />
+          </button>
         </div>
-
-        <a href="#chapter-1" className={`inline-flex flex-col items-center gap-1 transition-all duration-1000 ${showCTA ? 'opacity-100' : 'opacity-0'}`}>
-          <span className="text-xs tracking-widest uppercase text-muted-foreground/50 font-mono">Scroll to begin</span>
-          <ChevronDown className="w-5 h-5 text-primary/60 animate-bounce" />
-        </a>
       </div>
     </section>
   );
