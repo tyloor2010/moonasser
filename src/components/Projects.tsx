@@ -107,7 +107,7 @@ const Projects = () => {
             <h2 className="font-display text-6xl md:text-8xl lg:text-[9rem] text-foreground leading-[0.85]">
               <span className="block">WORLDS</span>
               <span className="block text-stroke">I'VE</span>
-              <span className="block">SHIPPED.</span>
+              <span className="block">SHIPPED</span>
             </h2>
             <p className="mt-6 text-muted-foreground text-lg max-w-2xl">
               Each project is a chapter — a problem solved, a world built, a vision shipped.
