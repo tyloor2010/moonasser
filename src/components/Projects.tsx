@@ -147,7 +147,7 @@ const Projects = () => {
                   {project.description}
                 </p>
                 <div className="flex flex-wrap gap-1.5">
-                  {project.tags.slice(0, 3).map((tag, i) => (
+                  {(project.tags ?? project.tools ?? []).slice(0, 3).map((tag, i) => (
                     <span
                       key={i}
                       className="text-xs px-2.5 py-1 bg-primary/10 text-primary/80 rounded-full border border-primary/15"
