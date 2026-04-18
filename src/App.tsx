@@ -9,6 +9,7 @@ import XZen from "./pages/XZen";
 import NotFound from "./pages/NotFound";
 import { ThemeProvider } from "./components/ThemeProvider";
 import Chatbot from "./components/Chatbot";
+import StoryGuide from "./components/StoryGuide";
 
 const queryClient = new QueryClient();
 
@@ -27,6 +28,7 @@ const App = () => (
             <Route path="*" element={<NotFound />} />
           </Routes>
           <Chatbot />
+          <StoryGuide />
         </BrowserRouter>
       </TooltipProvider>
     </ThemeProvider>
