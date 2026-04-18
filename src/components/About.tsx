@@ -19,7 +19,7 @@ const About = () => {
             <h2 className="font-display text-6xl md:text-8xl lg:text-[9rem] text-foreground leading-[0.85]">
               <span className="block">A KID WHO</span>
               <span className="block text-stroke">DISSECTED</span>
-              <span className="block">GAMES.</span>
+              <span className="block">GAMES</span>
             </h2>
           </div>
         </ScrollReveal>
