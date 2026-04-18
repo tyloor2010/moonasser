@@ -1,4 +1,4 @@
-import { Home, Layers, Briefcase, FileText, Mail } from "lucide-react";
+import { Home, Brain, Briefcase, FileText, Mail } from "lucide-react";
 import profileImg from "@/assets/profile-studio.png";
 import { useEffect, useState } from "react";
 import ThemeToggle from "./ThemeToggle";
@@ -22,7 +22,7 @@ const Hero = () => {
 
   const dockItems = [
     { icon: Home, label: "Home", href: "#home" },
-    { icon: Layers, label: "Skills", href: "#skills" },
+    { icon: Brain, label: "AI Skills", href: "#skills" },
     { icon: Briefcase, label: "Projects", href: "#projects" },
     { icon: FileText, label: "About", href: "#about" },
     { icon: Mail, label: "Contact", href: "#contact" },
@@ -41,8 +41,8 @@ const Hero = () => {
 
       <div className="container mx-auto px-6 md:px-12 relative z-10 pt-20 pb-32">
         <div className="grid lg:grid-cols-12 gap-8 items-center">
-          {/* LEFT: Massive typography */}
-          <div className="lg:col-span-7 space-y-2">
+          {/* LEFT: Massive typography (shifted right so it doesn't collide with photo) */}
+          <div className="lg:col-span-7 space-y-2 lg:pl-12 xl:pl-20">
             {/* Hand-drawn "THIS IS" */}
             <div
               className={`transition-all duration-1000 ${
@@ -59,7 +59,7 @@ const Hero = () => {
 
             {/* Massive name */}
             <h1
-              className={`font-display text-7xl md:text-9xl lg:text-[11rem] text-foreground transition-all duration-1000 delay-200 ${
+              className={`font-display text-6xl md:text-8xl lg:text-[9rem] text-foreground transition-all duration-1000 delay-200 ${
                 mounted ? "opacity-100 translate-y-0" : "opacity-0 translate-y-10"
               }`}
             >
@@ -77,7 +77,7 @@ const Hero = () => {
                 className="font-handwritten text-2xl md:text-4xl text-primary inline-block"
                 style={{ transform: "rotate(-2deg)" }}
               >
-                AI Products Expert
+                AI Engineer
               </span>
             </div>
 
