@@ -106,8 +106,8 @@ const Hero = () => {
               </div>
             </div>
 
-            {/* Dot grid decoration */}
-            <div className="hidden lg:block absolute bottom-32 left-6 w-24 h-16 dot-grid opacity-50" />
+            {/* Animated pulsing dot grid */}
+            <div className="hidden lg:block absolute bottom-32 left-6 w-32 h-20 dot-grid-live" />
           </div>
 
           {/* RIGHT: Photo card with frame */}
