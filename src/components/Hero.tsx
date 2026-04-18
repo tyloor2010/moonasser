@@ -101,7 +101,7 @@ const Hero = () => {
 
               <div className="hidden md:block bg-card border border-border rounded-full px-5 py-2.5">
                 <span className="font-mono-tech text-sm text-muted-foreground">
-                  Game Dev · AI · Storyteller
+                  AI Engineer · Game Dev · Storyteller
                 </span>
               </div>
             </div>
