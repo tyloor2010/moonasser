@@ -34,7 +34,7 @@ const Skills = () => {
             <h2 className="font-display text-6xl md:text-8xl lg:text-[9rem] text-foreground leading-[0.85]">
               <span className="block">SKILLS</span>
               <span className="block text-stroke">FORGED</span>
-              <span className="block">IN CHAOS.</span>
+              <span className="block">IN CHAOS</span>
             </h2>
             <p className="mt-6 text-muted-foreground text-lg max-w-2xl">
               A versatile creator with deep expertise across thirteen disciplines.
