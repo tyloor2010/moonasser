@@ -8,9 +8,10 @@ import { Dialog, DialogContent, DialogHeader, DialogTitle } from "@/components/u
 import truthlessTavern from "@/assets/projects/truthless-tavern.jpg";
 import logoDesign from "@/assets/projects/logo-design.jpg";
 import character3d from "@/assets/projects/3d-character.jpg";
-import aiProject from "@/assets/projects/ai-project.jpg";
-import animationWork from "@/assets/projects/animation-work.jpg";
-import marketing from "@/assets/projects/marketing.jpg";
+import siderDevImg from "@/assets/projects/sider-dev-cinematic.jpg";
+import vitaringImg from "@/assets/projects/vitaring-cinematic.jpg";
+import visionioImg from "@/assets/projects/visionio-cinematic.jpg";
+import betweenPolarsImg from "@/assets/projects/between-polars-cinematic.jpg";
 
 const Projects = () => {
   const [selectedProject, setSelectedProject] = useState<any>(null);

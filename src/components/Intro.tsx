@@ -35,6 +35,7 @@ const Intro = ({ onComplete }: IntroProps) => {
     return () => {
       timers.forEach(clearTimeout);
       clearInterval(interval);
+      stopAmbient();
     };
   }, [onComplete]);
 

@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import { Compass, ChevronRight, ChevronLeft, X, Sparkles, MapPin } from "lucide-react";
+import { unlockAudio, playClick, playBlip, playWhoosh } from "@/lib/sfx";
 
 /**
  * StoryGuide — a friendly narrator that walks visitors through the portfolio
@@ -83,6 +84,8 @@ const StoryGuide = () => {
     const id = setInterval(() => {
       i++;
       setTyped(stop.line.slice(0, i));
+      // Soft typewriter blip every few characters
+      if (i % 3 === 0) playBlip();
       if (i >= stop.line.length) clearInterval(id);
     }, 22);
     return () => clearInterval(id);
@@ -97,6 +100,7 @@ const StoryGuide = () => {
   };
 
   const next = () => {
+    playClick();
     if (isLast) {
       setOpen(false);
       setStep(0);
@@ -109,12 +113,15 @@ const StoryGuide = () => {
 
   const prev = () => {
     if (isFirst) return;
+    playClick();
     const prevStep = step - 1;
     setStep(prevStep);
     goTo(STOPS[prevStep].id);
   };
 
   const start = () => {
+    unlockAudio();
+    playWhoosh(0.7);
     setOpen(true);
     setStep(0);
     setPulse(false);
