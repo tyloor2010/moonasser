@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import { unlockAudio, playWhoosh, playBoom, playClick, playAmbient } from "@/lib/sfx";
 
 interface IntroProps {
   onComplete: () => void;
@@ -10,14 +11,17 @@ const Intro = ({ onComplete }: IntroProps) => {
   const [progress, setProgress] = useState(0);
 
   useEffect(() => {
-    // Cinematic, slower pacing
+    unlockAudio();
+    const stopAmbient = playAmbient();
+
+    // Cinematic, slower pacing — synced with SFX cues
     const timers = [
-      setTimeout(() => setStage(1), 600),    // "this is" appears
-      setTimeout(() => setStage(2), 1800),   // name letters fly in
-      setTimeout(() => setStage(3), 3600),   // role appears
-      setTimeout(() => setStage(4), 4800),   // "press to enter" hint
-      setTimeout(() => setExiting(true), 5800),
-      setTimeout(() => onComplete(), 6800),
+      setTimeout(() => { setStage(1); playWhoosh(0.9); }, 600),
+      setTimeout(() => { setStage(2); playBoom(); }, 1800),
+      setTimeout(() => { setStage(3); playWhoosh(0.6); }, 3600),
+      setTimeout(() => { setStage(4); playClick(); }, 4800),
+      setTimeout(() => { setExiting(true); playWhoosh(1.4); }, 5800),
+      setTimeout(() => { stopAmbient(); onComplete(); }, 6800),
     ];
 
     // Animated progress counter
@@ -31,6 +35,7 @@ const Intro = ({ onComplete }: IntroProps) => {
     return () => {
       timers.forEach(clearTimeout);
       clearInterval(interval);
+      stopAmbient();
     };
   }, [onComplete]);
 

@@ -10,6 +10,7 @@ import NotFound from "./pages/NotFound";
 import { ThemeProvider } from "./components/ThemeProvider";
 import Chatbot from "./components/Chatbot";
 import StoryGuide from "./components/StoryGuide";
+import MuteToggle from "./components/MuteToggle";
 
 const queryClient = new QueryClient();
 
@@ -29,6 +30,7 @@ const App = () => (
           </Routes>
           <Chatbot />
           <StoryGuide />
+          <MuteToggle />
         </BrowserRouter>
       </TooltipProvider>
     </ThemeProvider>

@@ -8,9 +8,10 @@ import { Dialog, DialogContent, DialogHeader, DialogTitle } from "@/components/u
 import truthlessTavern from "@/assets/projects/truthless-tavern.jpg";
 import logoDesign from "@/assets/projects/logo-design.jpg";
 import character3d from "@/assets/projects/3d-character.jpg";
-import aiProject from "@/assets/projects/ai-project.jpg";
-import animationWork from "@/assets/projects/animation-work.jpg";
-import marketing from "@/assets/projects/marketing.jpg";
+import siderDevImg from "@/assets/projects/sider-dev-cinematic.jpg";
+import vitaringImg from "@/assets/projects/vitaring-cinematic.jpg";
+import visionioImg from "@/assets/projects/visionio-cinematic.jpg";
+import betweenPolarsImg from "@/assets/projects/between-polars-cinematic.jpg";
 
 const Projects = () => {
   const [selectedProject, setSelectedProject] = useState<any>(null);
@@ -21,8 +22,7 @@ const Projects = () => {
       category: "Web App",
       description: "AI-powered development assistant platform",
       detailedDescription: "A cutting-edge development platform leveraging AI to accelerate coding workflows, featuring intelligent code suggestions and project scaffolding.",
-      image: aiProject,
-      tags: ["AI", "Web App", "Development"],
+      image: siderDevImg,
       tools: ["React", "TypeScript", "AI Integration"],
       link: "https://siderdev.lovable.app/",
     },
@@ -31,7 +31,7 @@ const Projects = () => {
       category: "Web App",
       description: "Interactive storytelling and exploration platform",
       detailedDescription: "An immersive web experience that blends narrative storytelling with interactive exploration, creating a unique digital journey between contrasting perspectives.",
-      image: animationWork,
+      image: betweenPolarsImg,
       tags: ["Storytelling", "Interactive", "Web Design"],
       tools: ["React", "TypeScript", "Animation"],
       link: "https://betweenthepolars.lovable.app/",
@@ -41,7 +41,7 @@ const Projects = () => {
       category: "Health Tech",
       description: "Health and wellness tracking application",
       detailedDescription: "A comprehensive health tracking platform that monitors wellness metrics, providing insights and recommendations for a healthier lifestyle.",
-      image: marketing,
+      image: vitaringImg,
       tags: ["Health", "Tracking", "Wellness"],
       tools: ["React", "Data Visualization", "API Integration"],
       link: "https://vitaring.lovable.app/",
@@ -51,7 +51,7 @@ const Projects = () => {
       category: "AI/CV",
       description: "Computer vision and tracking solution",
       detailedDescription: "An advanced computer vision application for object tracking and analysis, powered by AI models for real-time visual intelligence.",
-      image: aiProject,
+      image: visionioImg,
       tags: ["Computer Vision", "AI", "Tracking"],
       tools: ["AI/ML", "React", "Real-time Processing"],
       link: "https://visioniotrack.lovable.app/",
