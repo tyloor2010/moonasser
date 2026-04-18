@@ -10,18 +10,38 @@ const Chatbot = () => {
   const [open, setOpen] = useState(false);
   const [input, setInput] = useState("");
   const [loading, setLoading] = useState(false);
+  const [showTeaser, setShowTeaser] = useState(false);
   const [messages, setMessages] = useState<Msg[]>([
     {
       role: "assistant",
       content:
-        "👋 I'm Y.AI — Youssef's personal agent. Ask me about his projects, skills, or how he can help you. اسألني عن مشاريع يوسف أو إزاي يقدر يساعدك.",
+        "👋 أهلاً! أنا Y.AI — الوكيل الشخصي ليوسف. ممكن أعرّفك عليه، أوريك مشاريعه، أو أساعدك تبدأ شغل سوا. تحب نتكلم عن إيه؟",
     },
   ]);
   const scrollRef = useRef<HTMLDivElement>(null);
 
+  // Show a teaser bubble after a delay to invite the user to chat
+  useEffect(() => {
+    const seen = sessionStorage.getItem("chat-teaser-seen");
+    if (seen || open) return;
+    const t = setTimeout(() => setShowTeaser(true), 6000);
+    return () => clearTimeout(t);
+  }, [open]);
+
   useEffect(() => {
     scrollRef.current?.scrollTo({ top: scrollRef.current.scrollHeight, behavior: "smooth" });
   }, [messages, open]);
+
+  const openChat = () => {
+    setOpen(true);
+    setShowTeaser(false);
+    sessionStorage.setItem("chat-teaser-seen", "1");
+  };
+
+  const dismissTeaser = () => {
+    setShowTeaser(false);
+    sessionStorage.setItem("chat-teaser-seen", "1");
+  };
 
   const send = async () => {
     const text = input.trim();
