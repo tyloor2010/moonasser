@@ -129,13 +129,38 @@ const Chatbot = () => {
 
   return (
     <>
+      {/* Teaser bubble */}
+      {showTeaser && !open && (
+        <div className="fixed bottom-40 right-6 z-40 max-w-[260px] bg-card border border-border rounded-2xl rounded-br-sm px-4 py-3 shadow-2xl animate-in fade-in slide-in-from-bottom-2 duration-300">
+          <button
+            onClick={dismissTeaser}
+            aria-label="Dismiss"
+            className="absolute -top-2 -right-2 w-6 h-6 rounded-full bg-muted border border-border flex items-center justify-center text-muted-foreground hover:text-foreground"
+          >
+            <X className="w-3 h-3" />
+          </button>
+          <p className="text-sm text-foreground leading-relaxed">
+            👋 لو تحب أعرّفك على يوسف وشغله، أنا هنا. اضغط واسألني أي حاجة.
+          </p>
+          <button
+            onClick={openChat}
+            className="mt-2 text-xs font-medium text-primary hover:underline"
+          >
+            ابدأ المحادثة →
+          </button>
+        </div>
+      )}
+
       {/* Floating launcher */}
       <button
-        onClick={() => setOpen((v) => !v)}
+        onClick={open ? () => setOpen(false) : openChat}
         aria-label="Open chat with Y.AI"
         className="fixed bottom-24 right-6 z-40 w-14 h-14 rounded-full bg-primary text-primary-foreground shadow-[0_15px_40px_-10px_hsl(var(--primary)/0.6)] flex items-center justify-center hover:scale-110 transition-transform"
       >
         {open ? <X className="w-6 h-6" /> : <MessageSquare className="w-6 h-6" />}
+        {!open && (
+          <span className="absolute -top-1 -right-1 w-3 h-3 bg-[hsl(var(--available-green))] rounded-full border-2 border-background" />
+        )}
       </button>
 
       {/* Panel */}
