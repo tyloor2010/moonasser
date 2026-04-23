@@ -33,27 +33,49 @@ export const subscribeMute = (cb: (muted: boolean) => void) => {
 
 const ensureCtx = (): { ctx: AudioContext; gain: GainNode } | null => {
   if (typeof window === "undefined") return null;
-  if (!ctx) {
-    const AC = window.AudioContext || (window as any).webkitAudioContext;
-    if (!AC) return null;
-    ctx = new AC();
-    masterGain = ctx.createGain();
-    masterGain.gain.value = isMuted() ? 0 : 0.5;
-    masterGain.connect(ctx.destination);
+  try {
+    if (!ctx) {
+      const AC = window.AudioContext || (window as any).webkitAudioContext;
+      if (!AC) return null;
+      ctx = new AC();
+      masterGain = ctx.createGain();
+      masterGain.gain.value = isMuted() ? 0 : 0.5;
+      masterGain.connect(ctx.destination);
+    }
+    if (ctx.state === "suspended") {
+      ctx.resume().catch(() => {});
+    }
+    return { ctx, gain: masterGain! };
+  } catch {
+    return null;
   }
-  if (ctx.state === "suspended") {
-    ctx.resume().catch(() => {});
-  }
-  return { ctx, gain: masterGain! };
 };
 
-/** Call once on first user interaction to unlock audio on iOS/Safari */
+/** Call once on first user interaction to unlock audio on iOS/Safari.
+ *  Also attaches global listeners so the first real user gesture resumes the context. */
 export const unlockAudio = () => {
-  if (unlocked) return;
+  if (unlocked || typeof window === "undefined") return;
   const out = ensureCtx();
   if (!out) return;
+  // Force resume on first gesture
+  out.ctx.resume().catch(() => {});
   unlocked = true;
 };
+
+// Auto-attach gesture listeners so audio reliably unlocks even if unlockAudio()
+// is called before the user has interacted with the page.
+if (typeof window !== "undefined") {
+  const resumeOnGesture = () => {
+    const out = ensureCtx();
+    if (out && out.ctx.state === "suspended") {
+      out.ctx.resume().catch(() => {});
+    }
+    unlocked = true;
+  };
+  ["pointerdown", "touchstart", "keydown", "click"].forEach((evt) => {
+    window.addEventListener(evt, resumeOnGesture, { once: false, passive: true });
+  });
+}
 
 /** Soft cinematic whoosh — used for intro reveals */
 export const playWhoosh = (duration = 1.2) => {
@@ -157,9 +179,9 @@ export const playBlip = () => {
   osc.stop(now + 0.06);
 };
 
-/** Continuous low ambient hum — returns a stop fn */
+/** Continuous low ambient hum — returns a stop fn.
+ *  Note: we always create the nodes; the master gain handles muting so unmuting mid-play works. */
 export const playAmbient = (): (() => void) => {
-  if (isMuted()) return () => {};
   const out = ensureCtx();
   if (!out) return () => {};
   const { ctx, gain } = out;
