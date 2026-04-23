@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
-import { Compass, ChevronRight, ChevronLeft, X, Sparkles, MapPin } from "lucide-react";
+import { Compass, ChevronRight, ChevronLeft, X, MapPin } from "lucide-react";
 import { unlockAudio, playClick, playBlip, playWhoosh } from "@/lib/sfx";
+import mascot from "@/assets/youssef-mascot.png";
 
 /**
  * StoryGuide — a friendly narrator that walks visitors through the portfolio
@@ -140,23 +141,30 @@ const StoryGuide = () => {
         }}
       />
 
-      {/* Floating compass launcher with pulsing ring */}
+      {/* Floating mascot launcher with pulsing ring */}
       <div className="fixed bottom-44 right-6 z-40">
         <button
           onClick={open ? () => setOpen(false) : start}
           aria-label="Open story guide"
-          className={`relative w-14 h-14 rounded-full bg-card border border-border text-primary shadow-[0_15px_40px_-10px_hsl(var(--primary)/0.5)] flex items-center justify-center transition-all duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] hover:scale-110 ${
+          className={`relative w-16 h-16 rounded-full bg-card border-2 border-primary/40 text-primary shadow-[0_15px_40px_-10px_hsl(var(--primary)/0.6)] flex items-center justify-center transition-all duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] hover:scale-110 overflow-hidden ${
             !open ? "animate-ring" : ""
           }`}
         >
           {open ? (
             <X className="w-5 h-5 transition-transform duration-500" />
           ) : (
-            <Compass className="w-6 h-6 transition-transform duration-700 hover:rotate-90" />
+            <img
+              src={mascot}
+              alt="Youssef mascot guide"
+              width={64}
+              height={64}
+              loading="lazy"
+              className="w-full h-full object-cover scale-110"
+            />
           )}
         </button>
         {pulse && !open && (
-          <span className="absolute -top-1 -left-1 bg-primary text-primary-foreground text-[9px] font-mono-tech px-1.5 py-0.5 rounded-full tracking-wider">
+          <span className="absolute -top-1 -left-1 bg-primary text-primary-foreground text-[9px] font-mono-tech px-1.5 py-0.5 rounded-full tracking-wider animate-pulse">
             TOUR
           </span>
         )}
@@ -173,8 +181,15 @@ const StoryGuide = () => {
         {/* Header */}
         <div className="px-5 pt-4 pb-3 flex items-start gap-3 border-b border-border bg-gradient-to-br from-primary/5 to-transparent">
           <div className="relative shrink-0">
-            <div className="w-10 h-10 rounded-full bg-primary/15 flex items-center justify-center text-primary">
-              <Sparkles className="w-4 h-4" />
+            <div className="w-12 h-12 rounded-full bg-primary/15 overflow-hidden border border-primary/30">
+              <img
+                src={mascot}
+                alt="Youssef mascot"
+                width={48}
+                height={48}
+                loading="lazy"
+                className="w-full h-full object-cover scale-110"
+              />
             </div>
             <span className="absolute -bottom-0.5 -right-0.5 w-3 h-3 bg-[hsl(var(--available-green))] rounded-full border-2 border-card" />
           </div>
