@@ -13,7 +13,7 @@ const ChapterDivider = ({ chapter, title, subtitle }: ChapterDividerProps) => {
         <div className="absolute left-0 top-1/2 w-1/4 h-px bg-gradient-to-r from-transparent to-primary/60" />
         <div className="absolute right-0 top-1/2 w-1/4 h-px bg-gradient-to-l from-transparent to-primary/60" />
 
-        <div className="relative z-10 text-center px-8">
+        <div className="relative z-10 text-center px-5 sm:px-8 max-w-full">
           <span className="block font-mono-tech text-[10px] tracking-[0.5em] uppercase text-primary/70 mb-4">
             ● Chapter {String(chapter).padStart(2, "0")}
           </span>
