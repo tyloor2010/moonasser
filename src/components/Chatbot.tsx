@@ -140,7 +140,7 @@ const Chatbot = () => {
             <X className="w-3 h-3" />
           </button>
           <p className="text-sm text-foreground leading-relaxed">
-            👋 لو تحب أعرّفك على يوسف وشغله، أنا هنا. اضغط واسألني أي حاجة.
+            👋 لو تحب أعرّفك على محمد ورحلته في التكنولوجيا، أنا هنا. اضغط واسألني أي حاجة.
           </p>
           <button
             onClick={openChat}
@@ -174,7 +174,7 @@ const Chatbot = () => {
             <div className="flex-1">
               <p className="font-display text-base text-foreground leading-tight">Y.AI</p>
               <p className="font-mono-tech text-[10px] tracking-[0.2em] text-muted-foreground">
-                YOUSSEF'S AGENT · ONLINE
+                MOHAMED'S AGENT · ONLINE
               </p>
             </div>
           </div>
@@ -217,7 +217,7 @@ const Chatbot = () => {
                   send();
                 }
               }}
-              placeholder="Ask about Youssef…"
+              placeholder="Ask about Mohamed…"
               className="flex-1 bg-muted/50 border border-border rounded-full px-4 py-2.5 text-sm text-foreground placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-primary/40"
               disabled={loading}
             />

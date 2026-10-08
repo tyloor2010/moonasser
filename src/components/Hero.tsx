@@ -1,5 +1,5 @@
 import { Home, Brain, Briefcase, FileText, Mail } from "lucide-react";
-import avatarAsset from "@/assets/mohamed-avatar.png.asset.json";
+import profileImg from "@/assets/mohamed-avatar.png";
 import { useEffect, useState } from "react";
 import ThemeToggle from "./ThemeToggle";
 import Avatar3D from "./Avatar3D";
@@ -132,7 +132,7 @@ const Hero = () => {
               {/* Avatar */}
               <div className="relative w-80 h-[26rem] md:w-96 md:h-[32rem] lg:w-[26rem] lg:h-[34rem] rounded-2xl overflow-hidden bg-card border border-border animate-float">
                 <img
-                  src={avatarAsset.url}
+                  src={profileImg}
                   alt="Mohamed Nasser — cartoon avatar with headphones"
                   className="w-full h-full object-cover object-center"
                 />

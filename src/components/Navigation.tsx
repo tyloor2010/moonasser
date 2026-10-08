@@ -1,5 +1,4 @@
 import { useState, useEffect } from "react";
-import { Link } from "react-router-dom";
 import { Menu, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
@@ -18,10 +17,8 @@ const Navigation = () => {
   const navLinks = [
     { href: "#home", label: "Prologue" },
     { href: "#chapter-1", label: "Origin" },
-    { href: "#projects", label: "Creations" },
-    { href: "/portfolio", label: "Portfolio", isPage: true },
-    { href: "#timeline", label: "Journey" },
-    { href: "#gaming-achievements", label: "Gaming" },
+    { href: "#skills", label: "Arsenal" },
+    { href: "#projects", label: "Lab" },
     { href: "#contact", label: "Connect" },
   ];
 
@@ -34,28 +31,18 @@ const Navigation = () => {
       <div className="container mx-auto px-4">
         <div className="flex items-center justify-between h-14">
           <a href="#home" className="text-lg font-bold glow-text font-mono tracking-wider">
-            YS
+            MN
           </a>
 
           <div className="hidden md:flex items-center space-x-6">
             {navLinks.map((link) => (
-              link.isPage ? (
-                <Link
-                  key={link.href}
-                  to={link.href}
-                  className="text-sm text-muted-foreground hover:text-primary transition-colors"
-                >
-                  {link.label}
-                </Link>
-              ) : (
-                <a
-                  key={link.href}
-                  href={link.href}
-                  className="text-sm text-muted-foreground hover:text-primary transition-colors"
-                >
-                  {link.label}
-                </a>
-              )
+              <a
+                key={link.href}
+                href={link.href}
+                className="text-sm text-muted-foreground hover:text-primary transition-colors"
+              >
+                {link.label}
+              </a>
             ))}
           </div>
 
@@ -72,25 +59,14 @@ const Navigation = () => {
         {isMobileMenuOpen && (
           <div className="md:hidden py-4 border-t border-border/30">
             {navLinks.map((link) => (
-              link.isPage ? (
-                <Link
-                  key={link.href}
-                  to={link.href}
-                  className="block py-2 text-sm text-muted-foreground hover:text-primary transition-colors"
-                  onClick={() => setIsMobileMenuOpen(false)}
-                >
-                  {link.label}
-                </Link>
-              ) : (
-                <a
-                  key={link.href}
-                  href={link.href}
-                  className="block py-2 text-sm text-muted-foreground hover:text-primary transition-colors"
-                  onClick={() => setIsMobileMenuOpen(false)}
-                >
-                  {link.label}
-                </a>
-              )
+              <a
+                key={link.href}
+                href={link.href}
+                className="block py-2 text-sm text-muted-foreground hover:text-primary transition-colors"
+                onClick={() => setIsMobileMenuOpen(false)}
+              >
+                {link.label}
+              </a>
             ))}
           </div>
         )}
