@@ -95,11 +95,11 @@ const Projects = () => {
                 className="overflow-hidden bg-card/50 backdrop-blur-sm border-border/50 hover:border-primary transition-all duration-500 group hover:shadow-2xl hover:shadow-primary/20 cursor-pointer hover:-translate-y-2 h-full"
                 onClick={() => setSelectedProject(project)}
               >
-              <div className={`relative overflow-hidden aspect-[4/3] ${project.imageBg ?? ""}`}>
+              <div className={`relative overflow-hidden aspect-square ${project.imageBg ?? ""}`}>
                 <img
                   src={project.image}
                   alt={project.title}
-                  className={`w-full h-full ${project.imageFit === "contain" ? "object-contain" : "object-cover"} group-hover:scale-110 transition-transform duration-700`}
+                  className={`w-full h-full p-5 sm:p-8 box-border ${project.imageFit === "contain" ? "object-contain" : "object-cover"} group-hover:scale-105 transition-transform duration-700`}
                 />
                 {project.link && (
                   <a
@@ -163,11 +163,11 @@ const Projects = () => {
                   <Badge className="w-fit mt-2 bg-primary/90">{selectedProject.category}</Badge>
                 </DialogHeader>
 
-                <div className={`relative aspect-video overflow-hidden rounded-xl border border-primary/20 ${selectedProject.imageBg ?? ""}`}>
+                <div className={`relative aspect-square w-full max-w-md mx-auto overflow-hidden rounded-xl border border-primary/20 ${selectedProject.imageBg ?? ""}`}>
                   <img
                     src={selectedProject.image}
                     alt={selectedProject.title}
-                    className={`w-full h-full ${selectedProject.imageFit === "contain" ? "object-contain" : "object-cover"}`}
+                    className={`w-full h-full p-6 box-border ${selectedProject.imageFit === "contain" ? "object-contain" : "object-cover"}`}
                   />
                 </div>
 
