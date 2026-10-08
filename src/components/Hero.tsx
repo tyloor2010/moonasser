@@ -39,7 +39,7 @@ const Hero = () => {
       </div>
 
       {/* Scroll cue — bottom right, clear of the nav bar and the floating dock */}
-      <div className="hidden md:flex absolute bottom-28 right-8 items-center gap-2 font-mono-tech text-[10px] tracking-[0.3em] text-muted-foreground z-20">
+      <div className="hidden md:flex absolute bottom-10 left-8 items-center gap-2 font-mono-tech text-[10px] tracking-[0.3em] text-muted-foreground z-20">
         SCROLL TO EXPLORE <span className="animate-bounce">↓</span>
       </div>
 
