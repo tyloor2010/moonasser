@@ -2,7 +2,7 @@ import { SOCIALS } from "@/lib/socials";
 
 const Footer = () => {
   return (
-    <footer className="relative py-10 border-t border-border/30 bg-card/30">
+    <footer className="relative pt-10 pb-28 border-t border-border/30 bg-card/30">
       <div className="container mx-auto px-4">
         <div className="flex flex-col items-center gap-5">
           <p className="font-handwritten text-xl text-primary" style={{ transform: "rotate(-2deg)" }}>

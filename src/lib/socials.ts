@@ -12,7 +12,7 @@ export type Social = {
 export const SOCIALS: Social[] = [
   {
     label: "LinkedIn",
-    handle: "mohamed-nasser-377b6b404",
+    handle: "in/mohamed-nasser",
     href: "https://www.linkedin.com/in/mohamed-nasser-377b6b404",
     icon: Linkedin,
   },
@@ -36,7 +36,7 @@ export const SOCIALS: Social[] = [
   },
   {
     label: "SaaS Marketplace",
-    handle: "framer.com/@randomboyz",
+    handle: "@randomboyz",
     href: "https://framer.com/@randomboyz/",
     icon: Rocket,
   },

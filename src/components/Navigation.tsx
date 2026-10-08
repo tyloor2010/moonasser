@@ -34,7 +34,7 @@ const Navigation = () => {
             MN
           </a>
 
-          <div className="hidden md:flex items-center space-x-6">
+          <div className="hidden md:flex items-center space-x-6 md:mr-14">
             {navLinks.map((link) => (
               <a
                 key={link.href}
