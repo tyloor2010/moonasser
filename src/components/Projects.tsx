@@ -1,13 +1,9 @@
 import { useState } from "react";
-import { ExternalLink, Globe } from "lucide-react";
+import { FlaskConical } from "lucide-react";
 import { Card } from "@/components/ui/card";
-import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import ScrollReveal from "./ScrollReveal";
 import { Dialog, DialogContent, DialogHeader, DialogTitle } from "@/components/ui/dialog";
-import truthlessTavern from "@/assets/projects/truthless-tavern.jpg";
-import logoDesign from "@/assets/projects/logo-design.jpg";
-import character3d from "@/assets/projects/3d-character.jpg";
 import siderDevImg from "@/assets/projects/sider-dev-cinematic.jpg";
 import vitaringImg from "@/assets/projects/vitaring-cinematic.jpg";
 import visionioImg from "@/assets/projects/visionio-cinematic.jpg";
@@ -18,73 +14,36 @@ const Projects = () => {
 
   const projects = [
     {
-      title: "Sider Dev",
-      category: "Web App",
-      description: "AI-powered development assistant platform",
-      detailedDescription: "A cutting-edge development platform leveraging AI to accelerate coding workflows, featuring intelligent code suggestions and project scaffolding.",
+      title: "Web Experiments Lab",
+      category: "Web Dev",
+      description: "A growing collection of small websites and UI experiments built while learning front-end development.",
+      detailedDescription: "Instead of following tutorials step by step, I build small experiments — pages, components, and layouts — then break them and rebuild them better. Each one teaches me something new about how the web really works.",
       image: siderDevImg,
-      tools: ["React", "TypeScript", "AI Integration"],
-      link: "https://siderdev.lovable.app/",
+      tools: ["HTML", "CSS", "JavaScript", "React"],
     },
     {
-      title: "Between the Polars",
-      category: "Web App",
-      description: "Interactive storytelling and exploration platform",
-      detailedDescription: "An immersive web experience that blends narrative storytelling with interactive exploration, creating a unique digital journey between contrasting perspectives.",
-      image: betweenPolarsImg,
-      tags: ["Storytelling", "Interactive", "Web Design"],
-      tools: ["React", "TypeScript", "Animation"],
-      link: "https://betweenthepolars.lovable.app/",
-    },
-    {
-      title: "VitaRing",
-      category: "Health Tech",
-      description: "Health and wellness tracking application",
-      detailedDescription: "A comprehensive health tracking platform that monitors wellness metrics, providing insights and recommendations for a healthier lifestyle.",
-      image: vitaringImg,
-      tags: ["Health", "Tracking", "Wellness"],
-      tools: ["React", "Data Visualization", "API Integration"],
-      link: "https://vitaring.lovable.app/",
-    },
-    {
-      title: "VisionIO Track",
-      category: "AI/CV",
-      description: "Computer vision and tracking solution",
-      detailedDescription: "An advanced computer vision application for object tracking and analysis, powered by AI models for real-time visual intelligence.",
+      title: "AI Playground",
+      category: "Artificial Intelligence",
+      description: "Hands-on experiments with AI tools and models to understand how intelligent systems actually think.",
+      detailedDescription: "I explore AI by doing: testing models, writing prompts, automating small tasks, and studying where AI succeeds and fails. The goal is to understand the technology deeply enough to build useful things with it — not just use it.",
       image: visionioImg,
-      tags: ["Computer Vision", "AI", "Tracking"],
-      tools: ["AI/ML", "React", "Real-time Processing"],
-      link: "https://visioniotrack.lovable.app/",
+      tools: ["Python", "AI Models", "Prompt Engineering"],
     },
     {
-      title: "Truthless Tavern",
-      category: "Content",
-      description: "Dark comedy YouTube channel with neon-drenched storytelling",
-      detailedDescription: "A YouTube channel featuring dark comedy narratives brought to life through animation, character design, and voice acting in a neon-cyberpunk aesthetic.",
-      image: truthlessTavern,
-      tags: ["Animation", "Content Creation", "Voice Over"],
-      tools: ["After Effects", "Blender", "Premiere Pro"],
-      link: "https://www.youtube.com/@TruthlessTavern",
+      title: "Security Sandbox",
+      category: "Cybersecurity",
+      description: "A safe learning environment for understanding how systems get attacked — and how to defend them.",
+      detailedDescription: "Cybersecurity fascinates me because it's a puzzle with real stakes. I practice in legal, controlled environments: learning networking basics, Linux, and how vulnerabilities work — always with the defender's mindset.",
+      image: betweenPolarsImg,
+      tools: ["Linux", "Networking", "CTF Challenges"],
     },
     {
-      title: "3D Character Design",
-      category: "3D Design",
-      description: "Cyberpunk-inspired 3D character modeling",
-      detailedDescription: "High-quality 3D character models designed for games and animation with advanced rigging, PBR texturing, and optimized topology.",
-      image: character3d,
-      tags: ["3D Modeling", "Character Design", "Rendering"],
-      tools: ["Blender", "ZBrush", "Substance Painter"],
-      link: "https://www.behance.net/youssefsalama14",
-    },
-    {
-      title: "Brand Logo Design",
-      category: "Design",
-      description: "Modern logo design and brand identity systems",
-      detailedDescription: "Complete brand identity packages including logo design, color schemes, typography, and brand guidelines for tech startups and gaming organizations.",
-      image: logoDesign,
-      tags: ["Graphic Design", "Branding", "Logo Design"],
-      tools: ["Illustrator", "Photoshop", "Figma"],
-      link: "https://www.behance.net/youssefsalama14",
+      title: "Game Prototypes",
+      category: "Game Dev",
+      description: "Small game prototypes exploring mechanics, logic, and what makes interactive experiences fun.",
+      detailedDescription: "Games are where code, design, and storytelling meet. I build small prototypes to learn game loops, physics, and player experience — turning ideas into playable experiments.",
+      image: vitaringImg,
+      tools: ["Game Logic", "Design", "Prototyping"],
     },
   ];
 
@@ -102,22 +61,22 @@ const Projects = () => {
               className="font-handwritten text-2xl md:text-4xl text-primary inline-block mb-2"
               style={{ transform: "rotate(-2deg)" }}
             >
-              the creations
+              the lab
             </span>
             <h2 className="font-display text-6xl md:text-8xl lg:text-[9rem] text-foreground leading-[0.85]">
-              <span className="block">WORLDS</span>
-              <span className="block text-stroke">I'VE</span>
-              <span className="block">SHIPPED</span>
+              <span className="block">THINGS</span>
+              <span className="block text-stroke">I'M</span>
+              <span className="block">BUILDING</span>
             </h2>
             <p className="mt-6 text-muted-foreground text-lg max-w-2xl">
-              Each project is a chapter — a problem solved, a world built, a vision shipped.
+              Every experiment is a lesson — build it, break it, understand it, rebuild it better.
             </p>
           </div>
         </ScrollReveal>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-8">
           {projects.map((project, index) => (
-            <ScrollReveal key={index} delay={index * 100} direction={index % 3 === 0 ? "left" : index % 3 === 1 ? "up" : "right"}>
+            <ScrollReveal key={index} delay={index * 100} direction={index % 2 === 0 ? "left" : "right"}>
               <Card
                 className="overflow-hidden bg-card/50 backdrop-blur-sm border-border/50 hover:border-primary transition-all duration-500 group hover:shadow-2xl hover:shadow-primary/20 cursor-pointer hover:-translate-y-2 h-full"
                 onClick={() => setSelectedProject(project)}
@@ -134,7 +93,7 @@ const Projects = () => {
                 </Badge>
                 <div className="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-all duration-500">
                   <div className="transform translate-y-4 group-hover:translate-y-0 transition-transform duration-500">
-                    <Globe className="w-10 h-10 text-primary drop-shadow-lg" />
+                    <FlaskConical className="w-10 h-10 text-primary drop-shadow-lg" />
                   </div>
                 </div>
               </div>
@@ -147,7 +106,7 @@ const Projects = () => {
                   {project.description}
                 </p>
                 <div className="flex flex-wrap gap-1.5">
-                  {(project.tags ?? project.tools ?? []).slice(0, 3).map((tag, i) => (
+                  {project.tools.slice(0, 3).map((tag, i) => (
                     <span
                       key={i}
                       className="text-xs px-2.5 py-1 bg-primary/10 text-primary/80 rounded-full border border-primary/15"
@@ -173,7 +132,7 @@ const Projects = () => {
                   </DialogTitle>
                   <Badge className="w-fit mt-2 bg-primary/90">{selectedProject.category}</Badge>
                 </DialogHeader>
-                
+
                 <div className="relative aspect-video overflow-hidden rounded-xl border border-primary/20">
                   <img
                     src={selectedProject.image}
@@ -193,13 +152,6 @@ const Projects = () => {
                     </div>
                   ))}
                 </div>
-
-                <Button className="w-full h-12 text-base shadow-lg shadow-primary/20" asChild>
-                  <a href={selectedProject.link} target="_blank" rel="noopener noreferrer">
-                    <ExternalLink className="mr-2 h-4 w-4" />
-                    Visit Project
-                  </a>
-                </Button>
               </div>
             )}
           </DialogContent>
