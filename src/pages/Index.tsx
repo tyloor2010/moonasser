@@ -1,14 +1,14 @@
-import { useState } from "react";
+import { useState, lazy, Suspense } from "react";
+const Skills = lazy(() => import("@/components/Skills"));
+const Projects = lazy(() => import("@/components/Projects"));
+const Videos = lazy(() => import("@/components/Videos"));
+const Contact = lazy(() => import("@/components/Contact"));
+const Footer = lazy(() => import("@/components/Footer"));
 import Navigation from "@/components/Navigation";
 import Hero from "@/components/Hero";
 import Intro from "@/components/Intro";
 import About from "@/components/About";
 import ChapterDivider from "@/components/ChapterDivider";
-import Skills from "@/components/Skills";
-import Projects from "@/components/Projects";
-import Videos from "@/components/Videos";
-import Contact from "@/components/Contact";
-import Footer from "@/components/Footer";
 
 const Index = () => {
   const [introDone, setIntroDone] = useState(false);
@@ -25,6 +25,7 @@ const Index = () => {
       <ChapterDivider chapter={1} title="The Origin" subtitle="Where curiosity began..." />
       <About />
 
+      <Suspense fallback={<div className="min-h-screen" />}>
       {/* Chapter 2: The Arsenal */}
       <ChapterDivider chapter={2} title="The Arsenal" subtitle="Skills in progress" />
       <Skills />
@@ -41,6 +42,7 @@ const Index = () => {
       <ChapterDivider chapter={5} title="Connect" subtitle="Let's write the next chapter together" />
       <Contact />
       <Footer />
+      </Suspense>
     </div>
   );
 };

@@ -11,13 +11,16 @@ let masterGain: GainNode | null = null;
 let unlocked = false;
 const listeners = new Set<(muted: boolean) => void>();
 
+let mutedCache: boolean | null = null;
 export const isMuted = (): boolean => {
   if (typeof window === "undefined") return false;
-  return localStorage.getItem(MUTE_KEY) === "1";
+  if (mutedCache === null) mutedCache = localStorage.getItem(MUTE_KEY) === "1";
+  return mutedCache;
 };
 
 export const setMuted = (muted: boolean) => {
   if (typeof window === "undefined") return;
+  mutedCache = muted;
   localStorage.setItem(MUTE_KEY, muted ? "1" : "0");
   if (masterGain && ctx) {
     masterGain.gain.cancelScheduledValues(ctx.currentTime);
@@ -37,7 +40,7 @@ const ensureCtx = (): { ctx: AudioContext; gain: GainNode } | null => {
     if (!ctx) {
       const AC = window.AudioContext || (window as any).webkitAudioContext;
       if (!AC) return null;
-      ctx = new AC();
+      ctx = new AC({ latencyHint: "interactive" });
       masterGain = ctx.createGain();
       masterGain.gain.value = isMuted() ? 0 : 0.5;
       masterGain.connect(ctx.destination);
@@ -72,10 +75,24 @@ if (typeof window !== "undefined") {
     }
     unlocked = true;
   };
-  ["pointerdown", "touchstart", "keydown", "click"].forEach((evt) => {
+  ["pointerdown", "touchstart", "keydown"].forEach((evt) => {
     window.addEventListener(evt, resumeOnGesture, { once: false, passive: true });
   });
 }
+
+const noiseCache = new Map<number, AudioBuffer>();
+const getNoise = (c: AudioContext, duration: number) => {
+  const key = Math.round(duration * 100);
+  let b = noiseCache.get(key);
+  if (!b) {
+    const size = Math.floor(c.sampleRate * duration);
+    b = c.createBuffer(1, size, c.sampleRate);
+    const d = b.getChannelData(0);
+    for (let i = 0; i < size; i++) d[i] = (Math.random() * 2 - 1) * 0.5;
+    noiseCache.set(key, b);
+  }
+  return b;
+};
 
 /** Soft cinematic whoosh — used for intro reveals */
 export const playWhoosh = (duration = 1.2) => {
@@ -86,10 +103,7 @@ export const playWhoosh = (duration = 1.2) => {
   const now = ctx.currentTime;
 
   // Filtered noise
-  const bufferSize = ctx.sampleRate * duration;
-  const buffer = ctx.createBuffer(1, bufferSize, ctx.sampleRate);
-  const data = buffer.getChannelData(0);
-  for (let i = 0; i < bufferSize; i++) data[i] = (Math.random() * 2 - 1) * 0.5;
+  const buffer = getNoise(ctx, duration);
 
   const noise = ctx.createBufferSource();
   noise.buffer = buffer;
