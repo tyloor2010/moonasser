@@ -110,6 +110,7 @@
     @apply border-border;
   }
 
+  html { overflow-x: clip; }
   body {
     @apply bg-background text-foreground;
     overflow-x: clip;
