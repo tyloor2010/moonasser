@@ -140,7 +140,7 @@ const Chatbot = () => {
             <X className="w-3 h-3" />
           </button>
           <p className="text-sm text-foreground leading-relaxed">
-            👋 لو تحب أعرّفك على يوسف وشغله، أنا هنا. اضغط واسألني أي حاجة.
+            👋 لو تحب أعرّفك على محمد ورحلته في التكنولوجيا، أنا هنا. اضغط واسألني أي حاجة.
           </p>
           <button
             onClick={openChat}
