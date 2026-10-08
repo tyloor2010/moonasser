@@ -99,7 +99,7 @@ const Projects = () => {
                 <img
                   src={project.image}
                   alt={project.title}
-                  className={`w-full h-full p-5 sm:p-8 box-border ${project.imageFit === "contain" ? "object-contain" : "object-cover"} group-hover:scale-105 transition-transform duration-700`}
+                  className={`w-full h-full ${project.imageFit === "contain" ? "object-contain" : "object-cover"} group-hover:scale-105 transition-transform duration-700`}
                 />
                 {project.link && (
                   <a
@@ -167,7 +167,7 @@ const Projects = () => {
                   <img
                     src={selectedProject.image}
                     alt={selectedProject.title}
-                    className={`w-full h-full p-6 box-border ${selectedProject.imageFit === "contain" ? "object-contain" : "object-cover"}`}
+                    className={`w-full h-full ${selectedProject.imageFit === "contain" ? "object-contain" : "object-cover"}`}
                   />
                 </div>
 
