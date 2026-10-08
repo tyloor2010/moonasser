@@ -63,9 +63,8 @@ const Projects = () => {
       tools: ["React", "Lovable", "Web Platform"],
     },
     {
-
-    {
       title: "Web Experiments Lab",
+
       category: "Web Dev",
       description: "A growing collection of small websites and UI experiments built while learning front-end development.",
       detailedDescription: "Instead of following tutorials step by step, I build small experiments — pages, components, and layouts — then break them and rebuild them better. Each one teaches me something new about how the web really works.",
