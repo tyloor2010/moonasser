@@ -18,10 +18,8 @@ const Navigation = () => {
   const navLinks = [
     { href: "#home", label: "Prologue" },
     { href: "#chapter-1", label: "Origin" },
-    { href: "#projects", label: "Creations" },
-    { href: "/portfolio", label: "Portfolio", isPage: true },
-    { href: "#timeline", label: "Journey" },
-    { href: "#gaming-achievements", label: "Gaming" },
+    { href: "#skills", label: "Arsenal" },
+    { href: "#projects", label: "Lab" },
     { href: "#contact", label: "Connect" },
   ];
 
@@ -34,7 +32,7 @@ const Navigation = () => {
       <div className="container mx-auto px-4">
         <div className="flex items-center justify-between h-14">
           <a href="#home" className="text-lg font-bold glow-text font-mono tracking-wider">
-            YS
+            MN
           </a>
 
           <div className="hidden md:flex items-center space-x-6">
