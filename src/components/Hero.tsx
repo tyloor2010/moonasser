@@ -1,4 +1,4 @@
-import { Home, Brain, Briefcase, FileText, Mail } from "lucide-react";
+import { Home, Brain, Briefcase, FileText, Mail, MapPin } from "lucide-react";
 import profileImg from "@/assets/mohamed-avatar.png";
 import { useEffect, useState } from "react";
 import ThemeToggle from "./ThemeToggle";
@@ -9,14 +9,19 @@ const Hero = () => {
 
   useEffect(() => {
     setMounted(true);
-    const updateTime = () => {
-      const now = new Date();
-      const offset = -now.getTimezoneOffset() / 60;
-      const sign = offset >= 0 ? "+" : "";
-      setTime(`UTC${sign}${offset}:00`);
+    const updateClock = () => {
+      setClock(
+        new Intl.DateTimeFormat("en-GB", {
+          hour: "2-digit",
+          minute: "2-digit",
+          second: "2-digit",
+          hour12: false,
+          timeZone: "Africa/Cairo",
+        }).format(new Date())
+      );
     };
-    updateTime();
-    const id = setInterval(updateTime, 60000);
+    updateClock();
+    const id = setInterval(updateClock, 1000);
     return () => clearInterval(id);
   }, []);
 
