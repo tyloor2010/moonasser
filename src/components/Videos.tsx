@@ -190,7 +190,7 @@ const Videos = () => {
           </div>
 
           {/* The stage — one video at a time */}
-          <div className="relative w-[92vw] max-w-5xl aspect-video rounded-2xl overflow-hidden border border-border/50 bg-black shadow-2xl shadow-primary/10">
+          <div className="relative w-[92vw] max-w-5xl h-[68vh] md:h-auto md:aspect-video rounded-2xl overflow-hidden border border-border/50 bg-black shadow-2xl shadow-primary/10">
             {videos.map((v, i) => (
               <div
                 key={v.title}
@@ -253,7 +253,7 @@ const Videos = () => {
           </div>
 
           {/* Progress rail */}
-          <div className="absolute right-4 md:right-8 top-1/2 -translate-y-1/2 flex flex-col items-center gap-2">
+          <div className="absolute right-4 md:right-8 top-1/2 -translate-y-1/2 hidden sm:flex flex-col items-center gap-2">
             {videos.map((v, i) => (
               <div
                 key={v.title}
