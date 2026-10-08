@@ -39,8 +39,8 @@ const Intro = ({ onComplete }: IntroProps) => {
     };
   }, [onComplete]);
 
-  const word1 = "YOUSSEF";
-  const word2 = "SALAMA";
+  const word1 = "MOHAMED";
+  const word2 = "NASSER";
 
   return (
     <div
@@ -120,7 +120,7 @@ const Intro = ({ onComplete }: IntroProps) => {
             }`}
             style={{ transform: "rotate(-2deg)" }}
           >
-            AI Engineer
+            Future Tech Builder
           </p>
           <div
             className={`h-0.5 bg-primary mt-1 mx-auto ${stage >= 3 ? "animate-draw" : "scale-x-0"}`}

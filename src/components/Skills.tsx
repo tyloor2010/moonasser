@@ -1,27 +1,22 @@
-import { Code, Mic, Palette, Box, Film, Sparkles, TrendingUp, Cpu, Gamepad2, TrendingUpDown, FileText, Bug, Shield } from "lucide-react";
+import { Code, Globe, Brain, Bot, Shield, Gamepad2, Palette, Puzzle } from "lucide-react";
 import { Card } from "@/components/ui/card";
 import { Progress } from "@/components/ui/progress";
 import ScrollReveal from "./ScrollReveal";
 
 const Skills = () => {
   const skills = [
-    { icon: <Cpu className="w-8 h-8" />, title: "AI Engineering", description: "Building intelligent systems and blockchain solutions for the future", proficiency: 95, tools: "Solidity, Python, TensorFlow" },
-    { icon: <Shield className="w-8 h-8" />, title: "Ethical Hacking", description: "Cybersecurity expertise in penetration testing and security analysis", proficiency: 92, tools: "Kali Linux, Metasploit, Burp Suite" },
-    { icon: <TrendingUpDown className="w-8 h-8" />, title: "Crypto Trading & Analysis", description: "Cryptocurrency trading and market analysis expertise", proficiency: 90, tools: "TradingView, DeFi Protocols" },
-    { icon: <Gamepad2 className="w-8 h-8" />, title: "EA Sports Player", description: "Professional gaming and competitive esports", proficiency: 98, tools: "EA FC 25, FIFA Series" },
-    { icon: <Code className="w-8 h-8" />, title: "Gaming Development", description: "Creating immersive gaming experiences and mechanics", proficiency: 85, tools: "Unity, Unreal Engine" },
-    { icon: <Bug className="w-8 h-8" />, title: "Game Testing", description: "Quality assurance and bug detection for gaming experiences", proficiency: 89, tools: "JIRA, TestRail, Bug Tracking" },
-    { icon: <FileText className="w-8 h-8" />, title: "SEO Writing", description: "Optimized content writing for search engines and engagement", proficiency: 88, tools: "SEMrush, Ahrefs, WordPress" },
-    { icon: <Mic className="w-8 h-8" />, title: "Voice Over", description: "Professional voice acting for games, animations, and content", proficiency: 92, tools: "Adobe Audition, Pro Tools" },
-    { icon: <TrendingUp className="w-8 h-8" />, title: "Marketing", description: "Strategic content marketing and brand development", proficiency: 87, tools: "Social Media, Analytics" },
-    { icon: <Sparkles className="w-8 h-8" />, title: "Content Creation", description: "Engaging stories and content for digital platforms", proficiency: 93, tools: "Premiere Pro, DaVinci" },
-    { icon: <Palette className="w-8 h-8" />, title: "Graphic Design", description: "Visual design and branding for modern projects", proficiency: 90, tools: "Photoshop, Illustrator" },
-    { icon: <Box className="w-8 h-8" />, title: "3D Modeling", description: "Creating immersive 3D assets and environments", proficiency: 94, tools: "Blender, ZBrush, Maya" },
-    { icon: <Film className="w-8 h-8" />, title: "Animation", description: "Bringing characters and stories to life through motion", proficiency: 91, tools: "After Effects, Blender" },
+    { icon: <Code className="w-8 h-8" />, title: "Programming", description: "Learning to code by building real things, not just reading theory", proficiency: 80, tools: "Python, JavaScript" },
+    { icon: <Globe className="w-8 h-8" />, title: "Web Development", description: "Creating modern, intuitive websites and web experiences", proficiency: 78, tools: "HTML, CSS, React" },
+    { icon: <Brain className="w-8 h-8" />, title: "Artificial Intelligence", description: "Exploring how AI works and how it can solve real-world problems", proficiency: 72, tools: "Python, AI Tools, Prompting" },
+    { icon: <Shield className="w-8 h-8" />, title: "Cybersecurity", description: "Understanding how systems break — and how to protect them", proficiency: 68, tools: "Linux, Networking Basics" },
+    { icon: <Bot className="w-8 h-8" />, title: "Robotics", description: "Where code meets the physical world — sensors, logic, and motion", proficiency: 65, tools: "Arduino, Electronics" },
+    { icon: <Gamepad2 className="w-8 h-8" />, title: "Game Development", description: "Building interactive experiences and learning game logic", proficiency: 70, tools: "Game Engines, Logic Design" },
+    { icon: <Palette className="w-8 h-8" />, title: "Design & UX", description: "Tech should look modern and feel smooth — not just work", proficiency: 75, tools: "Figma, UI Principles" },
+    { icon: <Puzzle className="w-8 h-8" />, title: "Problem Solving", description: "Breaking big challenges into small, solvable pieces", proficiency: 88, tools: "Logic, Experimentation" },
   ];
 
   return (
-    <section id="about" className="relative py-24 md:py-32">
+    <section id="skills" className="relative py-24 md:py-32">
       <div className="container mx-auto px-4">
         <ScrollReveal>
           <div className="mb-12 md:mb-16">
@@ -33,11 +28,11 @@ const Skills = () => {
             </span>
             <h2 className="font-display text-6xl md:text-8xl lg:text-[9rem] text-foreground leading-[0.85]">
               <span className="block">SKILLS</span>
-              <span className="block text-stroke">FORGED</span>
-              <span className="block">IN CHAOS</span>
+              <span className="block text-stroke">IN</span>
+              <span className="block">PROGRESS</span>
             </h2>
             <p className="mt-6 text-muted-foreground text-lg max-w-2xl">
-              A versatile creator with deep expertise across thirteen disciplines.
+              Not mastered — growing. Every bar here moves a little further each month.
             </p>
           </div>
         </ScrollReveal>
