@@ -12,6 +12,9 @@ import reel1 from "@/assets/videos/Mohamed_Nasser_Reel.mp4.asset.json";
 import reel2 from "@/assets/videos/Mohamed_Nasser_Reel-2.mp4.asset.json";
 import websitePreview from "@/assets/videos/Mohamed_Nasser_Website_Preview.mp4.asset.json";
 import mooTeam from "@/assets/videos/Moo_Team_Site_Overview.mp4.asset.json";
+import vesionTrack from "@/assets/videos/Vesion_Track_Ai_ITC_2026_Version.mp4.asset.json";
+import realSatPrep from "@/assets/videos/RealSATPrep_Intro.mp4.asset.json";
+import stemerZone from "@/assets/videos/StemerZone.mp4.asset.json";
 
 type VideoItem = {
   title: string;
@@ -28,6 +31,13 @@ const videos: VideoItem[] = [
     description: "A full walkthrough of the Moo Team website — every section, every interaction, captured in motion.",
     src: mooTeam.url,
     duration: "0:48",
+  },
+  {
+    title: "StemerZone — Showcase",
+    category: "Project Showcase",
+    description: "A full look at StemerZone in motion — the interface, the flow, the feel.",
+    src: stemerZone.url,
+    duration: "0:20",
   },
   {
     title: "Mohamed Nasser — Reel",
@@ -65,11 +75,25 @@ const videos: VideoItem[] = [
     duration: "0:16",
   },
   {
+    title: "Vesion Track — AI ITC 2026",
+    category: "Motion Design",
+    description: "The extended version track for AI ITC 2026 — nearly two minutes of motion, built end to end.",
+    src: vesionTrack.url,
+    duration: "1:56",
+  },
+  {
     title: "POV Reel",
     category: "Personal Reel",
     description: "A point-of-view reel — a day in the life of a student who builds.",
     src: povReel.url,
     duration: "0:12",
+  },
+  {
+    title: "RealSATPrep — Intro",
+    category: "Motion Design",
+    description: "The intro animation for RealSATPrep — ten seconds that open the experience.",
+    src: realSatPrep.url,
+    duration: "0:10",
   },
   {
     title: "MouSaSAT — Intro",
