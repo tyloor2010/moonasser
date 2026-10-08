@@ -56,8 +56,8 @@ const Intro = ({ onComplete }: IntroProps) => {
       <div className="absolute bottom-24 right-12 w-24 h-24 dot-grid-live" />
 
       {/* Top counter */}
-      <div className="absolute top-8 left-8 font-mono-tech text-xs text-muted-foreground tracking-[0.3em] flex items-center gap-2">
-        <span className="relative flex h-2 w-2">
+      <div className="absolute top-8 left-8 max-sm:right-16 font-mono-tech text-[10px] sm:text-xs text-muted-foreground tracking-[0.18em] sm:tracking-[0.3em] flex items-center gap-2 whitespace-nowrap overflow-hidden">
+        <span className="relative flex h-2 w-2 shrink-0">
           <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75" />
           <span className="relative inline-flex rounded-full h-2 w-2 bg-primary" />
         </span>
