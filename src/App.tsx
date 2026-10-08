@@ -7,7 +7,6 @@ import Index from "./pages/Index";
 import NotFound from "./pages/NotFound";
 import { ThemeProvider } from "./components/ThemeProvider";
 import Chatbot from "./components/Chatbot";
-import MuteToggle from "./components/MuteToggle";
 
 const queryClient = new QueryClient();
 
