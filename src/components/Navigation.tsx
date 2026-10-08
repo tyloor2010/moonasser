@@ -67,7 +67,6 @@ const Navigation = () => {
               >
                 {link.label}
               </a>
-              )
             ))}
           </div>
         )}
