@@ -25,7 +25,7 @@ const Navigation = () => {
   return (
     <nav
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 ${
-        isScrolled ? "bg-card/80 backdrop-blur-lg border-b border-border/30" : "bg-transparent"
+        isScrolled || isMobileMenuOpen ? "bg-card/80 backdrop-blur-lg border-b border-border/30" : "bg-transparent"
       }`}
     >
       <div className="container mx-auto px-4">
@@ -62,7 +62,7 @@ const Navigation = () => {
         </div>
 
         {isMobileMenuOpen && (
-          <div className="md:hidden py-4 border-t border-border/30">
+          <div className="md:hidden py-4 border-t border-border/30 bg-card/95 backdrop-blur-xl shadow-xl">
             {navLinks.map((link) => (
               <a
                 key={link.href}
