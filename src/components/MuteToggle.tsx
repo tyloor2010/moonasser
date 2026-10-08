@@ -4,7 +4,6 @@ import { isMuted, setMuted, subscribeMute, unlockAudio, playClick } from "@/lib/
 
 const MuteToggle = () => {
   const [muted, setMutedState] = useState<boolean>(true);
-  const [chatOpen, setChatOpen] = useState<boolean>(false);
 
   useEffect(() => {
     setMutedState(isMuted());
@@ -12,13 +11,6 @@ const MuteToggle = () => {
     return () => {
       unsub();
     };
-  }, []);
-
-  // Step aside while the chat panel is open so nothing ever sits on top of it
-  useEffect(() => {
-    const onChat = (e: Event) => setChatOpen(Boolean((e as CustomEvent).detail));
-    window.addEventListener("chat-panel-toggle", onChat);
-    return () => window.removeEventListener("chat-panel-toggle", onChat);
   }, []);
 
   const toggle = () => {
@@ -34,8 +26,8 @@ const MuteToggle = () => {
       aria-label={muted ? "Unmute sound" : "Mute sound"}
       title={muted ? "Sound off — click to unmute" : "Sound on — click to mute"}
       className={`group inline-flex shrink-0 items-center gap-2 rounded-full border bg-card/70 py-1.5 pl-1.5 pr-2.5 backdrop-blur-md transition-all duration-500 hover:shadow-[0_0_26px_-8px_hsl(var(--primary)/0.7)] md:pr-3.5 ${
-        chatOpen ? "pointer-events-none opacity-0" : ""
-      } ${muted ? "border-border/70" : "border-primary/45"}`}
+        muted ? "border-border/70" : "border-primary/45"
+      }`}
     >
       {/* Icon disc */}
       <span
