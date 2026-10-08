@@ -89,6 +89,13 @@ const videos: VideoItem[] = [
     duration: "0:12",
   },
   {
+    title: "RealSATPrep — Intro",
+    category: "Motion Design",
+    description: "The intro animation for RealSATPrep — ten seconds that open the experience.",
+    src: realSatPrep.url,
+    duration: "0:10",
+  },
+  {
     title: "MouSaSAT — Intro",
     category: "Motion Design",
     description: "The opening sting for MouSaSAT — five seconds that set the tone.",
