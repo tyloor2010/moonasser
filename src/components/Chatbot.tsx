@@ -23,6 +23,12 @@ const Chatbot = () => {
     scrollRef.current?.scrollTo({ top: scrollRef.current.scrollHeight, behavior: "smooth" });
   }, [messages, open]);
 
+  // Let the side sound tab step aside while the panel is open
+  useEffect(() => {
+    window.dispatchEvent(new CustomEvent("chat-panel-toggle", { detail: open }));
+  }, [open]);
+
+
   const openChat = () => {
     setOpen(true);
   };

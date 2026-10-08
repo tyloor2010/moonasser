@@ -253,7 +253,7 @@ const Videos = () => {
           </div>
 
           {/* Progress rail */}
-          <div className="absolute right-4 md:right-8 top-1/2 -translate-y-1/2 hidden sm:flex flex-col items-center gap-2">
+          <div className="absolute left-3 md:left-6 top-1/2 -translate-y-1/2 hidden sm:flex flex-col items-center gap-2">
             {videos.map((v, i) => (
               <div
                 key={v.title}
