@@ -25,14 +25,19 @@ const Navigation = () => {
   return (
     <nav
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 ${
-        isScrolled ? "bg-card/80 backdrop-blur-lg border-b border-border/30" : "bg-transparent"
+        isScrolled || isMobileMenuOpen ? "bg-card/80 backdrop-blur-lg border-b border-border/30" : "bg-transparent"
       }`}
     >
       <div className="container mx-auto px-4">
-        <div className="flex items-center justify-between h-14">
-          <a href="#home" className="text-lg font-bold glow-text font-mono tracking-wider">
-            MN
-          </a>
+        <div className="flex items-center justify-between h-14 pr-14 md:pr-0">
+          <div className="flex items-center gap-3">
+            <a href="#home" className="text-lg font-bold glow-text font-mono tracking-wider">
+              MN
+            </a>
+            <span className="hidden sm:flex items-center font-mono-tech text-[10px] tracking-[0.3em] text-muted-foreground">
+              ● PORTFOLIO / 2026
+            </span>
+          </div>
 
           <div className="hidden md:flex items-center space-x-6 md:mr-14">
             {navLinks.map((link) => (
@@ -57,7 +62,7 @@ const Navigation = () => {
         </div>
 
         {isMobileMenuOpen && (
-          <div className="md:hidden py-4 border-t border-border/30">
+          <div className="md:hidden py-4 border-t border-border/30 bg-card/95 backdrop-blur-xl shadow-xl">
             {navLinks.map((link) => (
               <a
                 key={link.href}

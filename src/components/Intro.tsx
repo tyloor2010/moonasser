@@ -64,7 +64,7 @@ const Intro = ({ onComplete }: IntroProps) => {
         BOOTING / 2026
       </div>
 
-      <div className="absolute top-8 right-8 font-mono-tech text-xs text-muted-foreground tracking-[0.3em]">
+      <div className="absolute top-8 right-20 font-mono-tech text-xs text-muted-foreground tracking-[0.3em]">
         PORTFOLIO V.4.0
       </div>
 

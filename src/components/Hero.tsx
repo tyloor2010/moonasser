@@ -33,10 +33,6 @@ const Hero = () => {
       id="home"
       className="relative min-h-screen flex items-center justify-center overflow-hidden bg-background"
     >
-      {/* Top status bar */}
-      <div className="absolute top-6 left-6 flex items-center font-mono-tech text-[10px] tracking-[0.3em] text-muted-foreground z-20">
-        <span>● PORTFOLIO / 2026</span>
-      </div>
 
       {/* Scroll cue — bottom right, clear of the nav bar and the floating dock */}
       <div className="hidden md:flex absolute bottom-10 left-8 items-center gap-2 font-mono-tech text-[10px] tracking-[0.3em] text-muted-foreground z-20">
