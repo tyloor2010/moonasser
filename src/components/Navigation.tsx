@@ -1,6 +1,8 @@
 import { useState, useEffect } from "react";
 import { Menu, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import MuteToggle from "./MuteToggle";
+
 
 const Navigation = () => {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -40,7 +42,7 @@ const Navigation = () => {
             </span>
           </div>
 
-          <div className="hidden md:flex items-center space-x-6">
+          <div className="hidden md:flex ml-auto items-center space-x-6">
             {navLinks.map((link) => (
               <a
                 key={link.href}
@@ -52,14 +54,18 @@ const Navigation = () => {
             ))}
           </div>
 
-          <Button
-            variant="ghost"
-            size="icon"
-            className="md:hidden"
-            onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
-          >
-            {isMobileMenuOpen ? <X /> : <Menu />}
-          </Button>
+          <div className="ml-auto flex items-center gap-1.5 md:ml-5 md:gap-3">
+            <MuteToggle />
+            <Button
+              variant="ghost"
+              size="icon"
+              className="-mr-2 md:hidden"
+              onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
+            >
+              {isMobileMenuOpen ? <X /> : <Menu />}
+            </Button>
+          </div>
+
         </div>
 
         {isMobileMenuOpen && (
