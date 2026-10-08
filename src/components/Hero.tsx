@@ -29,7 +29,7 @@ const Hero = () => {
     { icon: Home, label: "Home", href: "#home" },
     { icon: Brain, label: "Skills", href: "#skills" },
     { icon: Briefcase, label: "Projects", href: "#projects" },
-    { icon: FileText, label: "About", href: "#about" },
+    { icon: FileText, label: "About", href: "#chapter-1" },
     { icon: Mail, label: "Contact", href: "#contact" },
   ];
 
