@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { FlaskConical } from "lucide-react";
+import { FlaskConical, ExternalLink } from "lucide-react";
 import { Card } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import ScrollReveal from "./ScrollReveal";
@@ -8,13 +8,64 @@ import siderDevImg from "@/assets/projects/sider-dev-cinematic.jpg";
 import vitaringImg from "@/assets/projects/vitaring-cinematic.jpg";
 import visionioImg from "@/assets/projects/visionio-cinematic.jpg";
 import betweenPolarsImg from "@/assets/projects/between-polars-cinematic.jpg";
+import siderEduLogo from "@/assets/projects/sideredu-logo.jpg";
+import mousasatLogo from "@/assets/projects/mousasat-logo.png";
+import realsatprepLogo from "@/assets/projects/realsatprep-logo.png";
+import siderIgcseLogo from "@/assets/projects/siderigcse-logo.png";
+
+
 
 const Projects = () => {
   const [selectedProject, setSelectedProject] = useState<any>(null);
 
   const projects = [
     {
+      title: "SiderEdu",
+      category: "EdTech Platform",
+      description: "An online learning platform — your next step in learning.",
+      detailedDescription: "SiderEdu is an education platform that helps students take their next step in learning. I designed and built the full experience — clean pages, clear navigation, and a look that makes studying feel simple.",
+      image: siderEduLogo,
+      imageFit: "contain" as const,
+      imageBg: "bg-white",
+      link: "https://sideredu.com",
+      tools: ["React", "Lovable", "Web Platform"],
+    },
+    {
+      title: "MouSaSAT",
+      category: "EdTech Platform",
+      description: "A dedicated SAT preparation website for students aiming high.",
+      detailedDescription: "MouSaSAT is a focused SAT prep site — organized content, practice resources, and a straightforward interface so students can find what they need fast and get to studying.",
+      image: mousasatLogo,
+      imageFit: "contain" as const,
+      imageBg: "bg-black",
+      link: "https://mousasat.com",
+      tools: ["React", "Lovable", "Web Platform"],
+    },
+    {
+      title: "Real SAT Prep",
+      category: "EdTech Platform",
+      description: "Real practice, real prep — a hub for serious SAT preparation.",
+      detailedDescription: "Real SAT Prep brings practice and preparation together in one place. Built from scratch with a bold, energetic identity that matches how it feels to actually improve your score.",
+      image: realsatprepLogo,
+      imageFit: "contain" as const,
+      imageBg: "bg-white",
+      link: "https://realsatprep.com",
+      tools: ["React", "Lovable", "Web Platform"],
+    },
+    {
+      title: "Sider IGCSE",
+      category: "EdTech Platform",
+      description: "An IGCSE learning companion — your next step in learning.",
+      detailedDescription: "Sider IGCSE is a friendly learning companion for IGCSE students, with a playful mascot-led design that makes revision feel less like a chore and more like a game.",
+      image: siderIgcseLogo,
+      imageFit: "contain" as const,
+      imageBg: "bg-white",
+      link: "https://siderigcse.lovable.app/",
+      tools: ["React", "Lovable", "Web Platform"],
+    },
+    {
       title: "Web Experiments Lab",
+
       category: "Web Dev",
       description: "A growing collection of small websites and UI experiments built while learning front-end development.",
       detailedDescription: "Instead of following tutorials step by step, I build small experiments — pages, components, and layouts — then break them and rebuild them better. Each one teaches me something new about how the web really works.",
@@ -81,13 +132,29 @@ const Projects = () => {
                 className="overflow-hidden bg-card/50 backdrop-blur-sm border-border/50 hover:border-primary transition-all duration-500 group hover:shadow-2xl hover:shadow-primary/20 cursor-pointer hover:-translate-y-2 h-full"
                 onClick={() => setSelectedProject(project)}
               >
-              <div className="relative overflow-hidden aspect-[4/3]">
+              <div className={`relative overflow-hidden aspect-[4/3] ${project.imageBg ?? ""}`}>
                 <img
                   src={project.image}
                   alt={project.title}
-                  className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+                  className={`w-full h-full ${project.imageFit === "contain" ? "object-contain" : "object-cover"} group-hover:scale-110 transition-transform duration-700`}
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-background via-background/70 to-transparent opacity-90 group-hover:opacity-70 transition-opacity duration-500" />
+                {project.link && (
+                  <a
+                    href={project.link}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    onClick={(e) => e.stopPropagation()}
+                    className="absolute bottom-4 right-4 flex items-center gap-2 px-3.5 py-2 rounded-full bg-primary/90 backdrop-blur-sm text-primary-foreground text-xs font-semibold opacity-0 group-hover:opacity-100 translate-y-2 group-hover:translate-y-0 transition-all duration-500 hover:bg-primary"
+                  >
+                    <ExternalLink className="w-3.5 h-3.5" />
+                    Visit site
+                  </a>
+                )}
+
+                {project.imageFit !== "contain" && (
+                  <div className="absolute inset-0 bg-gradient-to-t from-background via-background/70 to-transparent opacity-90 group-hover:opacity-70 transition-opacity duration-500" />
+                )}
+
                 <Badge className="absolute top-4 right-4 bg-primary/90 backdrop-blur-sm border border-primary/50 text-xs">
                   {project.category}
                 </Badge>
@@ -133,13 +200,14 @@ const Projects = () => {
                   <Badge className="w-fit mt-2 bg-primary/90">{selectedProject.category}</Badge>
                 </DialogHeader>
 
-                <div className="relative aspect-video overflow-hidden rounded-xl border border-primary/20">
+                <div className={`relative aspect-video overflow-hidden rounded-xl border border-primary/20 ${selectedProject.imageBg ?? ""}`}>
                   <img
                     src={selectedProject.image}
                     alt={selectedProject.title}
-                    className="w-full h-full object-cover"
+                    className={`w-full h-full ${selectedProject.imageFit === "contain" ? "object-contain" : "object-cover"}`}
                   />
                 </div>
+
 
                 <p className="text-muted-foreground leading-relaxed text-lg">
                   {selectedProject.detailedDescription}
@@ -152,7 +220,20 @@ const Projects = () => {
                     </div>
                   ))}
                 </div>
+
+                {selectedProject.link && (
+                  <a
+                    href={selectedProject.link}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-2 px-5 py-3 rounded-full bg-primary text-primary-foreground font-semibold hover:bg-primary/90 transition-colors w-fit"
+                  >
+                    <ExternalLink className="w-4 h-4" />
+                    Visit {selectedProject.title}
+                  </a>
+                )}
               </div>
+
             )}
           </DialogContent>
         </Dialog>
