@@ -1,5 +1,5 @@
 import { Home, Brain, Briefcase, FileText, Mail } from "lucide-react";
-import profileImg from "@/assets/profile-studio.png";
+import avatarAsset from "@/assets/mohamed-avatar.png.asset.json";
 import { useEffect, useState } from "react";
 import ThemeToggle from "./ThemeToggle";
 import Avatar3D from "./Avatar3D";
@@ -23,7 +23,7 @@ const Hero = () => {
 
   const dockItems = [
     { icon: Home, label: "Home", href: "#home" },
-    { icon: Brain, label: "AI Skills", href: "#skills" },
+    { icon: Brain, label: "Skills", href: "#skills" },
     { icon: Briefcase, label: "Projects", href: "#projects" },
     { icon: FileText, label: "About", href: "#about" },
     { icon: Mail, label: "Contact", href: "#contact" },
@@ -42,9 +42,8 @@ const Hero = () => {
 
       <div className="container mx-auto px-6 md:px-12 relative z-10 pt-20 pb-32">
         <div className="grid lg:grid-cols-12 gap-8 items-center">
-          {/* LEFT: Massive typography (shifted right so it doesn't collide with photo) */}
+          {/* LEFT: Massive typography */}
           <div className="lg:col-span-7 space-y-2 lg:pl-12 xl:pl-20">
-            {/* Hand-drawn "THIS IS" */}
             <div
               className={`transition-all duration-1000 ${
                 mounted ? "opacity-100 translate-y-0" : "opacity-0 translate-y-6"
@@ -64,8 +63,8 @@ const Hero = () => {
                 mounted ? "opacity-100 translate-y-0" : "opacity-0 translate-y-10"
               }`}
             >
-              <span className="block">YOUSSEF</span>
-              <span className="block">SALAMA</span>
+              <span className="block">MOHAMED</span>
+              <span className="block">NASSER</span>
             </h1>
 
             {/* Hand-drawn role */}
@@ -78,7 +77,7 @@ const Hero = () => {
                 className="font-handwritten text-2xl md:text-4xl text-primary inline-block"
                 style={{ transform: "rotate(-2deg)" }}
               >
-                AI Engineer
+                Future Tech Builder
               </span>
             </div>
 
@@ -90,10 +89,10 @@ const Hero = () => {
             >
               <div className="flex items-center gap-2 bg-card border border-border rounded-full px-5 py-2.5">
                 <span className="relative flex h-2 w-2">
-                <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[hsl(var(--available-green))] opacity-75" />
+                  <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[hsl(var(--available-green))] opacity-75" />
                   <span className="relative inline-flex rounded-full h-2 w-2 bg-[hsl(var(--available-green))]" />
                 </span>
-                <span className="text-sm font-medium text-foreground">Available</span>
+                <span className="text-sm font-medium text-foreground">Learning & Building</span>
               </div>
 
               <div className="bg-card border border-border rounded-full px-5 py-2.5">
@@ -102,7 +101,7 @@ const Hero = () => {
 
               <div className="hidden md:block bg-card border border-border rounded-full px-5 py-2.5">
                 <span className="font-mono-tech text-sm text-muted-foreground">
-                  AI Engineer · Game Dev · Storyteller
+                  High School Student · AI · Cybersecurity · Web Dev
                 </span>
               </div>
             </div>
@@ -111,7 +110,7 @@ const Hero = () => {
             <div className="hidden lg:block absolute bottom-32 left-6 w-32 h-20 dot-grid-live" />
           </div>
 
-          {/* RIGHT: Photo card with frame */}
+          {/* RIGHT: Avatar card with frame */}
           <div className="lg:col-span-5 flex justify-center lg:justify-end">
             <div
               className={`relative transition-all duration-1000 delay-300 ${
@@ -124,18 +123,18 @@ const Hero = () => {
 
               {/* Side numbers */}
               <div className="absolute -left-10 top-1/2 -translate-y-1/2 font-mono-tech text-xs text-muted-foreground tracking-[0.3em] [writing-mode:vertical-rl] rotate-180">
-                4.0
+                1.0
               </div>
               <div className="absolute -right-10 bottom-0 font-mono-tech text-xs text-muted-foreground tracking-[0.3em] [writing-mode:vertical-rl]">
-                5.0
+                2.0
               </div>
 
-              {/* Photo */}
+              {/* Avatar */}
               <div className="relative w-80 h-[26rem] md:w-96 md:h-[32rem] lg:w-[26rem] lg:h-[34rem] rounded-2xl overflow-hidden bg-card border border-border animate-float">
                 <img
-                  src={profileImg}
-                  alt="Youssef Salama in his studio"
-                  className="w-full h-full object-cover object-top"
+                  src={avatarAsset.url}
+                  alt="Mohamed Nasser — cartoon avatar with headphones"
+                  className="w-full h-full object-cover object-center"
                 />
                 {/* Subtle vignette */}
                 <div className="absolute inset-0 bg-gradient-to-t from-background/60 via-transparent to-transparent" />

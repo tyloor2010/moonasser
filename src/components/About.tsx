@@ -1,5 +1,4 @@
-import { Link } from "react-router-dom";
-import { Brain, Cpu, MessageCircle, ArrowRight } from "lucide-react";
+import { Brain, Rocket, Lightbulb, ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import ScrollReveal from "./ScrollReveal";
 
@@ -18,8 +17,8 @@ const About = () => {
             </span>
             <h2 className="font-display text-6xl md:text-8xl lg:text-[9rem] text-foreground leading-[0.85]">
               <span className="block">A KID WHO</span>
-              <span className="block text-stroke">DISSECTED</span>
-              <span className="block">GAMES</span>
+              <span className="block text-stroke">ASKED</span>
+              <span className="block">"HOW?"</span>
             </h2>
           </div>
         </ScrollReveal>
@@ -28,20 +27,22 @@ const About = () => {
           <div className="md:col-span-7 space-y-6 text-lg md:text-xl text-muted-foreground leading-relaxed">
             <ScrollReveal delay={100}>
               <p>
-                Growing up, I didn't just play games — I{" "}
-                <span className="text-primary font-medium">dissected them</span>.
-                Every enemy AI pattern, every procedural level, every narrative twist became a lesson.
-                I wanted to understand the magic behind the screen. And then, I wanted to create it.
+                I'm Mohamed Nasser — a high school student who never settled for{" "}
+                <span className="text-primary font-medium">"that's just how it works"</span>.
+                I take things apart, experiment, break them, and rebuild them better.
+                Curiosity isn't a hobby for me — it's how I learn.
               </p>
             </ScrollReveal>
 
             <ScrollReveal delay={200}>
               <p>
-                Today I'm an{" "}
-                <span className="text-foreground font-semibold">AI Products Expert &amp; Game Developer</span>{" "}
-                bridging <span className="text-primary">technology</span> and{" "}
-                <span className="text-foreground">storytelling</span> — building intelligent systems that
-                make experiences feel alive.
+                Instead of waiting for textbooks, I{" "}
+                <span className="text-foreground font-semibold">build, test, fail, and learn</span> —
+                exploring <span className="text-primary">programming</span>,{" "}
+                <span className="text-foreground">AI</span>,{" "}
+                <span className="text-primary">cybersecurity</span>,{" "}
+                <span className="text-foreground">robotics</span>, and{" "}
+                <span className="text-primary">game development</span> on my own terms.
               </p>
             </ScrollReveal>
 
@@ -51,7 +52,7 @@ const About = () => {
                   className="font-handwritten text-2xl md:text-3xl text-foreground"
                   style={{ transform: "rotate(-1deg)" }}
                 >
-                  "games aren't products — they're worlds you architect."
+                  "good enough is never enough — if it can be improved, it should be."
                 </p>
               </div>
             </ScrollReveal>
@@ -61,9 +62,9 @@ const About = () => {
           <ScrollReveal direction="right" delay={200} className="md:col-span-5">
             <div className="space-y-4">
               {[
-                { k: "08+", v: "Years building intelligent systems" },
-                { k: "12+", v: "Disciplines mastered" },
-                { k: "#02", v: "Abu Dhabi FC 25 — pro player" },
+                { k: "07+", v: "Tech fields explored independently" },
+                { k: "100%", v: "Self-driven, hands-on learning" },
+                { k: "∞", v: "Curiosity — always asking what's next" },
               ].map((s) => (
                 <div
                   key={s.k}
@@ -79,28 +80,29 @@ const About = () => {
           </ScrollReveal>
         </div>
 
-        {/* X Zen Feature */}
+        {/* Mindset Feature */}
         <ScrollReveal direction="scale" delay={200}>
           <div className="mt-20">
             <div className="bg-card border border-border rounded-3xl p-8 md:p-12 relative overflow-hidden">
               <div className="absolute top-0 right-0 w-64 h-64 bg-gradient-to-bl from-primary/10 to-transparent rounded-bl-full" />
               <div className="relative">
                 <span className="font-mono-tech text-[10px] tracking-[0.4em] uppercase text-primary/70">
-                  ● Flagship Project
+                  ● The Mindset
                 </span>
                 <h3 className="font-display text-5xl md:text-7xl mt-3 mb-4 text-foreground">
-                  X ZEN
+                  BUILD. BREAK. LEARN.
                 </h3>
                 <p className="text-muted-foreground mb-8 leading-relaxed max-w-2xl text-lg">
-                  A narrative-driven action game exploring artificial intelligence, warfare,
-                  and what it means to be human in an automated world.
+                  I believe technology should solve real problems, look modern, and feel
+                  intuitive. That mix of technical thinking and creativity is how I approach
+                  every challenge.
                 </p>
 
                 <div className="grid md:grid-cols-3 gap-4 mb-8">
                   {[
-                    { icon: Cpu, t: "Multi-dimensional Worlds", d: "Interconnected environments" },
-                    { icon: Brain, t: "Advanced Enemy AI", d: "Adaptive opponents" },
-                    { icon: MessageCircle, t: "Dynamic Narrator", d: "Reacts to player choices" },
+                    { icon: Brain, t: "Continuous Improvement", d: "Revisiting work until it's clean and professional" },
+                    { icon: Lightbulb, t: "Creative & Entrepreneurial", d: "Ideas that go off the beaten path" },
+                    { icon: Rocket, t: "Future-Focused", d: "AI, cybersecurity & advanced tech" },
                   ].map(({ icon: Icon, t, d }, i) => (
                     <ScrollReveal key={t} delay={i * 100}>
                       <div className="flex items-start gap-3 p-4 bg-background/50 rounded-xl border border-border/50">
@@ -114,12 +116,12 @@ const About = () => {
                   ))}
                 </div>
 
-                <Link to="/x-zen">
+                <a href="#skills">
                   <Button variant="outline" className="border-primary/30 hover:bg-primary/10 group rounded-full">
-                    Learn More About X Zen
+                    See What I'm Learning
                     <ArrowRight className="w-4 h-4 ml-2 group-hover:translate-x-1 transition-transform" />
                   </Button>
-                </Link>
+                </a>
               </div>
             </div>
           </div>
