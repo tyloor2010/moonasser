@@ -190,7 +190,7 @@ const Videos = () => {
           </div>
 
           {/* The stage — one video at a time */}
-          <div className="relative w-[92vw] max-w-5xl h-[68vh] md:h-auto md:aspect-video rounded-2xl overflow-hidden border border-border/50 bg-black shadow-2xl shadow-primary/10">
+          <div className="relative w-[92vw] max-w-5xl h-[60vh] md:h-auto md:aspect-video rounded-2xl overflow-hidden border border-border/50 bg-black shadow-2xl shadow-primary/10">
             {videos.map((v, i) => (
               <div
                 key={v.title}
@@ -213,7 +213,7 @@ const Videos = () => {
                   loop
                   playsInline
                   preload="none"
-                  className="w-full h-full object-cover"
+                  className="w-full h-full object-contain md:object-cover"
                 />
               </div>
             ))}
