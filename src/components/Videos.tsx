@@ -12,6 +12,9 @@ import reel1 from "@/assets/videos/Mohamed_Nasser_Reel.mp4.asset.json";
 import reel2 from "@/assets/videos/Mohamed_Nasser_Reel-2.mp4.asset.json";
 import websitePreview from "@/assets/videos/Mohamed_Nasser_Website_Preview.mp4.asset.json";
 import mooTeam from "@/assets/videos/Moo_Team_Site_Overview.mp4.asset.json";
+import vesionTrack from "@/assets/videos/Vesion_Track_Ai_ITC_2026_Version.mp4.asset.json";
+import realSatPrep from "@/assets/videos/RealSATPrep_Intro.mp4.asset.json";
+import stemerZone from "@/assets/videos/StemerZone.mp4.asset.json";
 
 type VideoItem = {
   title: string;
