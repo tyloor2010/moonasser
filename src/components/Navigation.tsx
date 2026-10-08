@@ -30,9 +30,14 @@ const Navigation = () => {
     >
       <div className="container mx-auto px-4">
         <div className="flex items-center justify-between h-14">
-          <a href="#home" className="text-lg font-bold glow-text font-mono tracking-wider">
-            MN
-          </a>
+          <div className="flex items-center gap-3">
+            <a href="#home" className="text-lg font-bold glow-text font-mono tracking-wider">
+              MN
+            </a>
+            <span className="hidden sm:flex items-center font-mono-tech text-[10px] tracking-[0.3em] text-muted-foreground">
+              ● PORTFOLIO / 2026
+            </span>
+          </div>
 
           <div className="hidden md:flex items-center space-x-6 md:mr-14">
             {navLinks.map((link) => (
