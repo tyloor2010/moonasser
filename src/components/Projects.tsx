@@ -19,6 +19,52 @@ const Projects = () => {
 
   const projects = [
     {
+      title: "SiderEdu",
+      category: "EdTech Platform",
+      description: "An online learning platform — your next step in learning.",
+      detailedDescription: "SiderEdu is an education platform that helps students take their next step in learning. I designed and built the full experience — clean pages, clear navigation, and a look that makes studying feel simple.",
+      image: siderEduLogo.url,
+      imageFit: "contain" as const,
+      imageBg: "bg-white",
+      link: "https://sideredu.com",
+      tools: ["React", "Lovable", "Web Platform"],
+    },
+    {
+      title: "MouSaSAT",
+      category: "EdTech Platform",
+      description: "A dedicated SAT preparation website for students aiming high.",
+      detailedDescription: "MouSaSAT is a focused SAT prep site — organized content, practice resources, and a straightforward interface so students can find what they need fast and get to studying.",
+      image: mousasatLogo.url,
+      imageFit: "contain" as const,
+      imageBg: "bg-black",
+      link: "https://mousasat.com",
+      tools: ["React", "Lovable", "Web Platform"],
+    },
+    {
+      title: "Real SAT Prep",
+      category: "EdTech Platform",
+      description: "Real practice, real prep — a hub for serious SAT preparation.",
+      detailedDescription: "Real SAT Prep brings practice and preparation together in one place. Built from scratch with a bold, energetic identity that matches how it feels to actually improve your score.",
+      image: realsatprepLogo.url,
+      imageFit: "contain" as const,
+      imageBg: "bg-white",
+      link: "https://realsatprep.com",
+      tools: ["React", "Lovable", "Web Platform"],
+    },
+    {
+      title: "Sider IGCSE",
+      category: "EdTech Platform",
+      description: "An IGCSE learning companion — your next step in learning.",
+      detailedDescription: "Sider IGCSE is a friendly learning companion for IGCSE students, with a playful mascot-led design that makes revision feel less like a chore and more like a game.",
+      image: siderIgcseLogo.url,
+      imageFit: "contain" as const,
+      imageBg: "bg-white",
+      link: "https://siderigcse.lovable.app/",
+      tools: ["React", "Lovable", "Web Platform"],
+    },
+    {
+
+    {
       title: "Web Experiments Lab",
       category: "Web Dev",
       description: "A growing collection of small websites and UI experiments built while learning front-end development.",
