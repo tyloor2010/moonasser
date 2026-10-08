@@ -6,6 +6,7 @@ import About from "@/components/About";
 import ChapterDivider from "@/components/ChapterDivider";
 import Skills from "@/components/Skills";
 import Projects from "@/components/Projects";
+import Videos from "@/components/Videos";
 import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
 
@@ -32,8 +33,12 @@ const Index = () => {
       <ChapterDivider chapter={3} title="The Lab" subtitle="Experiments, prototypes, and lessons" />
       <Projects />
 
+      {/* Chapter 4: The Screenings */}
+      <ChapterDivider chapter={4} title="The Screenings" subtitle="Work in motion" />
+      <Videos />
+
       {/* Epilogue */}
-      <ChapterDivider chapter={4} title="Connect" subtitle="Let's write the next chapter together" />
+      <ChapterDivider chapter={5} title="Connect" subtitle="Let's write the next chapter together" />
       <Contact />
       <Footer />
     </div>
