@@ -34,9 +34,13 @@ const Hero = () => {
       className="relative min-h-screen flex items-center justify-center overflow-hidden bg-background"
     >
       {/* Top status bar */}
-      <div className="absolute top-6 left-6 right-6 flex items-center justify-between font-mono-tech text-[10px] tracking-[0.3em] text-muted-foreground z-20">
+      <div className="absolute top-6 left-6 flex items-center font-mono-tech text-[10px] tracking-[0.3em] text-muted-foreground z-20">
         <span>● PORTFOLIO / 2026</span>
-        <span className="hidden md:inline">SCROLL TO EXPLORE ↓</span>
+      </div>
+
+      {/* Scroll cue — bottom right, clear of the nav bar and the floating dock */}
+      <div className="hidden md:flex absolute bottom-10 left-8 items-center gap-2 font-mono-tech text-[10px] tracking-[0.3em] text-muted-foreground z-20">
+        SCROLL TO EXPLORE <span className="animate-bounce">↓</span>
       </div>
 
       <div className="container mx-auto px-6 md:px-12 relative z-10 pt-20 pb-32">
