@@ -3,3 +3,25 @@ import App from "./App.tsx";
 import "./index.css";
 
 createRoot(document.getElementById("root")!).render(<App />);
+
+// Anchor jumps: long distances jump instantly (with a soft fade) so the page
+// never smooth-scrolls through the heavy video reel and stutters.
+document.addEventListener("click", (e) => {
+  const a = (e.target as HTMLElement)?.closest?.('a[href^="#"]') as HTMLAnchorElement | null;
+  if (!a) return;
+  const id = a.getAttribute("href")!.slice(1);
+  const el = id ? document.getElementById(id) : null;
+  if (!el) return;
+  e.preventDefault();
+  const top = el.getBoundingClientRect().top + window.scrollY;
+  const far = Math.abs(top - window.scrollY) > window.innerHeight * 1.5;
+  history.replaceState(null, "", `#${id}`);
+  if (!far) return window.scrollTo({ top, behavior: "smooth" });
+  const root = document.getElementById("root")!;
+  root.style.transition = "opacity 140ms ease";
+  root.style.opacity = "0";
+  setTimeout(() => {
+    window.scrollTo({ top, behavior: "instant" as ScrollBehavior });
+    requestAnimationFrame(() => { root.style.opacity = "1"; });
+  }, 140);
+});
