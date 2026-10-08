@@ -21,7 +21,6 @@ const Projects = () => {
       description: "An online learning platform — your next step in learning.",
       detailedDescription: "SiderEdu is an education platform that helps students take their next step in learning. I designed and built the full experience — clean pages, clear navigation, and a look that makes studying feel simple.",
       image: siderEduLogo,
-      imageFit: "contain" as const,
       imageBg: "bg-white",
       link: "https://sideredu.com",
       tools: ["React", "TypeScript", "Web Platform"],
@@ -32,7 +31,6 @@ const Projects = () => {
       description: "A dedicated SAT preparation website for students aiming high.",
       detailedDescription: "MouSaSAT is a focused SAT prep site — organized content, practice resources, and a straightforward interface so students can find what they need fast and get to studying.",
       image: mousasatLogo,
-      imageFit: "contain" as const,
       imageBg: "bg-black",
       link: "https://mousasat.com",
       tools: ["React", "TypeScript", "Web Platform"],
@@ -43,7 +41,6 @@ const Projects = () => {
       description: "Real practice, real prep — a hub for serious SAT preparation.",
       detailedDescription: "Real SAT Prep brings practice and preparation together in one place. Built from scratch with a bold, energetic identity that matches how it feels to actually improve your score.",
       image: realsatprepLogo,
-      imageFit: "contain" as const,
       imageBg: "bg-white",
       link: "https://realsatprep.com",
       tools: ["React", "TypeScript", "Web Platform"],
@@ -54,7 +51,6 @@ const Projects = () => {
       description: "An IGCSE learning companion — your next step in learning.",
       detailedDescription: "Sider IGCSE is a friendly learning companion for IGCSE students, with a playful mascot-led design that makes revision feel less like a chore and more like a game.",
       image: siderIgcseLogo,
-      imageFit: "contain" as const,
       imageBg: "bg-white",
       link: "https://siderigcse.lovable.app/",
       tools: ["React", "TypeScript", "Web Platform"],
@@ -99,7 +95,7 @@ const Projects = () => {
                 <img
                   src={project.image}
                   alt={project.title}
-                  className={`w-full h-full p-5 sm:p-8 box-border ${project.imageFit === "contain" ? "object-contain" : "object-cover"} group-hover:scale-105 transition-transform duration-700`}
+                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
                 />
                 {project.link && (
                   <a
@@ -114,9 +110,7 @@ const Projects = () => {
                   </a>
                 )}
 
-                {project.imageFit !== "contain" && (
-                  <div className="absolute inset-0 bg-gradient-to-t from-background via-background/70 to-transparent opacity-90 group-hover:opacity-70 transition-opacity duration-500" />
-                )}
+                <div className="absolute inset-0 bg-gradient-to-t from-background via-background/70 to-transparent opacity-90 group-hover:opacity-70 transition-opacity duration-500" />
 
                 <Badge className="absolute top-4 right-4 bg-primary/90 backdrop-blur-sm border border-primary/50 text-xs">
                   {project.category}
@@ -167,7 +161,7 @@ const Projects = () => {
                   <img
                     src={selectedProject.image}
                     alt={selectedProject.title}
-                    className={`w-full h-full p-6 box-border ${selectedProject.imageFit === "contain" ? "object-contain" : "object-cover"}`}
+                    className="w-full h-full object-cover"
                   />
                 </div>
 
