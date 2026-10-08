@@ -96,7 +96,7 @@ const Navigation = () => {
 
       {/* Full-screen cinematic mobile menu */}
       {isMobileMenuOpen && (
-        <div className="fixed inset-0 z-40 md:hidden flex flex-col bg-black overflow-hidden">
+        <div className="fixed inset-0 z-40 md:hidden flex flex-col bg-background dark:bg-black overflow-hidden">
           {/* Blue glow at the bottom */}
           <div className="pointer-events-none absolute inset-x-0 bottom-0 h-1/2 bg-gradient-to-t from-primary/10 to-transparent" />
 
