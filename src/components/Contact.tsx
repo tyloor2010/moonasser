@@ -38,29 +38,23 @@ const Contact = () => {
           </a>
         </ScrollReveal>
 
-        {/* Social grid */}
+        {/* Social icons — simple row */}
         <ScrollReveal delay={250}>
-          <div className="max-w-3xl mx-auto grid sm:grid-cols-2 lg:grid-cols-3 gap-3">
-            {SOCIALS.map(({ label, handle, href, icon: Icon }) => (
+          <div className="flex flex-wrap items-center justify-center gap-4">
+            {SOCIALS.map(({ label, href, icon: Icon }) => (
               <a
                 key={label}
                 href={href}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="group flex items-center gap-3 rounded-xl border border-border/50 bg-card/60 px-4 py-4 transition-colors duration-300 hover:border-primary/60"
+                aria-label={label}
+                title={label}
+                className="group relative inline-flex items-center justify-center w-12 h-12 rounded-full border border-border/50 bg-card/60 text-muted-foreground transition-all duration-300 hover:border-primary hover:text-primary hover:-translate-y-1 hover:shadow-lg hover:shadow-primary/20"
               >
-                <span className="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-primary/10 text-primary shrink-0 transition-colors duration-300 group-hover:bg-primary group-hover:text-primary-foreground">
-                  <Icon className="w-4 h-4" />
+                <Icon className="w-5 h-5" />
+                <span className="pointer-events-none absolute -bottom-8 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-md border border-border/50 bg-card px-2 py-1 font-mono-tech text-[10px] text-foreground opacity-0 transition-all duration-300 group-hover:opacity-100 group-hover:-bottom-9">
+                  {label}
                 </span>
-                <span className="min-w-0">
-                  <span className="block text-sm font-semibold text-foreground leading-tight">
-                    {label}
-                  </span>
-                  <span className="block font-mono-tech text-xs text-muted-foreground truncate">
-                    {handle}
-                  </span>
-                </span>
-                <ArrowUpRight className="w-4 h-4 ml-auto text-muted-foreground/50 shrink-0 transition-all duration-300 group-hover:text-primary group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
               </a>
             ))}
           </div>
