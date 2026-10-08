@@ -8,10 +8,11 @@ import siderDevImg from "@/assets/projects/sider-dev-cinematic.jpg";
 import vitaringImg from "@/assets/projects/vitaring-cinematic.jpg";
 import visionioImg from "@/assets/projects/visionio-cinematic.jpg";
 import betweenPolarsImg from "@/assets/projects/between-polars-cinematic.jpg";
-import siderEduLogo from "@/assets/projects/sideredu-logo.png.asset.json";
-import mousasatLogo from "@/assets/projects/mousasat-logo.png.asset.json";
-import realsatprepLogo from "@/assets/projects/realsatprep-logo.png.asset.json";
-import siderIgcseLogo from "@/assets/projects/siderigcse-logo.png.asset.json";
+import siderEduLogo from "@/assets/projects/sideredu-logo.jpg";
+import mousasatLogo from "@/assets/projects/mousasat-logo.png";
+import realsatprepLogo from "@/assets/projects/realsatprep-logo.png";
+import siderIgcseLogo from "@/assets/projects/siderigcse-logo.png";
+
 
 
 const Projects = () => {
