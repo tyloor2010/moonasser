@@ -25,13 +25,6 @@ const Chatbot = () => {
 
   const openChat = () => {
     setOpen(true);
-    setShowTeaser(false);
-    sessionStorage.setItem("chat-teaser-seen", "1");
-  };
-
-  const dismissTeaser = () => {
-    setShowTeaser(false);
-    sessionStorage.setItem("chat-teaser-seen", "1");
   };
 
   const send = async () => {
@@ -120,28 +113,6 @@ const Chatbot = () => {
 
   return (
     <>
-      {/* Teaser bubble */}
-      {showTeaser && !open && (
-        <div className="fixed bottom-40 right-6 z-40 max-w-[260px] bg-card border border-border rounded-2xl rounded-br-sm px-4 py-3 shadow-2xl animate-in fade-in slide-in-from-bottom-2 duration-300">
-          <button
-            onClick={dismissTeaser}
-            aria-label="Dismiss"
-            className="absolute -top-2 -right-2 w-6 h-6 rounded-full bg-muted border border-border flex items-center justify-center text-muted-foreground hover:text-foreground"
-          >
-            <X className="w-3 h-3" />
-          </button>
-          <p className="text-sm text-foreground leading-relaxed">
-            👋 لو تحب أعرّفك على محمد ورحلته في التكنولوجيا، أنا هنا. اضغط واسألني أي حاجة.
-          </p>
-          <button
-            onClick={openChat}
-            className="mt-2 text-xs font-medium text-primary hover:underline"
-          >
-            ابدأ المحادثة →
-          </button>
-        </div>
-      )}
-
       {/* Floating launcher */}
       <button
         onClick={open ? () => setOpen(false) : openChat}
