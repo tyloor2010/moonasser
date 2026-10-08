@@ -5,7 +5,7 @@ import ThemeToggle from "./ThemeToggle";
 
 const Hero = () => {
   const [mounted, setMounted] = useState(false);
-  const [time, setTime] = useState("");
+  const [clock, setClock] = useState("");
 
   useEffect(() => {
     setMounted(true);
@@ -99,8 +99,10 @@ const Hero = () => {
                 <span className="text-sm font-medium text-foreground">Learning & Building</span>
               </div>
 
-              <div className="bg-card border border-border rounded-full px-5 py-2.5">
-                <span className="font-mono-tech text-sm text-foreground">{time || "UTC+02:00"}</span>
+              <div className="bg-card border border-border rounded-full px-5 py-2.5 flex items-center gap-2.5">
+                <MapPin className="w-3.5 h-3.5 text-primary shrink-0" />
+                <span className="font-mono-tech text-sm text-muted-foreground tracking-[0.15em]">CAIRO</span>
+                <span className="font-mono-tech text-sm text-foreground tabular-nums">{clock || "--:--:--"}</span>
               </div>
 
               <div className="hidden md:block bg-card border border-border rounded-full px-5 py-2.5">
