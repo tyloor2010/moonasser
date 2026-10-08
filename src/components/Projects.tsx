@@ -4,10 +4,6 @@ import { Card } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import ScrollReveal from "./ScrollReveal";
 import { Dialog, DialogContent, DialogHeader, DialogTitle } from "@/components/ui/dialog";
-import siderDevImg from "@/assets/projects/sider-dev-cinematic.jpg";
-import vitaringImg from "@/assets/projects/vitaring-cinematic.jpg";
-import visionioImg from "@/assets/projects/visionio-cinematic.jpg";
-import betweenPolarsImg from "@/assets/projects/between-polars-cinematic.jpg";
 import siderEduLogo from "@/assets/projects/sideredu-logo.jpg";
 import mousasatLogo from "@/assets/projects/mousasat-logo.png";
 import realsatprepLogo from "@/assets/projects/realsatprep-logo.png";
@@ -28,7 +24,7 @@ const Projects = () => {
       imageFit: "contain" as const,
       imageBg: "bg-white",
       link: "https://sideredu.com",
-      tools: ["React", "Lovable", "Web Platform"],
+      tools: ["React", "TypeScript", "Web Platform"],
     },
     {
       title: "MouSaSAT",
@@ -39,7 +35,7 @@ const Projects = () => {
       imageFit: "contain" as const,
       imageBg: "bg-black",
       link: "https://mousasat.com",
-      tools: ["React", "Lovable", "Web Platform"],
+      tools: ["React", "TypeScript", "Web Platform"],
     },
     {
       title: "Real SAT Prep",
@@ -50,7 +46,7 @@ const Projects = () => {
       imageFit: "contain" as const,
       imageBg: "bg-white",
       link: "https://realsatprep.com",
-      tools: ["React", "Lovable", "Web Platform"],
+      tools: ["React", "TypeScript", "Web Platform"],
     },
     {
       title: "Sider IGCSE",
@@ -61,40 +57,7 @@ const Projects = () => {
       imageFit: "contain" as const,
       imageBg: "bg-white",
       link: "https://siderigcse.lovable.app/",
-      tools: ["React", "Lovable", "Web Platform"],
-    },
-    {
-      title: "Web Experiments Lab",
-
-      category: "Web Dev",
-      description: "A growing collection of small websites and UI experiments built while learning front-end development.",
-      detailedDescription: "Instead of following tutorials step by step, I build small experiments — pages, components, and layouts — then break them and rebuild them better. Each one teaches me something new about how the web really works.",
-      image: siderDevImg,
-      tools: ["HTML", "CSS", "JavaScript", "React"],
-    },
-    {
-      title: "AI Playground",
-      category: "Artificial Intelligence",
-      description: "Hands-on experiments with AI tools and models to understand how intelligent systems actually think.",
-      detailedDescription: "I explore AI by doing: testing models, writing prompts, automating small tasks, and studying where AI succeeds and fails. The goal is to understand the technology deeply enough to build useful things with it — not just use it.",
-      image: visionioImg,
-      tools: ["Python", "AI Models", "Prompt Engineering"],
-    },
-    {
-      title: "Security Sandbox",
-      category: "Cybersecurity",
-      description: "A safe learning environment for understanding how systems get attacked — and how to defend them.",
-      detailedDescription: "Cybersecurity fascinates me because it's a puzzle with real stakes. I practice in legal, controlled environments: learning networking basics, Linux, and how vulnerabilities work — always with the defender's mindset.",
-      image: betweenPolarsImg,
-      tools: ["Linux", "Networking", "CTF Challenges"],
-    },
-    {
-      title: "Game Prototypes",
-      category: "Game Dev",
-      description: "Small game prototypes exploring mechanics, logic, and what makes interactive experiences fun.",
-      detailedDescription: "Games are where code, design, and storytelling meet. I build small prototypes to learn game loops, physics, and player experience — turning ideas into playable experiments.",
-      image: vitaringImg,
-      tools: ["Game Logic", "Design", "Prototyping"],
+      tools: ["React", "TypeScript", "Web Platform"],
     },
   ];
 
