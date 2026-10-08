@@ -132,12 +132,25 @@ const Projects = () => {
                 className="overflow-hidden bg-card/50 backdrop-blur-sm border-border/50 hover:border-primary transition-all duration-500 group hover:shadow-2xl hover:shadow-primary/20 cursor-pointer hover:-translate-y-2 h-full"
                 onClick={() => setSelectedProject(project)}
               >
-              <div className="relative overflow-hidden aspect-[4/3]">
+              <div className={`relative overflow-hidden aspect-[4/3] ${project.imageBg ?? ""}`}>
                 <img
                   src={project.image}
                   alt={project.title}
-                  className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+                  className={`w-full h-full ${project.imageFit === "contain" ? "object-contain" : "object-cover"} group-hover:scale-110 transition-transform duration-700`}
                 />
+                {project.link && (
+                  <a
+                    href={project.link}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    onClick={(e) => e.stopPropagation()}
+                    className="absolute bottom-4 right-4 flex items-center gap-2 px-3.5 py-2 rounded-full bg-primary/90 backdrop-blur-sm text-primary-foreground text-xs font-semibold opacity-0 group-hover:opacity-100 translate-y-2 group-hover:translate-y-0 transition-all duration-500 hover:bg-primary"
+                  >
+                    <ExternalLink className="w-3.5 h-3.5" />
+                    Visit site
+                  </a>
+                )}
+
                 <div className="absolute inset-0 bg-gradient-to-t from-background via-background/70 to-transparent opacity-90 group-hover:opacity-70 transition-opacity duration-500" />
                 <Badge className="absolute top-4 right-4 bg-primary/90 backdrop-blur-sm border border-primary/50 text-xs">
                   {project.category}
