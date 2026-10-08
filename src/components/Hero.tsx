@@ -44,8 +44,8 @@ const Hero = () => {
         SCROLL TO EXPLORE <span className="animate-bounce">↓</span>
       </div>
 
-      <div className="container mx-auto px-6 md:px-12 relative z-10 pt-20 pb-32">
-        <div className="grid lg:grid-cols-12 gap-8 items-center">
+      <div className="container mx-auto px-5 sm:px-6 md:px-12 relative z-10 pt-20 pb-32">
+        <div className="grid grid-cols-1 lg:grid-cols-12 [&>*]:min-w-0 gap-8 items-center">
           {/* LEFT: Massive typography */}
           <div className="lg:col-span-7 space-y-2 lg:pl-12 xl:pl-20">
             <div
@@ -128,15 +128,15 @@ const Hero = () => {
               <div className="absolute -bottom-4 -right-4 w-16 h-16 border-b-2 border-r-2 border-primary/60 rounded-br-2xl" />
 
               {/* Side numbers */}
-              <div className="absolute -left-10 top-1/2 -translate-y-1/2 font-mono-tech text-xs text-muted-foreground tracking-[0.3em] [writing-mode:vertical-rl] rotate-180">
+              <div className="absolute hidden sm:block -left-10 top-1/2 -translate-y-1/2 font-mono-tech text-xs text-muted-foreground tracking-[0.3em] [writing-mode:vertical-rl] rotate-180">
                 1.0
               </div>
-              <div className="absolute -right-10 bottom-0 font-mono-tech text-xs text-muted-foreground tracking-[0.3em] [writing-mode:vertical-rl]">
+              <div className="absolute hidden sm:block -right-10 bottom-0 font-mono-tech text-xs text-muted-foreground tracking-[0.3em] [writing-mode:vertical-rl]">
                 2.0
               </div>
 
               {/* Avatar */}
-              <div className="relative w-80 h-[26rem] md:w-96 md:h-[32rem] lg:w-[26rem] lg:h-[34rem] rounded-2xl overflow-hidden bg-card border border-border animate-float">
+              <div className="relative w-[min(20rem,calc(100vw-3rem))] aspect-[320/416] h-auto sm:w-80 sm:h-[26rem] md:w-96 md:h-[32rem] lg:w-[26rem] lg:h-[34rem] rounded-2xl overflow-hidden bg-card border border-border animate-float">
                 <img
                   src={profileImg}
                   alt="Mohamed Nasser — cartoon avatar with headphones"
