@@ -38,25 +38,27 @@ const MuteToggle = () => {
         onClick={toggle}
         aria-label={muted ? "Unmute sound" : "Mute sound"}
         title={muted ? "Sound off — click to unmute" : "Sound on — click to mute"}
-        className="group flex flex-col items-center gap-2 rounded-l-full border border-r-0 border-border/70 bg-card/80 backdrop-blur-xl px-1 py-2.5 sm:px-1 sm:py-3.5 transition-all duration-500 hover:border-primary/40 hover:bg-card hover:shadow-[0_0_34px_-8px_hsl(var(--primary)/0.6)]"
+        className={`group flex h-[34px] w-[34px] items-center justify-center rounded-l-full border border-r-0 bg-card/85 backdrop-blur-xl transition-all duration-500 hover:border-primary/50 sm:h-auto sm:w-auto sm:flex-col sm:gap-2 sm:border-border/70 sm:px-1 sm:py-3.5 sm:hover:shadow-[0_0_34px_-8px_hsl(var(--primary)/0.6)] ${
+          muted ? "border-border/70" : "border-primary/50 shadow-[0_0_22px_-6px_hsl(var(--primary)/0.8)]"
+        }`}
       >
         {/* Icon disc */}
         <span
-          className={`relative flex h-8 w-8 sm:h-9 sm:w-9 items-center justify-center rounded-full transition-all duration-500 ${
+          className={`relative flex h-[34px] w-[34px] items-center justify-center rounded-l-full transition-all duration-500 sm:h-9 sm:w-9 sm:rounded-full ${
             muted
-              ? "bg-muted text-muted-foreground group-hover:text-foreground"
-              : "bg-primary text-primary-foreground animate-play-pulse"
+              ? "text-muted-foreground group-hover:text-foreground sm:bg-muted"
+              : "text-primary sm:bg-primary sm:text-primary-foreground sm:animate-play-pulse"
           }`}
         >
           {muted ? (
-            <VolumeX className="h-3.5 w-3.5 sm:h-4 sm:w-4" />
+            <VolumeX className="h-4 w-4" />
           ) : (
-            <Volume2 className="h-3.5 w-3.5 sm:h-4 sm:w-4" />
+            <Volume2 className="h-4 w-4" />
           )}
         </span>
 
         {/* Equalizer — moves only while sound is on */}
-        <span className="flex h-3.5 items-end gap-[3px]">
+        <span className="hidden h-3.5 items-end gap-[3px] sm:flex">
           {[0, 1, 2].map((i) => (
             <span
               key={i}
@@ -69,7 +71,7 @@ const MuteToggle = () => {
         </span>
 
         {/* Vertical label */}
-        <span className="hidden sm:block rotate-180 font-mono-tech text-[9px] tracking-[0.28em] text-muted-foreground transition-colors duration-500 [writing-mode:vertical-rl] group-hover:text-primary">
+        <span className="hidden rotate-180 font-mono-tech text-[9px] tracking-[0.28em] text-muted-foreground transition-colors duration-500 [writing-mode:vertical-rl] group-hover:text-primary sm:block">
           {muted ? "SOUND OFF" : "SOUND ON"}
         </span>
       </button>
