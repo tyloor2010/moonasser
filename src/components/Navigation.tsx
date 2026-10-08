@@ -1,89 +1,150 @@
 import { useState, useEffect } from "react";
-import { Menu, X } from "lucide-react";
+import { Menu, X, MapPin } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import MuteToggle from "./MuteToggle";
 
+const navLinks = [
+  { href: "#home", label: "Prologue" },
+  { href: "#chapter-1", label: "Origin" },
+  { href: "#skills", label: "Arsenal" },
+  { href: "#projects", label: "Lab" },
+  { href: "#videos", label: "Screenings" },
+  { href: "#contact", label: "Connect" },
+];
 
 const Navigation = () => {
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
+  const [clock, setClock] = useState("");
 
   useEffect(() => {
-    const handleScroll = () => {
-      setIsScrolled(window.scrollY > 50);
-    };
+    const handleScroll = () => setIsScrolled(window.scrollY > 50);
     window.addEventListener("scroll", handleScroll);
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
-  const navLinks = [
-    { href: "#home", label: "Prologue" },
-    { href: "#chapter-1", label: "Origin" },
-    { href: "#skills", label: "Arsenal" },
-    { href: "#projects", label: "Lab" },
-    { href: "#videos", label: "Screenings" },
-    { href: "#contact", label: "Connect" },
-  ];
+  // Live Cairo clock for the menu footer
+  useEffect(() => {
+    const fmt = new Intl.DateTimeFormat("en-GB", {
+      hour: "2-digit",
+      minute: "2-digit",
+      second: "2-digit",
+      hour12: false,
+      timeZone: "Africa/Cairo",
+    });
+    const tick = () => setClock(fmt.format(new Date()));
+    tick();
+    const id = setInterval(tick, 1000);
+    return () => clearInterval(id);
+  }, []);
+
+  // Lock body scroll while the menu is open
+  useEffect(() => {
+    document.body.style.overflow = isMobileMenuOpen ? "hidden" : "";
+    return () => {
+      document.body.style.overflow = "";
+    };
+  }, [isMobileMenuOpen]);
 
   return (
-    <nav
-      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 ${
-        isScrolled || isMobileMenuOpen ? "bg-card/80 backdrop-blur-lg border-b border-border/30" : "bg-transparent"
-      }`}
-    >
-      <div className="container mx-auto px-4">
-        <div className="flex items-center justify-between h-14">
-          <div className="flex items-center gap-3">
-            <a href="#home" className="text-lg font-bold glow-text font-mono tracking-wider">
-              MN
-            </a>
-            <span className="hidden sm:flex items-center font-mono-tech text-[10px] tracking-[0.3em] text-muted-foreground">
-              ● PORTFOLIO / 2026
-            </span>
-          </div>
-
-          <div className="hidden md:flex ml-auto items-center space-x-6">
-            {navLinks.map((link) => (
-              <a
-                key={link.href}
-                href={link.href}
-                className="text-sm text-muted-foreground hover:text-primary transition-colors"
-              >
-                {link.label}
+    <>
+      <nav
+        className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 ${
+          isScrolled || isMobileMenuOpen
+            ? "bg-card/80 backdrop-blur-lg border-b border-border/30"
+            : "bg-transparent"
+        }`}
+      >
+        <div className="container mx-auto px-4">
+          <div className="flex items-center justify-between h-14">
+            <div className="flex items-center gap-3">
+              <a href="#home" className="text-lg font-bold glow-text font-mono tracking-wider">
+                MN
               </a>
-            ))}
-          </div>
+              <span className="hidden sm:flex items-center font-mono-tech text-[10px] tracking-[0.3em] text-muted-foreground">
+                ● PORTFOLIO / 2026
+              </span>
+            </div>
 
-          <div className="ml-auto flex items-center gap-1.5 md:ml-5 md:gap-3">
-            <MuteToggle />
-            <Button
-              variant="ghost"
-              size="icon"
-              className="-mr-2 md:hidden"
-              onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
-            >
-              {isMobileMenuOpen ? <X /> : <Menu />}
-            </Button>
-          </div>
+            <div className="hidden md:flex ml-auto items-center space-x-6">
+              {navLinks.map((link) => (
+                <a
+                  key={link.href}
+                  href={link.href}
+                  className="text-sm text-muted-foreground hover:text-primary transition-colors"
+                >
+                  {link.label}
+                </a>
+              ))}
+            </div>
 
+            <div className="ml-auto flex items-center gap-1.5 md:ml-5 md:gap-3">
+              <MuteToggle />
+              <Button
+                variant="ghost"
+                size="icon"
+                className="-mr-2 md:hidden"
+                aria-label={isMobileMenuOpen ? "Close menu" : "Open menu"}
+                onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
+              >
+                {isMobileMenuOpen ? <X /> : <Menu />}
+              </Button>
+            </div>
+          </div>
         </div>
+      </nav>
 
-        {isMobileMenuOpen && (
-          <div className="md:hidden py-4 border-t border-border/30 bg-card/95 backdrop-blur-xl shadow-xl">
-            {navLinks.map((link) => (
+      {/* Full-screen cinematic mobile menu */}
+      {isMobileMenuOpen && (
+        <div className="fixed inset-0 z-40 md:hidden flex flex-col bg-background/95 backdrop-blur-2xl overflow-hidden">
+          {/* Blue glow at the bottom */}
+          <div className="pointer-events-none absolute inset-x-0 bottom-0 h-1/2 bg-gradient-to-t from-primary/10 to-transparent" />
+
+          {/* Links */}
+          <nav className="flex-1 flex flex-col justify-center px-8 pt-14 pb-4 space-y-1 overflow-y-auto">
+            {navLinks.map((link, i) => (
               <a
                 key={link.href}
                 href={link.href}
-                className="block py-2 text-sm text-muted-foreground hover:text-primary transition-colors"
                 onClick={() => setIsMobileMenuOpen(false)}
+                className="group relative flex items-baseline gap-4 py-2.5 animate-menu-item"
+                style={{ animationDelay: `${0.08 + i * 0.06}s` }}
               >
-                {link.label}
+                <span className="font-handwritten text-xl text-primary">
+                  {String(i + 1).padStart(2, "0")}
+                </span>
+                <span className="font-display text-[clamp(2rem,9vw,3rem)] font-extrabold uppercase leading-none tracking-tighter text-foreground transition-all duration-300 group-hover:pl-3 group-hover:text-primary">
+                  {link.label}
+                </span>
+                <span className="absolute left-0 bottom-1.5 h-px w-0 bg-primary transition-all duration-300 group-hover:w-full" />
               </a>
             ))}
-          </div>
-        )}
-      </div>
-    </nav>
+          </nav>
+
+          {/* Footer */}
+          <footer className="shrink-0 px-8 pb-8 pt-5 flex flex-col gap-4 border-t border-border/30 bg-gradient-to-t from-primary/5 to-transparent">
+            <div className="flex items-center gap-3">
+              <span className="relative flex h-2 w-2">
+                <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400 opacity-75" />
+                <span className="relative inline-flex h-2 w-2 rounded-full bg-emerald-500" />
+              </span>
+              <span className="font-mono-tech text-[10px] uppercase tracking-[0.2em] text-muted-foreground">
+                Learning & Building
+              </span>
+            </div>
+            <div className="flex items-center justify-between">
+              <span className="flex items-center gap-2 font-mono-tech text-xs tracking-wider text-muted-foreground">
+                <MapPin className="h-3 w-3 text-primary" />
+                CAIRO, EGYPT
+              </span>
+              <span className="font-mono-tech text-xs tabular-nums text-muted-foreground/70">
+                {clock || "--:--:--"}
+              </span>
+            </div>
+          </footer>
+        </div>
+      )}
+    </>
   );
 };
 
