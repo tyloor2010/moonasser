@@ -217,7 +217,20 @@ const Projects = () => {
                     </div>
                   ))}
                 </div>
+
+                {selectedProject.link && (
+                  <a
+                    href={selectedProject.link}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-2 px-5 py-3 rounded-full bg-primary text-primary-foreground font-semibold hover:bg-primary/90 transition-colors w-fit"
+                  >
+                    <ExternalLink className="w-4 h-4" />
+                    Visit {selectedProject.title}
+                  </a>
+                )}
               </div>
+
             )}
           </DialogContent>
         </Dialog>
