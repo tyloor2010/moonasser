@@ -58,7 +58,7 @@ const Hero = () => {
 
             {/* Massive name */}
             <h1
-              className={`font-display text-6xl md:text-8xl lg:text-[9rem] text-foreground transition-all duration-1000 delay-200 ${
+              className={`font-display text-[clamp(2.75rem,11vw,9rem)] leading-[0.95] text-foreground transition-all duration-1000 delay-200 ${
                 mounted ? "opacity-100 translate-y-0" : "opacity-0 translate-y-10"
               }`}
             >
