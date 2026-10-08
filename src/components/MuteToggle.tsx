@@ -4,7 +4,6 @@ import { isMuted, setMuted, subscribeMute, unlockAudio, playClick } from "@/lib/
 
 const MuteToggle = () => {
   const [muted, setMutedState] = useState<boolean>(true);
-  const [chatOpen, setChatOpen] = useState<boolean>(false);
 
   useEffect(() => {
     setMutedState(isMuted());
@@ -12,13 +11,6 @@ const MuteToggle = () => {
     return () => {
       unsub();
     };
-  }, []);
-
-  // Step aside while the chat panel is open so nothing ever sits on top of it
-  useEffect(() => {
-    const onChat = (e: Event) => setChatOpen(Boolean((e as CustomEvent).detail));
-    window.addEventListener("chat-panel-toggle", onChat);
-    return () => window.removeEventListener("chat-panel-toggle", onChat);
   }, []);
 
   const toggle = () => {
