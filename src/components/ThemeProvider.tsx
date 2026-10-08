@@ -19,9 +19,13 @@ export const ThemeProvider = ({ children }: { children: ReactNode }) => {
 
   useEffect(() => {
     const root = document.documentElement;
+    // Kill every transition for a beat so the flip is instant, not a laggy cross-fade
+    root.classList.add("theme-switching");
     root.classList.remove("light", "dark");
     root.classList.add(theme);
     localStorage.setItem("ys-theme", theme);
+    const t = window.setTimeout(() => root.classList.remove("theme-switching"), 120);
+    return () => window.clearTimeout(t);
   }, [theme]);
 
   const setTheme = (t: Theme) => setThemeState(t);
