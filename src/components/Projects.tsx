@@ -4,10 +4,10 @@ import { Card } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import ScrollReveal from "./ScrollReveal";
 import { Dialog, DialogContent, DialogHeader, DialogTitle } from "@/components/ui/dialog";
-import siderEduLogo from "@/assets/projects/sideredu-logo.jpg";
-import mousasatLogo from "@/assets/projects/mousasat-logo.png";
-import realsatprepLogo from "@/assets/projects/realsatprep-logo.png";
-import siderIgcseLogo from "@/assets/projects/siderigcse-logo.png";
+import siderEduLogo from "@/assets/projects/sideredu-logo.webp";
+import mousasatLogo from "@/assets/projects/mousasat-logo.webp";
+import realsatprepLogo from "@/assets/projects/realsatprep-logo.webp";
+import siderIgcseLogo from "@/assets/projects/siderigcse-logo.webp";
 
 
 
