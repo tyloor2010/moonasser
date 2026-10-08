@@ -25,7 +25,7 @@ const MuteToggle = () => {
       onClick={toggle}
       aria-label={muted ? "Unmute sound" : "Mute sound"}
       title={muted ? "Sound off" : "Sound on"}
-      className="fixed top-4 right-4 z-[110] w-10 h-10 rounded-full bg-card/80 backdrop-blur-md border border-border text-muted-foreground hover:text-primary hover:border-primary/50 flex items-center justify-center transition-all duration-500 shadow-lg hover:scale-110"
+      className="fixed top-4 left-1/2 -translate-x-1/2 z-[110] w-10 h-10 rounded-full bg-card/80 backdrop-blur-md border border-border text-muted-foreground hover:text-primary hover:border-primary/50 flex items-center justify-center transition-all duration-500 shadow-lg hover:scale-110"
     >
       {muted ? (
         <VolumeX className="w-4 h-4" />
