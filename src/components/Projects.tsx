@@ -197,13 +197,14 @@ const Projects = () => {
                   <Badge className="w-fit mt-2 bg-primary/90">{selectedProject.category}</Badge>
                 </DialogHeader>
 
-                <div className="relative aspect-video overflow-hidden rounded-xl border border-primary/20">
+                <div className={`relative aspect-video overflow-hidden rounded-xl border border-primary/20 ${selectedProject.imageBg ?? ""}`}>
                   <img
                     src={selectedProject.image}
                     alt={selectedProject.title}
-                    className="w-full h-full object-cover"
+                    className={`w-full h-full ${selectedProject.imageFit === "contain" ? "object-contain" : "object-cover"}`}
                   />
                 </div>
+
 
                 <p className="text-muted-foreground leading-relaxed text-lg">
                   {selectedProject.detailedDescription}
