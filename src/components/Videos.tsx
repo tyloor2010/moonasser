@@ -190,7 +190,7 @@ const Videos = () => {
           </div>
 
           {/* The stage — one video at a time */}
-          <div className="relative w-[92vw] max-w-5xl aspect-video rounded-2xl overflow-hidden border border-border/50 bg-black shadow-2xl shadow-primary/10">
+          <div className="relative w-[92vw] max-w-5xl h-[68vh] md:h-auto md:aspect-video rounded-2xl overflow-hidden border border-border/50 bg-black shadow-2xl shadow-primary/10">
             {videos.map((v, i) => (
               <div
                 key={v.title}
@@ -224,7 +224,7 @@ const Videos = () => {
             {/* Title overlay — swaps with animation */}
             <div key={active} className="absolute bottom-0 left-0 right-0 p-5 md:p-8 animate-title-swap pointer-events-none">
               <Badge className="bg-primary/90 border border-primary/50 mb-3">{current.category}</Badge>
-              <h3 className="font-display text-2xl md:text-5xl text-foreground leading-none">
+              <h3 className="font-display text-xl md:text-5xl text-foreground leading-tight break-words pr-14 md:pr-0">
                 {current.title.toUpperCase()}
               </h3>
               <p className="hidden md:block mt-2 text-muted-foreground max-w-xl text-sm">
@@ -253,7 +253,7 @@ const Videos = () => {
           </div>
 
           {/* Progress rail */}
-          <div className="absolute right-4 md:right-8 top-1/2 -translate-y-1/2 flex flex-col items-center gap-2">
+          <div className="absolute right-4 md:right-8 top-1/2 -translate-y-1/2 hidden sm:flex flex-col items-center gap-2">
             {videos.map((v, i) => (
               <div
                 key={v.title}
