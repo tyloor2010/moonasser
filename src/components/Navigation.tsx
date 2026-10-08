@@ -30,7 +30,7 @@ const Navigation = () => {
       }`}
     >
       <div className="container mx-auto px-4">
-        <div className="flex items-center justify-between h-14 pr-14 md:pr-0">
+        <div className="flex items-center justify-between h-14">
           <div className="flex items-center gap-3">
             <a href="#home" className="text-lg font-bold glow-text font-mono tracking-wider">
               MN
@@ -40,7 +40,7 @@ const Navigation = () => {
             </span>
           </div>
 
-          <div className="hidden md:flex items-center space-x-6 md:mr-14">
+          <div className="hidden md:flex items-center space-x-6">
             {navLinks.map((link) => (
               <a
                 key={link.href}
