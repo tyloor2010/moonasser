@@ -212,7 +212,7 @@ const Videos = () => {
                   muted={muted}
                   loop
                   playsInline
-                  preload="metadata"
+                  preload="none"
                   className="w-full h-full object-cover"
                 />
               </div>
