@@ -1,5 +1,5 @@
 import { useRef, useState } from "react";
-import { Clapperboard, Play, Pause, Volume2, VolumeX, Maximize2 } from "lucide-react";
+import { Clapperboard, Play, Pause, Volume2, VolumeX, Maximize2, ChevronLeft, ChevronRight } from "lucide-react";
 import { Card } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import ScrollReveal from "./ScrollReveal";
@@ -105,7 +105,7 @@ const VideoCard = ({
   return (
     <ScrollReveal delay={(index % 3) * 100} direction={index % 2 === 0 ? "left" : "right"}>
       <Card
-        className="overflow-hidden bg-card/50 backdrop-blur-sm border-border/50 hover:border-primary transition-all duration-500 group hover:shadow-2xl hover:shadow-primary/20 cursor-pointer hover:-translate-y-2 h-full"
+        className="overflow-hidden bg-card/50 backdrop-blur-sm border-border/50 hover:border-primary transition-all duration-500 group hover:shadow-2xl hover:shadow-primary/20 cursor-pointer hover:-translate-y-2 hover:rotate-[0.5deg] h-full"
         onClick={onOpen}
         onMouseEnter={() => ref.current?.play().catch(() => {})}
         onMouseLeave={() => {
@@ -123,11 +123,17 @@ const VideoCard = ({
             loop
             playsInline
             preload="metadata"
-            className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+            className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
           />
           <div className="absolute inset-0 bg-gradient-to-t from-background via-background/40 to-transparent opacity-80 group-hover:opacity-50 transition-opacity duration-500 pointer-events-none" />
 
-          <Badge className="absolute top-4 right-4 bg-primary/90 backdrop-blur-sm border border-primary/50 text-xs">
+          {/* Shine sweep on hover */}
+          <div className="absolute inset-y-0 w-1/3 bg-gradient-to-r from-transparent via-primary/25 to-transparent animate-shine pointer-events-none" />
+
+          {/* Scan line on hover */}
+          <div className="absolute inset-x-0 h-px bg-gradient-to-r from-transparent via-primary/70 to-transparent animate-scan opacity-0 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none" />
+
+          <Badge className="absolute top-4 right-4 bg-primary/90 backdrop-blur-sm border border-primary/50 text-xs group-hover:scale-110 transition-transform duration-500">
             {video.category}
           </Badge>
 
@@ -136,7 +142,7 @@ const VideoCard = ({
           </span>
 
           <div className="absolute inset-0 flex items-center justify-center pointer-events-none">
-            <div className="w-14 h-14 rounded-full bg-primary/90 backdrop-blur-sm flex items-center justify-center scale-90 group-hover:scale-100 transition-transform duration-500 shadow-lg shadow-primary/40">
+            <div className="w-14 h-14 rounded-full bg-primary/90 backdrop-blur-sm flex items-center justify-center scale-90 group-hover:scale-110 group-hover:animate-play-pulse transition-transform duration-500 shadow-lg shadow-primary/40">
               <Play className="w-6 h-6 text-primary-foreground ml-0.5" />
             </div>
           </div>
@@ -154,13 +160,25 @@ const VideoCard = ({
 };
 
 const Videos = () => {
-  const [selected, setSelected] = useState<VideoItem | null>(null);
+  const [selectedIndex, setSelectedIndex] = useState<number | null>(null);
   const [muted, setMuted] = useState(false);
   const [playing, setPlaying] = useState(true);
   const playerRef = useRef<HTMLVideoElement>(null);
 
+  const selected = selectedIndex !== null ? videos[selectedIndex] : null;
   const featured = videos.find((v) => v.featured)!;
   const rest = videos.filter((v) => !v.featured);
+
+  const openVideo = (video: VideoItem) => {
+    setSelectedIndex(videos.indexOf(video));
+    setPlaying(true);
+  };
+
+  const step = (dir: 1 | -1) => {
+    if (selectedIndex === null) return;
+    setSelectedIndex((selectedIndex + dir + videos.length) % videos.length);
+    setPlaying(true);
+  };
 
   const togglePlay = () => {
     const el = playerRef.current;
@@ -204,7 +222,7 @@ const Videos = () => {
         <ScrollReveal>
           <Card
             className="overflow-hidden bg-card/50 backdrop-blur-sm border-border/50 hover:border-primary transition-all duration-500 group hover:shadow-2xl hover:shadow-primary/20 cursor-pointer mb-8"
-            onClick={() => setSelected(featured)}
+            onClick={() => openVideo(featured)}
           >
             <div className="relative overflow-hidden aspect-video bg-black">
               <video
@@ -214,9 +232,12 @@ const Videos = () => {
                 playsInline
                 autoPlay
                 preload="metadata"
-                className="w-full h-full object-cover opacity-90 group-hover:opacity-100 group-hover:scale-[1.02] transition-all duration-700"
+                className="w-full h-full object-cover opacity-90 group-hover:opacity-100 group-hover:scale-[1.03] transition-all duration-700"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent pointer-events-none" />
+
+              {/* Shine sweep on hover */}
+              <div className="absolute inset-y-0 w-1/4 bg-gradient-to-r from-transparent via-primary/20 to-transparent animate-shine pointer-events-none" />
 
               <Badge className="absolute top-5 right-5 bg-primary/90 backdrop-blur-sm border border-primary/50">
                 {featured.category}
@@ -229,7 +250,7 @@ const Videos = () => {
                     {featured.title.toUpperCase()}
                   </h3>
                 </div>
-                <div className="hidden sm:flex items-center gap-2 px-4 py-2 rounded-full bg-primary/90 text-primary-foreground text-sm font-semibold shrink-0">
+                <div className="hidden sm:flex items-center gap-2 px-4 py-2 rounded-full bg-primary/90 text-primary-foreground text-sm font-semibold shrink-0 group-hover:animate-play-pulse">
                   <Play className="w-4 h-4" />
                   Watch · {featured.duration}
                 </div>
@@ -241,61 +262,126 @@ const Videos = () => {
         {/* Grid */}
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
           {rest.map((video, index) => (
-            <VideoCard key={video.title} video={video} index={index} onOpen={() => setSelected(video)} />
+            <VideoCard key={video.title} video={video} index={index} onOpen={() => openVideo(video)} />
           ))}
         </div>
 
         {/* Player dialog */}
-        <Dialog open={!!selected} onOpenChange={() => { setSelected(null); setPlaying(true); setMuted(false); }}>
+        <Dialog open={!!selected} onOpenChange={() => { setSelectedIndex(null); setPlaying(true); setMuted(false); }}>
           <DialogContent className="max-w-5xl max-h-[90vh] overflow-y-auto bg-background/95 backdrop-blur-xl border-primary/20">
-            {selected && (
+            {selected && selectedIndex !== null && (
               <div className="space-y-5">
                 <DialogHeader>
                   <DialogTitle className="text-2xl md:text-3xl font-bold glow-text flex items-center gap-3">
-                    <Clapperboard className="w-6 h-6 text-primary" />
-                    {selected.title}
+                    <Clapperboard className="w-6 h-6 text-primary shrink-0" />
+                    <span key={selected.title} className="animate-title-swap inline-block">
+                      {selected.title}
+                    </span>
                   </DialogTitle>
-                  <Badge className="w-fit mt-2 bg-primary/90">{selected.category}</Badge>
+                  <div className="flex items-center gap-3 mt-2">
+                    <Badge className="w-fit bg-primary/90">{selected.category}</Badge>
+                    <span className="font-mono-tech text-xs text-muted-foreground tracking-widest">
+                      {String(selectedIndex + 1).padStart(2, "0")} / {String(videos.length).padStart(2, "0")}
+                    </span>
+                  </div>
                 </DialogHeader>
 
-                <div className="relative aspect-video w-full overflow-hidden rounded-xl border border-primary/20 bg-black group/player">
-                  <video
-                    ref={playerRef}
-                    src={selected.src}
-                    autoPlay
-                    loop
-                    playsInline
-                    muted={muted}
-                    className="w-full h-full object-contain"
-                    onClick={togglePlay}
-                  />
-                  <div className="absolute bottom-0 left-0 right-0 flex items-center gap-2 p-3 bg-gradient-to-t from-background/90 to-transparent opacity-0 group-hover/player:opacity-100 transition-opacity duration-300">
-                    <button
+                {/* Player with cinematic switch animation + prev/next */}
+                <div className="relative">
+                  <div
+                    key={selected.src}
+                    className="relative aspect-video w-full overflow-hidden rounded-xl border border-primary/20 bg-black group/player animate-video-in"
+                  >
+                    <video
+                      ref={playerRef}
+                      src={selected.src}
+                      autoPlay
+                      loop
+                      playsInline
+                      muted={muted}
+                      className="w-full h-full object-contain"
                       onClick={togglePlay}
-                      className="w-9 h-9 rounded-full bg-primary/90 flex items-center justify-center text-primary-foreground hover:bg-primary transition-colors"
-                      aria-label={playing ? "Pause" : "Play"}
-                    >
-                      {playing ? <Pause className="w-4 h-4" /> : <Play className="w-4 h-4 ml-0.5" />}
-                    </button>
-                    <button
-                      onClick={() => setMuted((m) => !m)}
-                      className="w-9 h-9 rounded-full bg-card/80 border border-border/50 flex items-center justify-center text-foreground hover:border-primary transition-colors"
-                      aria-label={muted ? "Unmute" : "Mute"}
-                    >
-                      {muted ? <VolumeX className="w-4 h-4" /> : <Volume2 className="w-4 h-4" />}
-                    </button>
-                    <span className="ml-auto font-mono-tech text-xs text-muted-foreground">{selected.duration}</span>
-                    <button
-                      onClick={() => playerRef.current?.requestFullscreen?.()}
-                      className="w-9 h-9 rounded-full bg-card/80 border border-border/50 flex items-center justify-center text-foreground hover:border-primary transition-colors"
-                      aria-label="Fullscreen"
-                    >
-                      <Maximize2 className="w-4 h-4" />
-                    </button>
+                    />
+                    <div className="absolute bottom-0 left-0 right-0 flex items-center gap-2 p-3 bg-gradient-to-t from-background/90 to-transparent opacity-0 group-hover/player:opacity-100 transition-opacity duration-300">
+                      <button
+                        onClick={togglePlay}
+                        className="w-9 h-9 rounded-full bg-primary/90 flex items-center justify-center text-primary-foreground hover:bg-primary transition-colors"
+                        aria-label={playing ? "Pause" : "Play"}
+                      >
+                        {playing ? <Pause className="w-4 h-4" /> : <Play className="w-4 h-4 ml-0.5" />}
+                      </button>
+                      <button
+                        onClick={() => setMuted((m) => !m)}
+                        className="w-9 h-9 rounded-full bg-card/80 border border-border/50 flex items-center justify-center text-foreground hover:border-primary transition-colors"
+                        aria-label={muted ? "Unmute" : "Mute"}
+                      >
+                        {muted ? <VolumeX className="w-4 h-4" /> : <Volume2 className="w-4 h-4" />}
+                      </button>
+                      <span className="ml-auto font-mono-tech text-xs text-muted-foreground">{selected.duration}</span>
+                      <button
+                        onClick={() => playerRef.current?.requestFullscreen?.()}
+                        className="w-9 h-9 rounded-full bg-card/80 border border-border/50 flex items-center justify-center text-foreground hover:border-primary transition-colors"
+                        aria-label="Fullscreen"
+                      >
+                        <Maximize2 className="w-4 h-4" />
+                      </button>
+                    </div>
                   </div>
+
+                  {/* Prev / Next arrows */}
+                  <button
+                    onClick={() => step(-1)}
+                    aria-label="Previous video"
+                    className="absolute -left-3 md:-left-6 top-1/2 -translate-y-1/2 w-11 h-11 rounded-full bg-card/90 backdrop-blur-sm border border-border/60 flex items-center justify-center text-foreground hover:border-primary hover:text-primary hover:scale-110 active:scale-95 transition-all duration-300 shadow-lg z-10"
+                  >
+                    <ChevronLeft className="w-5 h-5" />
+                  </button>
+                  <button
+                    onClick={() => step(1)}
+                    aria-label="Next video"
+                    className="absolute -right-3 md:-right-6 top-1/2 -translate-y-1/2 w-11 h-11 rounded-full bg-card/90 backdrop-blur-sm border border-border/60 flex items-center justify-center text-foreground hover:border-primary hover:text-primary hover:scale-110 active:scale-95 transition-all duration-300 shadow-lg z-10"
+                  >
+                    <ChevronRight className="w-5 h-5" />
+                  </button>
                 </div>
 
-                <p className="text-muted-foreground leading-relaxed">{selected.description}</p>
+                <p key={`${selected.title}-desc`} className="text-muted-foreground leading-relaxed animate-title-swap">
+                  {selected.description}
+                </p>
+
+                {/* Film strip — jump between videos */}
+                <div className="flex gap-2 overflow-x-auto pb-2 pt-1">
+                  {videos.map((v, i) => {
+                    const active = i === selectedIndex;
+                    return (
+                      <button
+                        key={v.title}
+                        onClick={() => { setSelectedIndex(i); setPlaying(true); }}
+                        aria-label={`Play ${v.title}`}
+                        className={`relative shrink-0 w-24 aspect-video rounded-lg overflow-hidden border transition-all duration-500 ${
+                          active
+                            ? "border-primary scale-105 shadow-lg shadow-primary/30"
+                            : "border-border/40 opacity-50 hover:opacity-90 hover:scale-105 hover:border-primary/50"
+                        }`}
+                      >
+                        <video
+                          src={v.src}
+                          muted
+                          playsInline
+                          preload="metadata"
+                          className="w-full h-full object-cover pointer-events-none"
+                        />
+                        {active && (
+                          <div className="absolute inset-x-0 bottom-0 h-4 flex items-end justify-center gap-0.5 pb-1 bg-gradient-to-t from-background/80 to-transparent">
+                            <span className="w-0.5 h-2.5 bg-primary animate-eq" />
+                            <span className="w-0.5 h-2.5 bg-primary animate-eq" style={{ animationDelay: "0.2s" }} />
+                            <span className="w-0.5 h-2.5 bg-primary animate-eq" style={{ animationDelay: "0.4s" }} />
+                          </div>
+                        )}
+                      </button>
+                    );
+                  })}
+                </div>
               </div>
             )}
           </DialogContent>
