@@ -113,14 +113,15 @@ const videos: VideoItem[] = [
 
 const Videos = () => {
   const trackRef = useRef<HTMLDivElement>(null);
+  const barRef = useRef<HTMLDivElement>(null);
   const videoRefs = useRef<(HTMLVideoElement | null)[]>([]);
   const [active, setActive] = useState(0);
-  const [progress, setProgress] = useState(0);
   const [muted, setMuted] = useState(true);
 
   // Scroll-driven switching: the tall track pins the stage; scroll position picks the video
   useEffect(() => {
     let raf = 0;
+    let lastActive = -1;
     const onScroll = () => {
       cancelAnimationFrame(raf);
       raf = requestAnimationFrame(() => {
@@ -130,8 +131,13 @@ const Videos = () => {
         const scrollable = rect.height - window.innerHeight;
         if (scrollable <= 0) return;
         const p = Math.min(1, Math.max(0, -rect.top / scrollable));
-        setProgress(p);
-        setActive(Math.min(videos.length - 1, Math.floor(p * videos.length)));
+        // Progress bar updated directly — no re-render per frame
+        if (barRef.current) barRef.current.style.width = `${p * 100}%`;
+        const next = Math.min(videos.length - 1, Math.floor(p * videos.length));
+        if (next !== lastActive) {
+          lastActive = next;
+          setActive(next);
+        }
       });
     };
     onScroll();
