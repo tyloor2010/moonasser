@@ -8,6 +8,7 @@ import siderEduLogo from "@/assets/projects/sideredu-logo.webp";
 import mousasatLogo from "@/assets/projects/mousasat-logo.webp";
 import realsatprepLogo from "@/assets/projects/realsatprep-logo.webp";
 import siderIgcseLogo from "@/assets/projects/siderigcse-logo.webp";
+import visiontrackAsset from "@/assets/projects/visiontrack-ai-logo.jpg.asset.json";
 
 
 
@@ -15,6 +16,15 @@ const Projects = () => {
   const [selectedProject, setSelectedProject] = useState<any>(null);
 
   const projects = [
+    {
+      title: "VisionTrack AI",
+      category: "AI / Computer Vision",
+      description: "Finding missing persons faster, smarter, safer — built for ITC-Egypt 2026.",
+      detailedDescription: "VisionTrack AI is my project for the International Telecommunication Conference (ITC-Egypt 2026), hosted by the Air Defence College. It uses AI and computer vision to help find missing persons faster, smarter, and safer — turning camera feeds and data into real leads when every minute matters.",
+      image: visiontrackAsset.url,
+      imageBg: "bg-black",
+      tools: ["AI", "Computer Vision", "Python", "ITC 2026"],
+    },
     {
       title: "SiderEdu",
       category: "EdTech Platform",
