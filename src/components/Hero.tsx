@@ -2,7 +2,6 @@ import { Home, Brain, Briefcase, FileText, Mail } from "lucide-react";
 import profileImg from "@/assets/mohamed-avatar.png";
 import { useEffect, useState } from "react";
 import ThemeToggle from "./ThemeToggle";
-import Avatar3D from "./Avatar3D";
 
 const Hero = () => {
   const [mounted, setMounted] = useState(false);
@@ -145,10 +144,6 @@ const Hero = () => {
                 CHAPTER 01
               </div>
 
-              {/* Interactive 3D avatar floating in corner — drag to spin */}
-              <div className="absolute -bottom-10 -left-16 md:-bottom-14 md:-left-24 w-44 h-44 md:w-56 md:h-56 z-20 pointer-events-auto">
-                <Avatar3D className="w-full h-full" />
-              </div>
             </div>
           </div>
         </div>
