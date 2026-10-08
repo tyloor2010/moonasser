@@ -38,7 +38,7 @@ const MuteToggle = () => {
         onClick={toggle}
         aria-label={muted ? "Unmute sound" : "Mute sound"}
         title={muted ? "Sound off — click to unmute" : "Sound on — click to mute"}
-        className="group flex flex-col items-center gap-2 rounded-l-full border border-r-0 border-border/70 bg-card/80 backdrop-blur-xl px-1 py-2.5 sm:px-2 sm:py-3.5 transition-all duration-500 hover:border-primary/40 hover:bg-card hover:shadow-[0_0_34px_-8px_hsl(var(--primary)/0.6)]"
+        className="group flex flex-col items-center gap-2 rounded-l-full border border-r-0 border-border/70 bg-card/80 backdrop-blur-xl px-1 py-2.5 sm:px-1 sm:py-3.5 transition-all duration-500 hover:border-primary/40 hover:bg-card hover:shadow-[0_0_34px_-8px_hsl(var(--primary)/0.6)]"
       >
         {/* Icon disc */}
         <span
