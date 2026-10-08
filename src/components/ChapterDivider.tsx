@@ -17,7 +17,7 @@ const ChapterDivider = ({ chapter, title, subtitle }: ChapterDividerProps) => {
           <span className="block font-mono-tech text-[10px] tracking-[0.5em] uppercase text-primary/70 mb-4">
             ● Chapter {String(chapter).padStart(2, "0")}
           </span>
-          <h2 className="font-display text-5xl md:text-7xl lg:text-8xl text-foreground leading-[0.9]">
+          <h2 className="font-display text-[clamp(2.25rem,12vw,3rem)] md:text-7xl break-words lg:text-8xl text-foreground leading-[0.9]">
             {title.toUpperCase()}
           </h2>
           {subtitle && (
