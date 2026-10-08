@@ -113,14 +113,15 @@ const videos: VideoItem[] = [
 
 const Videos = () => {
   const trackRef = useRef<HTMLDivElement>(null);
+  const barRef = useRef<HTMLDivElement>(null);
   const videoRefs = useRef<(HTMLVideoElement | null)[]>([]);
   const [active, setActive] = useState(0);
-  const [progress, setProgress] = useState(0);
   const [muted, setMuted] = useState(true);
 
   // Scroll-driven switching: the tall track pins the stage; scroll position picks the video
   useEffect(() => {
     let raf = 0;
+    let lastActive = -1;
     const onScroll = () => {
       cancelAnimationFrame(raf);
       raf = requestAnimationFrame(() => {
@@ -130,8 +131,13 @@ const Videos = () => {
         const scrollable = rect.height - window.innerHeight;
         if (scrollable <= 0) return;
         const p = Math.min(1, Math.max(0, -rect.top / scrollable));
-        setProgress(p);
-        setActive(Math.min(videos.length - 1, Math.floor(p * videos.length)));
+        // Progress bar updated directly — no re-render per frame
+        if (barRef.current) barRef.current.style.width = `${p * 100}%`;
+        const next = Math.min(videos.length - 1, Math.floor(p * videos.length));
+        if (next !== lastActive) {
+          lastActive = next;
+          setActive(next);
+        }
       });
     };
     onScroll();
@@ -192,9 +198,12 @@ const Videos = () => {
           {/* The stage — one video at a time */}
           <div className="relative w-[92vw] max-w-5xl h-[60vh] md:h-auto md:aspect-video rounded-2xl overflow-hidden border border-border/50 bg-black shadow-2xl shadow-primary/10">
             {videos.map((v, i) => (
+              // Only mount the active video and its immediate neighbors —
+              // keeps the compositor light and the scroll smooth
+              Math.abs(i - active) > 1 ? null : (
               <div
                 key={v.title}
-                className="absolute inset-0 transition-all duration-700 ease-out"
+                className="absolute inset-0 transition-all duration-700 ease-out will-change-transform"
                 style={{
                   opacity: i === active ? 1 : 0,
                   transform: i === active
@@ -202,7 +211,6 @@ const Videos = () => {
                     : i < active
                       ? "scale(1.08) translateY(-24px)"
                       : "scale(0.94) translateY(24px)",
-                  filter: i === active ? "blur(0px)" : "blur(6px)",
                   pointerEvents: i === active ? "auto" : "none",
                 }}
               >
@@ -216,6 +224,7 @@ const Videos = () => {
                   className="w-full h-full object-contain md:object-cover"
                 />
               </div>
+              )
             ))}
 
             {/* Gradient overlay */}
@@ -269,8 +278,9 @@ const Videos = () => {
           {/* Bottom progress bar */}
           <div className="absolute bottom-6 left-1/2 -translate-x-1/2 w-48 h-0.5 bg-border/40 rounded-full overflow-hidden">
             <div
-              className="h-full bg-primary rounded-full transition-[width] duration-150 ease-out"
-              style={{ width: `${progress * 100}%` }}
+              ref={barRef}
+              className="h-full bg-primary rounded-full"
+              style={{ width: "0%" }}
             />
           </div>
         </div>
