@@ -75,6 +75,13 @@ const videos: VideoItem[] = [
     duration: "0:16",
   },
   {
+    title: "Vesion Track — AI ITC 2026",
+    category: "Motion Design",
+    description: "The extended version track for AI ITC 2026 — nearly two minutes of motion, built end to end.",
+    src: vesionTrack.url,
+    duration: "1:56",
+  },
+  {
     title: "POV Reel",
     category: "Personal Reel",
     description: "A point-of-view reel — a day in the life of a student who builds.",
