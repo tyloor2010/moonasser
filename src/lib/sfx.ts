@@ -34,8 +34,10 @@ export const subscribeMute = (cb: (muted: boolean) => void) => {
   return () => listeners.delete(cb);
 };
 
+let hasGesture = false;
+
 const ensureCtx = (): { ctx: AudioContext; gain: GainNode } | null => {
-  if (typeof window === "undefined") return null;
+  if (typeof window === "undefined" || !hasGesture) return null;
   try {
     if (!ctx) {
       const AC = window.AudioContext || (window as any).webkitAudioContext;
@@ -54,21 +56,19 @@ const ensureCtx = (): { ctx: AudioContext; gain: GainNode } | null => {
   }
 };
 
-/** Call once on first user interaction to unlock audio on iOS/Safari.
- *  Also attaches global listeners so the first real user gesture resumes the context. */
+/** Call once on first user interaction to unlock audio on iOS/Safari. */
 export const unlockAudio = () => {
   if (unlocked || typeof window === "undefined") return;
   const out = ensureCtx();
   if (!out) return;
-  // Force resume on first gesture
   out.ctx.resume().catch(() => {});
   unlocked = true;
 };
 
-// Auto-attach gesture listeners so audio reliably unlocks even if unlockAudio()
-// is called before the user has interacted with the page.
+// Audio is only created after the first real user gesture (avoids browser autoplay warnings).
 if (typeof window !== "undefined") {
   const resumeOnGesture = () => {
+    hasGesture = true;
     const out = ensureCtx();
     if (out && out.ctx.state === "suspended") {
       out.ctx.resume().catch(() => {});
@@ -76,7 +76,7 @@ if (typeof window !== "undefined") {
     unlocked = true;
   };
   ["pointerdown", "touchstart", "keydown"].forEach((evt) => {
-    window.addEventListener(evt, resumeOnGesture, { once: false, passive: true });
+    window.addEventListener(evt, resumeOnGesture, { once: false, passive: true, capture: true });
   });
 }
 
