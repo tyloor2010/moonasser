@@ -33,6 +33,13 @@ const videos: VideoItem[] = [
     duration: "0:48",
   },
   {
+    title: "StemerZone — Showcase",
+    category: "Project Showcase",
+    description: "A full look at StemerZone in motion — the interface, the flow, the feel.",
+    src: stemerZone.url,
+    duration: "0:20",
+  },
+  {
     title: "Mohamed Nasser — Reel",
     category: "Personal Reel",
     description: "A quick-cut personal reel — who I am, what I build, and the energy behind it.",
