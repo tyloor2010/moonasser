@@ -151,7 +151,10 @@ const Projects = () => {
                   </a>
                 )}
 
-                <div className="absolute inset-0 bg-gradient-to-t from-background via-background/70 to-transparent opacity-90 group-hover:opacity-70 transition-opacity duration-500" />
+                {project.imageFit !== "contain" && (
+                  <div className="absolute inset-0 bg-gradient-to-t from-background via-background/70 to-transparent opacity-90 group-hover:opacity-70 transition-opacity duration-500" />
+                )}
+
                 <Badge className="absolute top-4 right-4 bg-primary/90 backdrop-blur-sm border border-primary/50 text-xs">
                   {project.category}
                 </Badge>
