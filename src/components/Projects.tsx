@@ -24,7 +24,7 @@ const Projects = () => {
       imageFit: "contain" as const,
       imageBg: "bg-white",
       link: "https://sideredu.com",
-      tools: ["React", "Lovable", "Web Platform"],
+      tools: ["React", "TypeScript", "Web Platform"],
     },
     {
       title: "MouSaSAT",
@@ -35,7 +35,7 @@ const Projects = () => {
       imageFit: "contain" as const,
       imageBg: "bg-black",
       link: "https://mousasat.com",
-      tools: ["React", "Lovable", "Web Platform"],
+      tools: ["React", "TypeScript", "Web Platform"],
     },
     {
       title: "Real SAT Prep",
@@ -46,7 +46,7 @@ const Projects = () => {
       imageFit: "contain" as const,
       imageBg: "bg-white",
       link: "https://realsatprep.com",
-      tools: ["React", "Lovable", "Web Platform"],
+      tools: ["React", "TypeScript", "Web Platform"],
     },
     {
       title: "Sider IGCSE",
@@ -57,7 +57,7 @@ const Projects = () => {
       imageFit: "contain" as const,
       imageBg: "bg-white",
       link: "https://siderigcse.lovable.app/",
-      tools: ["React", "Lovable", "Web Platform"],
+      tools: ["React", "TypeScript", "Web Platform"],
     },
   ];
 
