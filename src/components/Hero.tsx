@@ -1,5 +1,5 @@
 import { Home, Brain, Briefcase, FileText, Mail, MapPin } from "lucide-react";
-import profileImg from "@/assets/mohamed-avatar.png";
+import profileImg from "@/assets/mohamed-avatar.webp";
 import { useEffect, useState } from "react";
 import ThemeToggle from "./ThemeToggle";
 
