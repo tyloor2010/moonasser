@@ -63,6 +63,13 @@ type VideoItem = {
 
 const videos: VideoItem[] = [
   {
+    title: "Website Preview",
+    category: "Showcase",
+    description: "A cinematic preview of this very portfolio — the story, the chapters, the craft.",
+    src: websitePreview.url,
+    duration: "0:19",
+  },
+  {
     title: "Quick Cut",
     category: "Personal Reel",
     description: "A three-second hit — straight to the point.",
@@ -113,13 +120,6 @@ const videos: VideoItem[] = [
     description: "Second cut of the reel — different pace, same story: a builder in motion.",
     src: reel2.url,
     duration: "0:24",
-  },
-  {
-    title: "Website Preview",
-    category: "Showcase",
-    description: "A cinematic preview of this very portfolio — the story, the chapters, the craft.",
-    src: websitePreview.url,
-    duration: "0:19",
   },
   {
     title: "Coforge AI Model",

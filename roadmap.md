@@ -9,3 +9,4 @@
 - [x] Use Mohamed's uploaded face image as the link-preview cover (wide 1200x630)
 - [x] Unify <title> with og:title / twitter:title (one identity)
 - [ ] Publish so the live site serves the new cover, description, and unified title
+- [x] Put the Website Preview clip first in the video gallery
