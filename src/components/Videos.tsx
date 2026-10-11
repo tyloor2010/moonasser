@@ -18,6 +18,8 @@ import stemerZone from "@/assets/videos/StemerZone.mp4.asset.json";
 import mousasatStory from "@/assets/videos/mousasat-story-portrait.mp4.asset.json";
 import mousasatStoryV2 from "@/assets/videos/mousasat-story-v2.mp4.asset.json";
 import whatsappVideo from "@/assets/videos/whatsapp-video-2026.mp4.asset.json";
+import exteriorWalkthrough from "@/assets/videos/exterior-walkthrough.mp4.asset.json";
+
 
 import poster0 from "@/assets/videos/posters/Coforge_Ai_Model_By_Mohamed_Nasser.jpg.asset.json";
 import poster1 from "@/assets/videos/posters/ITC_2026_Animation_Intro_By_Mohamed_Nasser.jpg.asset.json";
@@ -34,6 +36,8 @@ import poster11 from "@/assets/videos/posters/Vesion_Track_Ai_ITC_2026_Version.j
 import poster12 from "@/assets/videos/posters/mousasat-story-portrait.jpg.asset.json";
 import poster13 from "@/assets/videos/posters/mousasat-story-v2.jpg.asset.json";
 import poster14 from "@/assets/videos/posters/whatsapp-video-2026.jpg.asset.json";
+import poster15 from "@/assets/videos/posters/exterior-walkthrough.jpg.asset.json";
+
 const posters: Record<string, string> = {
   "Coforge_Ai_Model_By_Mohamed_Nasser": poster0.url,
   "ITC_2026_Animation_Intro_By_Mohamed_Nasser": poster1.url,
@@ -50,7 +54,9 @@ const posters: Record<string, string> = {
   "mousasat-story-portrait": poster12.url,
   "mousasat-story-v2": poster13.url,
   "whatsapp-video-2026": poster14.url,
+  "exterior-walkthrough": poster15.url,
 };
+
 
 type VideoItem = {
   title: string;
