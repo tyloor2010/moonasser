@@ -153,7 +153,15 @@ const videos: VideoItem[] = [
     duration: "0:05",
   },
   {
+    title: "Exterior Walkthrough",
+    category: "3D Showcase",
+    description: "An architectural walkthrough — a full exterior tour of a modern house, rendered and animated.",
+    src: exteriorWalkthrough.url,
+    duration: "0:28",
+  },
+  {
     title: "Quick Cut",
+
     category: "Personal Reel",
     description: "A three-second hit — straight to the point.",
     src: whatsappVideo.url,
