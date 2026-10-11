@@ -15,6 +15,8 @@ import mooTeam from "@/assets/videos/Moo_Team_Site_Overview.mp4.asset.json";
 import vesionTrack from "@/assets/videos/Vesion_Track_Ai_ITC_2026_Version.mp4.asset.json";
 import realSatPrep from "@/assets/videos/RealSATPrep_Intro.mp4.asset.json";
 import stemerZone from "@/assets/videos/StemerZone.mp4.asset.json";
+import mousasatStory from "@/assets/videos/mousasat-story-portrait.mp4.asset.json";
+import mousasatStoryV2 from "@/assets/videos/mousasat-story-v2.mp4.asset.json";
 
 type VideoItem = {
   title: string;
@@ -22,9 +24,26 @@ type VideoItem = {
   description: string;
   src: string;
   duration: string;
+  portrait?: boolean;
 };
 
 const videos: VideoItem[] = [
+  {
+    title: "MouSaSAT — Story",
+    category: "Motion Design",
+    description: "MouSaSAT — portrait story.",
+    src: mousasatStory.url,
+    duration: "0:19",
+    portrait: true,
+  },
+  {
+    title: "MouSaSAT — Story II",
+    category: "Motion Design",
+    description: "MouSaSAT — second story cut.",
+    src: mousasatStoryV2.url,
+    duration: "0:19",
+    portrait: true,
+  },
   {
     title: "Moo Team — Site Overview",
     category: "Motion Showcase",
@@ -221,7 +240,7 @@ const Videos = () => {
                   loop
                   playsInline
                   preload="none"
-                  className="w-full h-full object-contain md:object-cover"
+                  className={v.portrait ? "w-full h-full object-contain" : "w-full h-full object-contain md:object-cover"}
                 />
               </div>
               )
