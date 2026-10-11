@@ -49,6 +49,7 @@ const posters: Record<string, string> = {
   "Vesion_Track_Ai_ITC_2026_Version": poster11.url,
   "mousasat-story-portrait": poster12.url,
   "mousasat-story-v2": poster13.url,
+  "whatsapp-video-2026": poster14.url,
 };
 
 type VideoItem = {
@@ -61,6 +62,14 @@ type VideoItem = {
 };
 
 const videos: VideoItem[] = [
+  {
+    title: "Quick Cut",
+    category: "Personal Reel",
+    description: "A three-second hit — straight to the point.",
+    src: whatsappVideo.url,
+    duration: "0:03",
+    portrait: true,
+  },
   {
     title: "MouSaSAT — Story",
     category: "Motion Design",
