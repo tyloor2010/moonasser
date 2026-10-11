@@ -56,6 +56,8 @@
     --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
 
     --grid-line: 220 100% 60% / 0.025;
+    --cinema-background: 0 0% 0%;
+    --cinema-foreground: 0 0% 98%;
   }
 
   /* LIGHT */
@@ -385,4 +387,30 @@
     animation: eq-bar 0.9s ease-in-out infinite;
     transform-origin: bottom;
   }
+}
+
+/* Motion archive: a stable stage, a single decoder, and native filmstrip scrolling. */
+.motion-cinema {
+  height: min(64svh, 640px);
+  min-height: 280px;
+  background: hsl(var(--cinema-background));
+  border-radius: 8px;
+}
+.motion-cinema:fullscreen { height: 100%; border-radius: 0; }
+.motion-thumb-number {
+  background: hsl(var(--cinema-background) / 0.8);
+  color: hsl(var(--cinema-foreground));
+}
+.motion-filmstrip { scrollbar-width: thin; scrollbar-color: hsl(var(--primary)) hsl(var(--muted)); }
+.motion-seek { height: 20px; accent-color: hsl(var(--primary)); cursor: pointer; }
+.motion-cut { animation: motion-cut-in 320ms ease-out both; }
+@keyframes motion-cut-in {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@media (min-width: 768px) {
+  .motion-cinema { height: min(68svh, 720px); min-height: 360px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .motion-cut { animation: none; }
 }

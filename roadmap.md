@@ -1,6 +1,6 @@
 # Roadmap
 
-- [ ] Redesign the video gallery with cinematic framing, real previews, and lightweight switching
+- [x] Redesign the video gallery with cinematic framing, real previews, and lightweight switching
 
 - [x] Add both uploaded MouSaSAT story videos to the gallery
 
