@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from "react";
-import { Volume2, VolumeX, MousePointer2 } from "lucide-react";
-import { Badge } from "@/components/ui/badge";
+import { ArrowLeft, ArrowRight, Play, Pause, Volume2, VolumeX, Maximize, RotateCcw } from "lucide-react";
+import { Button } from "@/components/ui/button";
 import ScrollReveal from "./ScrollReveal";
 
 import mousasatIntro from "@/assets/videos/Mousasat_Intro.mp4.asset.json";
@@ -17,6 +17,37 @@ import realSatPrep from "@/assets/videos/RealSATPrep_Intro.mp4.asset.json";
 import stemerZone from "@/assets/videos/StemerZone.mp4.asset.json";
 import mousasatStory from "@/assets/videos/mousasat-story-portrait.mp4.asset.json";
 import mousasatStoryV2 from "@/assets/videos/mousasat-story-v2.mp4.asset.json";
+
+import poster0 from "@/assets/videos/posters/Coforge_Ai_Model_By_Mohamed_Nasser.jpg.asset.json";
+import poster1 from "@/assets/videos/posters/ITC_2026_Animation_Intro_By_Mohamed_Nasser.jpg.asset.json";
+import poster2 from "@/assets/videos/posters/Mohamed_Nasser_Pov_Reel.jpg.asset.json";
+import poster3 from "@/assets/videos/posters/Mohamed_Nasser_Reel-2.jpg.asset.json";
+import poster4 from "@/assets/videos/posters/Mohamed_Nasser_Reel.jpg.asset.json";
+import poster5 from "@/assets/videos/posters/Mohamed_Nasser_Website_Preview.jpg.asset.json";
+import poster6 from "@/assets/videos/posters/Moo_Team_Site_Overview.jpg.asset.json";
+import poster7 from "@/assets/videos/posters/Mousasat_Intro.jpg.asset.json";
+import poster8 from "@/assets/videos/posters/Mousasat_Outro.jpg.asset.json";
+import poster9 from "@/assets/videos/posters/RealSATPrep_Intro.jpg.asset.json";
+import poster10 from "@/assets/videos/posters/StemerZone.jpg.asset.json";
+import poster11 from "@/assets/videos/posters/Vesion_Track_Ai_ITC_2026_Version.jpg.asset.json";
+import poster12 from "@/assets/videos/posters/mousasat-story-portrait.jpg.asset.json";
+import poster13 from "@/assets/videos/posters/mousasat-story-v2.jpg.asset.json";
+const posters: Record<string, string> = {
+  "Coforge_Ai_Model_By_Mohamed_Nasser": poster0.url,
+  "ITC_2026_Animation_Intro_By_Mohamed_Nasser": poster1.url,
+  "Mohamed_Nasser_Pov_Reel": poster2.url,
+  "Mohamed_Nasser_Reel-2": poster3.url,
+  "Mohamed_Nasser_Reel": poster4.url,
+  "Mohamed_Nasser_Website_Preview": poster5.url,
+  "Moo_Team_Site_Overview": poster6.url,
+  "Mousasat_Intro": poster7.url,
+  "Mousasat_Outro": poster8.url,
+  "RealSATPrep_Intro": poster9.url,
+  "StemerZone": poster10.url,
+  "Vesion_Track_Ai_ITC_2026_Version": poster11.url,
+  "mousasat-story-portrait": poster12.url,
+  "mousasat-story-v2": poster13.url,
+};
 
 type VideoItem = {
   title: string;
@@ -130,15 +161,36 @@ const videos: VideoItem[] = [
   },
 ];
 
+const formatTime = (seconds: number) => {
+  if (!Number.isFinite(seconds)) return "0:00";
+  return `${Math.floor(seconds / 60)}:${String(Math.floor(seconds % 60)).padStart(2, "0")}`;
+};
+const posterFor = (video: VideoItem) => posters[decodeURIComponent(video.src.split("/").pop() ?? "").replace(/\.mp4$/, "")];
+
 const Videos = () => {
-  const trackRef = useRef<HTMLDivElement>(null);
   const stageRef = useRef<HTMLDivElement>(null);
-  const barRef = useRef<HTMLDivElement>(null);
-  const videoRefs = useRef<(HTMLVideoElement | null)[]>([]);
+  const videoRef = useRef<HTMLVideoElement>(null);
+  const thumbRefs = useRef<(HTMLButtonElement | null)[]>([]);
+  const touchStart = useRef<number | null>(null);
   const [active, setActive] = useState(0);
   const [muted, setMuted] = useState(true);
   const [inView, setInView] = useState(false);
   const [pageVisible, setPageVisible] = useState(() => !document.hidden);
+  const [paused, setPaused] = useState(false);
+  const [playing, setPlaying] = useState(false);
+  const [elapsed, setElapsed] = useState(0);
+  const [duration, setDuration] = useState(0);
+  const [failed, setFailed] = useState(false);
+  const current = videos[active];
+
+  const select = (index: number) => {
+    videoRef.current?.pause();
+    setActive((index + videos.length) % videos.length);
+    setElapsed(0);
+    setDuration(0);
+    setPaused(false);
+    setFailed(false);
+  };
 
   useEffect(() => {
     const stage = stageRef.current;
@@ -155,179 +207,116 @@ const Videos = () => {
     };
   }, []);
 
-  // Scroll-driven switching: the tall track pins the stage; scroll position picks the video
   useEffect(() => {
-    let raf = 0;
-    let lastActive = -1;
-    const onScroll = () => {
-      cancelAnimationFrame(raf);
-      raf = requestAnimationFrame(() => {
-        const track = trackRef.current;
-        if (!track) return;
-        const rect = track.getBoundingClientRect();
-        const scrollable = rect.height - window.innerHeight;
-        if (scrollable <= 0) return;
-        const p = Math.min(1, Math.max(0, -rect.top / scrollable));
-        // Progress bar updated directly — no re-render per frame
-        if (barRef.current) barRef.current.style.width = `${p * 100}%`;
-        const next = Math.min(videos.length - 1, Math.floor(p * videos.length));
-        if (next !== lastActive) {
-          lastActive = next;
-          setActive(next);
-        }
-      });
-    };
-    onScroll();
-    window.addEventListener("scroll", onScroll, { passive: true });
-    return () => {
-      window.removeEventListener("scroll", onScroll);
-      cancelAnimationFrame(raf);
-    };
-  }, []);
-
-  // Play only the visible, active video; silence it when leaving the gallery.
-  useEffect(() => {
+    const video = videoRef.current;
+    if (!video) return;
     let cancelled = false;
-    const mountedVideos = [...videoRefs.current];
-    mountedVideos.forEach((el, i) => {
-      if (!el) return;
-      if (i === active && inView && pageVisible) {
-        el.play().then(() => {
-          if (cancelled) el.pause();
-        }).catch(() => {});
-      } else {
-        el.pause();
-      }
-    });
-    return () => {
-      cancelled = true;
-      mountedVideos.forEach((el) => el?.pause());
-    };
-  }, [active, inView, pageVisible, muted]);
+    if (inView && pageVisible && !paused) {
+      video.play().then(() => { if (cancelled) video.pause(); }).catch(() => {});
+    } else video.pause();
+    return () => { cancelled = true; video.pause(); };
+  }, [active, inView, pageVisible, paused, muted]);
 
-  const current = videos[active];
+  useEffect(() => {
+    const thumb = thumbRefs.current[active];
+    const rail = thumb?.parentElement;
+    if (thumb && rail) rail.scrollTo({ left: thumb.offsetLeft - rail.offsetLeft - rail.clientWidth / 2 + thumb.clientWidth / 2, behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "instant" : "smooth" });
+  }, [active]);
+
+  const togglePlay = () => {
+    const video = videoRef.current;
+    if (!video) return;
+    if (video.paused) {
+      setPaused(false);
+      video.play().catch(() => {});
+    } else { video.pause(); setPaused(true); }
+  };
+  const fullscreen = () => {
+    const stage = stageRef.current;
+    const video = videoRef.current as (HTMLVideoElement & { webkitEnterFullscreen?: () => void }) | null;
+    if (stage?.requestFullscreen) stage.requestFullscreen().catch(() => {});
+    else video?.webkitEnterFullscreen?.();
+  };
 
   return (
-    <section id="videos" className="relative">
-      {/* Section heading */}
-      <div className="container mx-auto px-4 pt-20 pb-10">
+    <section id="videos" className="relative py-16 md:py-24" onKeyDown={(event) => {
+      if (event.target instanceof HTMLInputElement) return;
+      if (event.key === "ArrowRight") { event.preventDefault(); select(active + 1); }
+      if (event.key === "ArrowLeft") { event.preventDefault(); select(active - 1); }
+    }}>
+      <div className="mx-auto max-w-7xl px-5 md:px-10">
         <ScrollReveal>
-          <div>
-            <span
-              className="font-handwritten text-2xl md:text-4xl text-primary inline-block mb-2"
-              style={{ transform: "rotate(-2deg)" }}
-            >
-              the screenings
-            </span>
-            <h2 className="font-display text-6xl md:text-8xl lg:text-[9rem] text-foreground leading-[0.85]">
-              <span className="block">WORK IN</span>
-              <span className="block text-stroke">MOTION</span>
-            </h2>
-            <p className="mt-6 text-muted-foreground text-lg max-w-2xl flex items-center gap-2">
-              <MousePointer2 className="w-4 h-4 text-primary shrink-0" />
-              Keep scrolling — the reel flips itself.
-            </p>
+          <div className="flex items-end justify-between gap-4 border-b border-border pb-6 mb-6">
+            <div className="min-w-0">
+              <span className="font-handwritten text-primary text-xl md:text-3xl">the screenings</span>
+              <h2 className="font-display text-4xl sm:text-6xl md:text-8xl leading-none tracking-normal mt-3">WORK IN <span className="text-stroke">MOTION.</span></h2>
+            </div>
+            <span className="hidden md:block font-mono-tech text-xs text-muted-foreground shrink-0">MN / MOTION ARCHIVE</span>
           </div>
         </ScrollReveal>
-      </div>
 
-      {/* Tall scroll track — one viewport per video */}
-      <div ref={trackRef} style={{ height: `${videos.length * 100}vh` }} className="relative">
-        <div className="sticky top-0 h-screen flex items-center justify-center overflow-hidden">
-          {/* Ambient glow */}
-          <div className="absolute inset-0 pointer-events-none">
-            <div className="absolute top-1/3 right-10 w-80 h-80 bg-primary/10 rounded-full blur-3xl animate-pulse" />
-            <div className="absolute bottom-1/4 left-10 w-96 h-96 bg-secondary/10 rounded-full blur-3xl animate-pulse" style={{ animationDelay: "1.2s" }} />
-          </div>
+        <div className="flex items-center justify-between mb-3 font-mono-tech text-[10px] md:text-xs text-muted-foreground">
+          <span className="flex items-center gap-2"><span className="w-1.5 h-1.5 bg-primary rounded-full" />{current.category.toUpperCase()}</span>
+          <span><span className="text-foreground">{String(active + 1).padStart(2, "0")}</span> / {String(videos.length).padStart(2, "0")}</span>
+        </div>
 
-          {/* The stage — one video at a time */}
-          <div ref={stageRef} className="relative w-[92vw] max-w-5xl h-[60vh] md:h-auto md:aspect-video rounded-2xl overflow-hidden border border-border/50 bg-black shadow-2xl shadow-primary/10">
-            {videos.map((v, i) => (
-              // Only mount the active video and its immediate neighbors —
-              // keeps the compositor light and the scroll smooth
-              Math.abs(i - active) > 1 ? null : (
-              <div
-                key={v.title}
-                className="absolute inset-0 transition-all duration-700 ease-out will-change-transform"
-                style={{
-                  opacity: i === active ? 1 : 0,
-                  transform: i === active
-                    ? "scale(1) translateY(0)"
-                    : i < active
-                      ? "scale(1.08) translateY(-24px)"
-                      : "scale(0.94) translateY(24px)",
-                  pointerEvents: i === active ? "auto" : "none",
-                }}
-              >
-                <video
-                  ref={(el) => { videoRefs.current[i] = el; }}
-                  src={v.src}
-                  muted={muted}
-                  loop
-                  playsInline
-                  preload="none"
-                  className={v.portrait ? "w-full h-full object-contain" : "w-full h-full object-contain md:object-cover"}
-                />
-              </div>
-              )
-            ))}
-
-            {/* Gradient overlay */}
-            <div className="absolute inset-0 bg-gradient-to-t from-background/90 via-transparent to-transparent pointer-events-none" />
-
-            {/* Title overlay — swaps with animation */}
-            <div key={active} className="absolute bottom-0 left-0 right-0 p-5 md:p-8 animate-title-swap pointer-events-none">
-              <Badge className="bg-primary/90 border border-primary/50 mb-3">{current.category}</Badge>
-              <h3 className="font-display text-xl md:text-5xl text-foreground leading-tight break-words pr-14 md:pr-0">
-                {current.title.toUpperCase()}
-              </h3>
-              <p className="hidden md:block mt-2 text-muted-foreground max-w-xl text-sm">
-                {current.description}
-              </p>
-            </div>
-
-            {/* Counter */}
-            <div className="absolute top-4 left-4 font-mono-tech text-xs tracking-widest text-foreground/80 bg-background/60 backdrop-blur-sm px-3 py-1.5 rounded-full border border-border/40">
-              {String(active + 1).padStart(2, "0")} / {String(videos.length).padStart(2, "0")}
-            </div>
-
-            {/* Duration */}
-            <div className="absolute top-4 right-16 font-mono-tech text-xs tracking-widest text-foreground/80 bg-background/60 backdrop-blur-sm px-3 py-1.5 rounded-full border border-border/40">
-              {current.duration}
-            </div>
-
-            {/* Mute toggle */}
-            <button
-              onClick={() => setMuted((m) => !m)}
-              aria-label={muted ? "Unmute" : "Mute"}
-              className="absolute top-4 right-4 w-9 h-9 rounded-full bg-background/60 backdrop-blur-sm border border-border/40 flex items-center justify-center text-foreground hover:border-primary hover:text-primary transition-colors"
-            >
-              {muted ? <VolumeX className="w-4 h-4" /> : <Volume2 className="w-4 h-4" />}
-            </button>
-          </div>
-
-          {/* Progress rail */}
-          <div className="absolute left-3 md:left-6 top-1/2 -translate-y-1/2 hidden sm:flex flex-col items-center gap-2">
-            {videos.map((v, i) => (
-              <div
-                key={v.title}
-                className={`rounded-full transition-all duration-500 ${
-                  i === active
-                    ? "w-1.5 h-8 bg-primary shadow-lg shadow-primary/50"
-                    : "w-1.5 h-1.5 bg-muted-foreground/30"
-                }`}
-              />
-            ))}
-          </div>
-
-          {/* Bottom progress bar */}
-          <div className="absolute bottom-6 left-1/2 -translate-x-1/2 w-48 h-0.5 bg-border/40 rounded-full overflow-hidden">
-            <div
-              ref={barRef}
-              className="h-full bg-primary rounded-full"
-              style={{ width: "0%" }}
+        <div ref={stageRef} className="motion-cinema relative w-full overflow-hidden" onTouchStart={(event) => { touchStart.current = event.touches[0]?.clientX ?? null; }} onTouchEnd={(event) => {
+          const start = touchStart.current;
+          touchStart.current = null;
+          const end = event.changedTouches[0]?.clientX;
+          if (start === null || end === undefined || Math.abs(end - start) < 65) return;
+          select(active + (end < start ? 1 : -1));
+        }}>
+          <div key={active} className="motion-cut h-full w-full">
+            <video ref={videoRef} src={current.src} poster={posterFor(current)} muted={muted} loop playsInline preload="none"
+              className="h-full w-full object-contain" aria-label={current.title}
+              onTimeUpdate={(event) => setElapsed(event.currentTarget.currentTime)}
+              onLoadedMetadata={(event) => setDuration(event.currentTarget.duration)}
+              onPlay={() => setPlaying(true)} onPause={() => setPlaying(false)} onError={() => { setFailed(true); setPlaying(false); }}
             />
           </div>
+          {(!playing || failed) && <div className="absolute inset-0 flex items-center justify-center pointer-events-none">
+            <Button variant="default" size="icon" className="pointer-events-auto h-14 w-14 rounded-full" aria-label={failed ? "Retry video" : "Play video"} title={failed ? "Retry video" : "Play video"} onClick={() => {
+              if (failed) { setFailed(false); videoRef.current?.load(); }
+              togglePlay();
+            }}>{failed ? <RotateCcw /> : <Play />}</Button>
+          </div>}
+        </div>
+
+        <div className="flex items-center gap-2 md:gap-4 border-b border-border py-3">
+          <Button size="icon" variant="ghost" aria-label={playing ? "Pause video" : "Play video"} title={playing ? "Pause" : "Play"} onClick={togglePlay}>{playing ? <Pause /> : <Play />}</Button>
+          <span className="font-mono-tech text-[10px] text-muted-foreground tabular-nums shrink-0">{formatTime(elapsed)}</span>
+          <input type="range" min={0} max={duration || 1} step="0.1" value={elapsed} disabled={!duration} aria-label="Video progress" className="motion-seek min-w-0 flex-1" onChange={(event) => {
+            const video = videoRef.current;
+            if (video) { video.currentTime = Number(event.target.value); setElapsed(video.currentTime); }
+          }} />
+          <span className="hidden sm:block font-mono-tech text-[10px] text-muted-foreground tabular-nums">{duration ? formatTime(duration) : current.duration}</span>
+          <Button size="icon" variant="ghost" aria-label={muted ? "Unmute video" : "Mute video"} title={muted ? "Unmute" : "Mute"} onClick={() => setMuted(!muted)}>{muted ? <VolumeX /> : <Volume2 />}</Button>
+          <Button size="icon" variant="ghost" aria-label="Fullscreen video" title="Fullscreen" onClick={fullscreen}><Maximize /></Button>
+        </div>
+
+        <div className="flex items-center justify-between gap-3 py-5 md:py-7">
+          <div key={active} className="motion-cut min-w-0">
+            <h3 className="font-display tracking-normal text-2xl md:text-4xl leading-tight break-words">{current.title}</h3>
+            <p className="font-mono-tech text-[10px] md:text-xs text-muted-foreground mt-2">{current.category} <span className="text-primary px-2">/</span> {current.duration}</p>
+          </div>
+          <div className="flex shrink-0 gap-1">
+            <Button size="icon" variant="outline" className="rounded-full" aria-label="Previous video" title="Previous video" onClick={() => select(active - 1)}><ArrowLeft /></Button>
+            <Button size="icon" variant="outline" className="rounded-full" aria-label="Next video" title="Next video" onClick={() => select(active + 1)}><ArrowRight /></Button>
+          </div>
+        </div>
+
+        <div className="motion-filmstrip relative flex gap-3 overflow-x-auto pb-4" aria-label="Video archive">
+          {videos.map((video, index) => <Button ref={(element) => { thumbRefs.current[index] = element; }} key={video.src} variant="ghost"
+            aria-label={`Watch ${video.title}`} aria-pressed={index === active} onClick={() => select(index)}
+            className={`group h-auto w-36 md:w-44 shrink-0 flex-col items-stretch gap-0 rounded-none p-0 whitespace-normal text-left hover:bg-transparent ${index === active ? "text-foreground" : "text-muted-foreground"}`}>
+            <div className={`relative aspect-video w-full overflow-hidden border-2 transition-colors ${index === active ? "border-primary" : "border-transparent"}`}>
+              <img src={posterFor(video)} alt="" loading="lazy" className="w-full h-full object-cover transition-transform duration-300 motion-reduce:transition-none group-hover:scale-105" />
+              <span className="motion-thumb-number absolute top-1 left-1 font-mono-tech text-[10px] px-1.5 py-0.5">{String(index + 1).padStart(2, "0")}</span>
+              {index === active && <span className="absolute bottom-2 right-2 flex items-end gap-0.5 h-3" aria-hidden="true">{[0, 1, 2].map(i => <span key={i} className={`w-1 h-full bg-primary ${playing ? "animate-eq motion-reduce:animate-none" : ""}`} style={{ animationDelay: `${i * 0.18}s` }} />)}</span>}
+            </div>
+            <span className="text-xs leading-snug pt-2 line-clamp-2 min-h-10">{video.title}</span>
+          </Button>)}
         </div>
       </div>
     </section>
