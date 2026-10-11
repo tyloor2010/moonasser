@@ -132,10 +132,28 @@ const videos: VideoItem[] = [
 
 const Videos = () => {
   const trackRef = useRef<HTMLDivElement>(null);
+  const stageRef = useRef<HTMLDivElement>(null);
   const barRef = useRef<HTMLDivElement>(null);
   const videoRefs = useRef<(HTMLVideoElement | null)[]>([]);
   const [active, setActive] = useState(0);
   const [muted, setMuted] = useState(true);
+  const [inView, setInView] = useState(false);
+  const [pageVisible, setPageVisible] = useState(() => !document.hidden);
+
+  useEffect(() => {
+    const stage = stageRef.current;
+    if (!stage) return;
+    const observer = new IntersectionObserver(([entry]) => {
+      setInView(Boolean(entry?.isIntersecting && entry.intersectionRatio >= 0.25));
+    }, { threshold: [0, 0.25] });
+    const onVisibilityChange = () => setPageVisible(!document.hidden);
+    observer.observe(stage);
+    document.addEventListener("visibilitychange", onVisibilityChange);
+    return () => {
+      observer.disconnect();
+      document.removeEventListener("visibilitychange", onVisibilityChange);
+    };
+  }, []);
 
   // Scroll-driven switching: the tall track pins the stage; scroll position picks the video
   useEffect(() => {
@@ -167,17 +185,25 @@ const Videos = () => {
     };
   }, []);
 
-  // Play only the active video
+  // Play only the visible, active video; silence it when leaving the gallery.
   useEffect(() => {
-    videoRefs.current.forEach((el, i) => {
+    let cancelled = false;
+    const mountedVideos = [...videoRefs.current];
+    mountedVideos.forEach((el, i) => {
       if (!el) return;
-      if (i === active) {
-        el.play().catch(() => {});
+      if (i === active && inView && pageVisible) {
+        el.play().then(() => {
+          if (cancelled) el.pause();
+        }).catch(() => {});
       } else {
         el.pause();
       }
     });
-  }, [active]);
+    return () => {
+      cancelled = true;
+      mountedVideos.forEach((el) => el?.pause());
+    };
+  }, [active, inView, pageVisible, muted]);
 
   const current = videos[active];
 
@@ -215,7 +241,7 @@ const Videos = () => {
           </div>
 
           {/* The stage — one video at a time */}
-          <div className="relative w-[92vw] max-w-5xl h-[60vh] md:h-auto md:aspect-video rounded-2xl overflow-hidden border border-border/50 bg-black shadow-2xl shadow-primary/10">
+          <div ref={stageRef} className="relative w-[92vw] max-w-5xl h-[60vh] md:h-auto md:aspect-video rounded-2xl overflow-hidden border border-border/50 bg-black shadow-2xl shadow-primary/10">
             {videos.map((v, i) => (
               // Only mount the active video and its immediate neighbors —
               // keeps the compositor light and the scroll smooth
