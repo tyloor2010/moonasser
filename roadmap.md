@@ -1,6 +1,6 @@
 # Roadmap
 
-- [ ] Add both uploaded MouSaSAT story videos to the gallery
+- [x] Add both uploaded MouSaSAT story videos to the gallery
 
 - [x] Shorten the link-preview description (meta + og)
 - [x] Make a social share cover image
