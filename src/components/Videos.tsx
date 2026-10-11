@@ -170,6 +170,30 @@ const videos: VideoItem[] = [
     src: mousasatOutro.url,
     duration: "0:05",
   },
+  {
+    title: "Quick Cut",
+    category: "Personal Reel",
+    description: "A three-second hit — straight to the point.",
+    src: whatsappVideo.url,
+    duration: "0:03",
+    portrait: true,
+  },
+  {
+    title: "MouSaSAT — Story",
+    category: "Motion Design",
+    description: "MouSaSAT — portrait story.",
+    src: mousasatStory.url,
+    duration: "0:19",
+    portrait: true,
+  },
+  {
+    title: "MouSaSAT — Story II",
+    category: "Motion Design",
+    description: "MouSaSAT — second story cut.",
+    src: mousasatStoryV2.url,
+    duration: "0:19",
+    portrait: true,
+  },
 ];
 
 const formatTime = (seconds: number) => {
