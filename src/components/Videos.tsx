@@ -161,8 +161,8 @@ const videos: VideoItem[] = [
   },
   {
     title: "Quick Cut",
-
     category: "Personal Reel",
+
     description: "A three-second hit — straight to the point.",
     src: whatsappVideo.url,
     duration: "0:03",
