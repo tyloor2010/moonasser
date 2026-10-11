@@ -115,13 +115,6 @@ const videos: VideoItem[] = [
     duration: "0:24",
   },
   {
-    title: "Website Preview",
-    category: "Showcase",
-    description: "A cinematic preview of this very portfolio — the story, the chapters, the craft.",
-    src: websitePreview.url,
-    duration: "0:19",
-  },
-  {
     title: "Coforge AI Model",
     category: "AI Project",
     description: "An animated showcase of the Coforge AI model I built — concept to interface.",
