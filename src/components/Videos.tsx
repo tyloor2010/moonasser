@@ -21,6 +21,7 @@ import whatsappVideo from "@/assets/videos/whatsapp-video-2026.mp4.asset.json";
 import exteriorWalkthrough from "@/assets/videos/exterior-walkthrough.mp4.asset.json";
 import mousasatStoryIii from "@/assets/videos/mousasat-story-iii.mp4.asset.json";
 import visionTrackStopMotion from "@/assets/videos/Vision_Track_StopMotion.mp4.asset.json";
+import visionTrackShort from "@/assets/videos/Vision_Track_Short_9x16.mp4.asset.json";
 
 
 
@@ -42,6 +43,7 @@ import poster14 from "@/assets/videos/posters/whatsapp-video-2026.jpg.asset.json
 import poster15 from "@/assets/videos/posters/exterior-walkthrough.jpg.asset.json";
 import poster16 from "@/assets/videos/posters/mousasat-story-iii.jpg.asset.json";
 import poster17 from "@/assets/videos/posters/Vision_Track_StopMotion.jpg.asset.json";
+import poster18 from "@/assets/videos/posters/Vision_Track_Short_9x16.jpg.asset.json";
 
 
 const posters: Record<string, string> = {
@@ -63,6 +65,7 @@ const posters: Record<string, string> = {
   "exterior-walkthrough": poster15.url,
   "mousasat-story-iii": poster16.url,
   "Vision_Track_StopMotion": poster17.url,
+  "Vision_Track_Short_9x16": poster18.url,
 
 };
 
@@ -206,6 +209,14 @@ const videos: VideoItem[] = [
     description: "MouSaSAT — third story cut.",
     src: mousasatStoryIii.url,
     duration: "0:34",
+    portrait: true,
+  },
+  {
+    title: "Vision Track — Short",
+    category: "Stop Motion",
+    description: "The VisionTrack AI story in a vertical cut — made for the phone, one frame at a time.",
+    src: visionTrackShort.url,
+    duration: "0:56",
     portrait: true,
   },
 
