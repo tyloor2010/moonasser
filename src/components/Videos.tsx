@@ -20,6 +20,7 @@ import mousasatStoryV2 from "@/assets/videos/mousasat-story-v2.mp4.asset.json";
 import whatsappVideo from "@/assets/videos/whatsapp-video-2026.mp4.asset.json";
 import exteriorWalkthrough from "@/assets/videos/exterior-walkthrough.mp4.asset.json";
 import mousasatStoryIii from "@/assets/videos/mousasat-story-iii.mp4.asset.json";
+import visionTrackStopMotion from "@/assets/videos/Vision_Track_StopMotion.mp4.asset.json";
 
 
 
@@ -40,6 +41,7 @@ import poster13 from "@/assets/videos/posters/mousasat-story-v2.jpg.asset.json";
 import poster14 from "@/assets/videos/posters/whatsapp-video-2026.jpg.asset.json";
 import poster15 from "@/assets/videos/posters/exterior-walkthrough.jpg.asset.json";
 import poster16 from "@/assets/videos/posters/mousasat-story-iii.jpg.asset.json";
+import poster17 from "@/assets/videos/posters/Vision_Track_StopMotion.jpg.asset.json";
 
 
 const posters: Record<string, string> = {
@@ -60,6 +62,7 @@ const posters: Record<string, string> = {
   "whatsapp-video-2026": poster14.url,
   "exterior-walkthrough": poster15.url,
   "mousasat-story-iii": poster16.url,
+  "Vision_Track_StopMotion": poster17.url,
 
 };
 
@@ -129,6 +132,13 @@ const videos: VideoItem[] = [
     description: "The extended version track for AI ITC 2026 — nearly two minutes of motion, built end to end.",
     src: vesionTrack.url,
     duration: "1:56",
+  },
+  {
+    title: "Vision Track — Stop Motion",
+    category: "Stop Motion",
+    description: "The VisionTrack AI story told in stop motion — cut paper, real texture, animated one frame at a time.",
+    src: visionTrackStopMotion.url,
+    duration: "1:55",
   },
   {
     title: "POV Reel",
