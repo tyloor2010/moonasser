@@ -11,3 +11,4 @@
 - [ ] Publish so the live site serves the new cover, description, and unified title
 - [x] Put the Website Preview clip first in the video gallery
 - [x] Add the Vision Track stop-motion clip to the video gallery
+- [x] Add the vertical Vision Track short to the video gallery
