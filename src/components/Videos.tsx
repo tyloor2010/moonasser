@@ -190,6 +190,15 @@ const videos: VideoItem[] = [
     duration: "0:19",
     portrait: true,
   },
+  {
+    title: "MouSaSAT — Story III",
+    category: "Motion Design",
+    description: "MouSaSAT — third story cut.",
+    src: mousasatStoryIii.url,
+    duration: "0:34",
+    portrait: true,
+  },
+
 ];
 
 const formatTime = (seconds: number) => {
