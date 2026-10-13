@@ -71,7 +71,7 @@ const Designs = () => {
         <footer className="flex flex-wrap justify-between gap-3 border-t border-border pt-6 font-mono-tech text-xs text-muted-foreground"><span>MOHAMED NASSER</span><span>MY DESIGNS / {new Date().getFullYear()}</span></footer>
       </main>
       <Dialog open={current !== undefined} onOpenChange={(open) => { if (!open) setSelected(null); }}>
-        <DialogContent className="max-w-6xl border-border bg-background p-4 pt-12 sm:p-8">
+        <DialogContent aria-describedby={undefined} className="max-w-6xl border-border bg-background p-4 pt-12 sm:p-8">
           {current && <><DialogTitle className="text-lg">{current.title}</DialogTitle><img src={current.image} alt={current.title} className="max-h-[65svh] w-full object-contain" /><div className="flex items-center justify-between gap-3"><span className="text-sm text-muted-foreground">{current.category}</span><div className="flex items-center gap-3"><Button variant="ghost" size="icon" aria-label="Previous design" onClick={() => move(-1)} disabled={visible.length < 2}><ChevronLeft /></Button><span className="font-mono-tech text-xs">{(selected ?? 0) + 1} / {visible.length}</span><Button variant="ghost" size="icon" aria-label="Next design" onClick={() => move(1)} disabled={visible.length < 2}><ChevronRight /></Button></div></div></>}
         </DialogContent>
       </Dialog>

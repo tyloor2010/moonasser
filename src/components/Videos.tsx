@@ -357,7 +357,7 @@ const Videos = () => {
         <div className="flex items-center gap-2 md:gap-4 border-b border-border py-3">
           <Button size="icon" variant="ghost" aria-label={playing ? "Pause video" : "Play video"} title={playing ? "Pause" : "Play"} onClick={togglePlay}>{playing ? <Pause /> : <Play />}</Button>
           <span className="font-mono-tech text-[10px] text-muted-foreground tabular-nums shrink-0">{formatTime(elapsed)}</span>
-          <input type="range" min={0} max={duration || 1} step="0.1" value={elapsed} disabled={!duration} aria-label="Video progress" className="motion-seek min-w-0 flex-1" onChange={(event) => {
+          <input type="range" id="video-progress" name="video-progress" min={0} max={duration || 1} step="0.1" value={elapsed} disabled={!duration} aria-label="Video progress" className="motion-seek min-w-0 flex-1" onChange={(event) => {
             const video = videoRef.current;
             if (video) { video.currentTime = Number(event.target.value); setElapsed(video.currentTime); }
           }} />
