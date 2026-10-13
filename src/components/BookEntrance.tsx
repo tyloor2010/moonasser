@@ -42,7 +42,7 @@ const BookEntrance = () => {
                 <span className="flex items-end justify-between gap-4"><span className="font-display text-3xl leading-none tracking-normal sm:text-4xl">THE DEV<br />FIELD BOOK.</span><ArrowUpRight className="text-primary [&]:size-8" /></span>
               </span>
             </Button>
-            <span className="font-handwritten text-xl text-muted-foreground" dir="rtl">كل اللي اتعلمته في كتاب واحد</span>
+            <span className="font-handwritten text-xl text-muted-foreground">everything I learned, in one book</span>
           </div>
         </ScrollReveal>
       </div>
