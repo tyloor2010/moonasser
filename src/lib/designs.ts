@@ -1,3 +1,7 @@
+import d162 from "@/assets/designs/design-162.webp.asset.json";
+import d163 from "@/assets/designs/design-163.webp.asset.json";
+import d164 from "@/assets/designs/design-164.webp.asset.json";
+import d165 from "@/assets/designs/design-165.webp.asset.json";
 import d152 from "@/assets/designs/design-152.webp.asset.json";
 import d153 from "@/assets/designs/design-153.webp.asset.json";
 import d154 from "@/assets/designs/design-154.webp.asset.json";
@@ -326,4 +330,8 @@ export const designs: Design[] = [
   { id: "design-159", title: "MouSaSAT Poster — English & Math", category: "MouSaSAT Ads", image: d159.url },
   { id: "design-160", title: "MouSaSAT Poster — Adaptive", category: "MouSaSAT Ads", image: d160.url },
   { id: "design-161", title: "MouSaSAT Poster — Official 2026", category: "MouSaSAT Ads", image: d161.url },
+  { id: "design-162", title: "MouSaSAT Poster — Module 32 min", category: "MouSaSAT Ads", image: d162.url },
+  { id: "design-163", title: "MouSaSAT Poster — Module 35 min", category: "MouSaSAT Ads", image: d163.url },
+  { id: "design-164", title: "MouSaSAT Poster — Full Test", category: "MouSaSAT Ads", image: d164.url },
+  { id: "design-165", title: "MouSaSAT Poster — Four Modules", category: "MouSaSAT Ads", image: d165.url },
 ];
