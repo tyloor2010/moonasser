@@ -22,3 +22,4 @@
 - [x] Add 'Comment Website to Unlock' design
 - [x] Add 7 MouSaSAT showcase designs
 - [x] Add 9 mascot/sticker designs
+- [x] Add 7 meme designs
