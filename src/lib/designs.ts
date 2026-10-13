@@ -13,6 +13,22 @@ import d12 from "@/assets/designs/design-12.webp.asset.json";
 import d13 from "@/assets/designs/design-13.webp.asset.json";
 import d14 from "@/assets/designs/design-14.webp.asset.json";
 import d15 from "@/assets/designs/design-15.webp.asset.json";
+import d16 from "@/assets/designs/design-16.webp.asset.json";
+import d17 from "@/assets/designs/design-17.webp.asset.json";
+import d18 from "@/assets/designs/design-18.webp.asset.json";
+import d19 from "@/assets/designs/design-19.webp.asset.json";
+import d20 from "@/assets/designs/design-20.webp.asset.json";
+import d21 from "@/assets/designs/design-21.webp.asset.json";
+import d22 from "@/assets/designs/design-22.webp.asset.json";
+import d23 from "@/assets/designs/design-23.webp.asset.json";
+import d24 from "@/assets/designs/design-24.webp.asset.json";
+import d25 from "@/assets/designs/design-25.webp.asset.json";
+import d26 from "@/assets/designs/design-26.webp.asset.json";
+import d27 from "@/assets/designs/design-27.webp.asset.json";
+import d28 from "@/assets/designs/design-28.webp.asset.json";
+import d29 from "@/assets/designs/design-29.webp.asset.json";
+import d30 from "@/assets/designs/design-30.webp.asset.json";
+import d31 from "@/assets/designs/design-31.webp.asset.json";
 
 export type Design = {
   id: string;
@@ -38,4 +54,20 @@ export const designs: Design[] = [
   { id: "mousasat-bank", title: "Question Bank — 5,067 Questions", category: "MouSaSAT", image: d13.url },
   { id: "itc-2026", title: "ITC-Egypt 2026 × VisionTrack AI", category: "Events", image: d14.url },
   { id: "mousasat-more", title: "More Than Just Practice", category: "MouSaSAT", image: d15.url },
+  { id: "mousasat-ad-1", title: "The Timer Doesn't Care", category: "MouSaSAT Ads", image: d16.url },
+  { id: "mousasat-ad-2", title: "Your Dad Gets the Report", category: "MouSaSAT Ads", image: d17.url },
+  { id: "mousasat-ad-3", title: "Full SAT. Full Focus.", category: "MouSaSAT Ads", image: d18.url },
+  { id: "mousasat-ad-4", title: "Someone Is Studying Right Now", category: "MouSaSAT Ads", image: d19.url },
+  { id: "mousasat-ad-5", title: "7 Days Free. Zero Excuses.", category: "MouSaSAT Ads", image: d20.url },
+  { id: "mousasat-ad-6", title: "Module 2 Gets Harder", category: "MouSaSAT Ads", image: d21.url },
+  { id: "mousasat-ad-7", title: "Arabic Under Every Line", category: "MouSaSAT Ads", image: d22.url },
+  { id: "mousasat-ad-8", title: "Your Phone Knows Your Score", category: "MouSaSAT Ads", image: d23.url },
+  { id: "mousasat-ad-9", title: "81 Real SAT Forms", category: "MouSaSAT Ads", image: d24.url },
+  { id: "mousasat-ad-10", title: "30 Questions a Day", category: "MouSaSAT Ads", image: d25.url },
+  { id: "mousasat-ad-11", title: "Wrong Answer? Good.", category: "MouSaSAT Ads", image: d26.url },
+  { id: "mousasat-ad-12", title: "7 Days. Free.", category: "MouSaSAT Ads", image: d27.url },
+  { id: "mousasat-ad-13", title: "From 950 to 1,400+", category: "MouSaSAT Ads", image: d28.url },
+  { id: "mousasat-ad-14", title: "Stuck on a Question? Ask AI.", category: "MouSaSAT Ads", image: d29.url },
+  { id: "mousasat-ad-15", title: "Your Son's Score on WhatsApp", category: "MouSaSAT Ads", image: d30.url },
+  { id: "mousasat-ad-16", title: "Practice the Real Thing", category: "MouSaSAT Ads", image: d31.url },
 ];
