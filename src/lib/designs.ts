@@ -53,6 +53,15 @@ import d53 from "@/assets/designs/design-53.webp.asset.json";
 import d54 from "@/assets/designs/design-54.webp.asset.json";
 import d55 from "@/assets/designs/design-55.webp.asset.json";
 import d56 from "@/assets/designs/design-56.webp.asset.json";
+import d57 from "@/assets/designs/design-57.webp.asset.json";
+import d58 from "@/assets/designs/design-58.webp.asset.json";
+import d59 from "@/assets/designs/design-59.webp.asset.json";
+import d60 from "@/assets/designs/design-60.webp.asset.json";
+import d61 from "@/assets/designs/design-61.webp.asset.json";
+import d62 from "@/assets/designs/design-62.webp.asset.json";
+import d63 from "@/assets/designs/design-63.webp.asset.json";
+import d64 from "@/assets/designs/design-64.webp.asset.json";
+import d65 from "@/assets/designs/design-65.webp.asset.json";
 
 export type Design = {
   id: string;
@@ -118,4 +127,13 @@ export const designs: Design[] = [
   { id: "mousasat-showcase-5", title: "You Teach. We Run Everything Else.", category: "MouSaSAT Showcase", image: d54.url },
   { id: "mousasat-showcase-6", title: "Real SAT Vocabulary II", category: "MouSaSAT Showcase", image: d55.url },
   { id: "mousasat-showcase-7", title: "Real SAT Vocabulary III", category: "MouSaSAT Showcase", image: d56.url },
+  { id: "mousasat-mascot-1", title: "Studying for 1600 at 2AM", category: "Mascots & Stickers", image: d57.url },
+  { id: "mousasat-mascot-2", title: "MouSaSAT Bunny Mascot", category: "Mascots & Stickers", image: d58.url },
+  { id: "mousasat-mascot-3", title: "SAT 1600 — Owl", category: "Mascots & Stickers", image: d59.url },
+  { id: "mousasat-mascot-4", title: "1600 or Nothing", category: "Mascots & Stickers", image: d60.url },
+  { id: "mousasat-mascot-5", title: "MouSaSAT Mascot — 1600", category: "Mascots & Stickers", image: d61.url },
+  { id: "mousasat-mascot-6", title: "After Module 2 Math", category: "Mascots & Stickers", image: d62.url },
+  { id: "mousasat-mascot-7", title: "Bye Bye Low Scores", category: "Mascots & Stickers", image: d63.url },
+  { id: "mousasat-mascot-8", title: "SAT Hero", category: "Mascots & Stickers", image: d64.url },
+  { id: "mousasat-mascot-9", title: "Your 1600 Starts Here", category: "Mascots & Stickers", image: d65.url },
 ];
