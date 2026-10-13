@@ -1,3 +1,13 @@
+import d127 from "@/assets/designs/design-127.webp.asset.json";
+import d128 from "@/assets/designs/design-128.webp.asset.json";
+import d129 from "@/assets/designs/design-129.webp.asset.json";
+import d130 from "@/assets/designs/design-130.webp.asset.json";
+import d131 from "@/assets/designs/design-131.webp.asset.json";
+import d132 from "@/assets/designs/design-132.webp.asset.json";
+import d133 from "@/assets/designs/design-133.webp.asset.json";
+import d134 from "@/assets/designs/design-134.webp.asset.json";
+import d135 from "@/assets/designs/design-135.webp.asset.json";
+import d136 from "@/assets/designs/design-136.webp.asset.json";
 import d1 from "@/assets/designs/design-1.webp.asset.json";
 import d2 from "@/assets/designs/design-2.webp.asset.json";
 import d3 from "@/assets/designs/design-3.webp.asset.json";
@@ -256,4 +266,14 @@ export const designs: Design[] = [
   { id: "design-124", title: "My Personal Website — moonasser.site", category: "Branding", image: d124.url },
   { id: "design-125", title: "From Lost to Found — Vision Track", category: "Events", image: d125.url },
   { id: "design-126", title: "SAT Student Life Diaries", category: "Personal", image: d126.url },
+  { id: "design-127", title: "MouSaSAT — SAT Date Countdown", category: "MouSaSAT Showcase", image: d127.url },
+  { id: "design-128", title: "MouSaSAT — SAT Score Calculator", category: "MouSaSAT Showcase", image: d128.url },
+  { id: "design-129", title: "MouSaSAT — Pick Your SAT Date", category: "MouSaSAT Showcase", image: d129.url },
+  { id: "design-130", title: "MouSaSAT — Personal Study Plan", category: "MouSaSAT Showcase", image: d130.url },
+  { id: "design-131", title: "MouSaSAT — Question Bank by Skill", category: "MouSaSAT Showcase", image: d131.url },
+  { id: "design-132", title: "MouSaSAT — New Content Every Month", category: "MouSaSAT Showcase", image: d132.url },
+  { id: "design-133", title: "MouSaSAT — Vocab Lists", category: "MouSaSAT Showcase", image: d133.url },
+  { id: "design-134", title: "MouSaSAT — AI Tutor", category: "MouSaSAT Showcase", image: d134.url },
+  { id: "design-135", title: "MouSaSAT — For Parents", category: "MouSaSAT Showcase", image: d135.url },
+  { id: "design-136", title: "MouSaSAT — Got a Code?", category: "MouSaSAT Showcase", image: d136.url },
 ];
