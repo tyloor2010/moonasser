@@ -11,6 +11,9 @@ import d171 from "@/assets/designs/design-171.webp.asset.json";
 import d172 from "@/assets/designs/design-172.webp.asset.json";
 import d173 from "@/assets/designs/design-173.webp.asset.json";
 import d174 from "@/assets/designs/design-174.webp.asset.json";
+import d175 from "@/assets/designs/design-175.webp.asset.json";
+import d176 from "@/assets/designs/design-176.webp.asset.json";
+import d177 from "@/assets/designs/design-177.webp.asset.json";
 import d152 from "@/assets/designs/design-152.webp.asset.json";
 import d153 from "@/assets/designs/design-153.webp.asset.json";
 import d154 from "@/assets/designs/design-154.webp.asset.json";
@@ -352,4 +355,7 @@ export const designs: Design[] = [
   { id: "design-172", title: "Portfolio Chapter — AI", category: "Personal", image: d172.url },
   { id: "design-173", title: "Portfolio Chapter — Cyber", category: "Personal", image: d173.url },
   { id: "design-174", title: "Portfolio Chapter — Web Dev", category: "Personal", image: d174.url },
+  { id: "design-175", title: "Portfolio Chapter — Hero", category: "Personal", image: d175.url },
+  { id: "design-176", title: "Portfolio Chapter — MouSaSAT", category: "Personal", image: d176.url },
+  { id: "design-177", title: "Portfolio Chapter — Follow", category: "Personal", image: d177.url },
 ];
