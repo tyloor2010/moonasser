@@ -37,6 +37,14 @@ import d36 from "@/assets/designs/design-36.webp.asset.json";
 import d37 from "@/assets/designs/design-37.webp.asset.json";
 import d38 from "@/assets/designs/design-38.webp.asset.json";
 import d39 from "@/assets/designs/design-39.webp.asset.json";
+import d41 from "@/assets/designs/design-41.webp.asset.json";
+import d42 from "@/assets/designs/design-42.webp.asset.json";
+import d43 from "@/assets/designs/design-43.webp.asset.json";
+import d44 from "@/assets/designs/design-44.webp.asset.json";
+import d45 from "@/assets/designs/design-45.webp.asset.json";
+import d46 from "@/assets/designs/design-46.webp.asset.json";
+import d47 from "@/assets/designs/design-47.webp.asset.json";
+import d48 from "@/assets/designs/design-48.webp.asset.json";
 
 export type Design = {
   id: string;
@@ -86,4 +94,12 @@ export const designs: Design[] = [
   { id: "mousasat-guide-6", title: "How to Follow Your Study Plan", category: "MouSaSAT Guides", image: d37.url },
   { id: "mousasat-guide-7", title: "How to Solve Assignments", category: "MouSaSAT Guides", image: d38.url },
   { id: "mousasat-guide-8", title: "How to Check Your Subscription", category: "MouSaSAT Guides", image: d39.url },
+  { id: "mousasat-offer", title: "MouSaSAT — Special Offer", category: "MouSaSAT", image: d41.url },
+  { id: "mousasat-mr-mousa", title: "MouSaSAT — English & Math", category: "MouSaSAT", image: d42.url },
+  { id: "sat-prep-1", title: "SAT Prep — Reading & Writing", category: "MouSaSAT", image: d43.url },
+  { id: "sat-prep-2", title: "SAT Prep — Learn, Practice, Improve", category: "MouSaSAT", image: d44.url },
+  { id: "reading", title: "Reading", category: "MouSaSAT", image: d45.url },
+  { id: "nasser-site-logo", title: "Nasser.site — Logo", category: "Branding", image: d46.url },
+  { id: "nasser-developer", title: "Nasser Developer — Logo", category: "Branding", image: d47.url },
+  { id: "mousasat-mobile", title: "MouSaSAT — Mobile Home Screen", category: "UI", image: d48.url },
 ];
