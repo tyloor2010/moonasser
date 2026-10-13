@@ -2,6 +2,15 @@ import d162 from "@/assets/designs/design-162.webp.asset.json";
 import d163 from "@/assets/designs/design-163.webp.asset.json";
 import d164 from "@/assets/designs/design-164.webp.asset.json";
 import d165 from "@/assets/designs/design-165.webp.asset.json";
+import d166 from "@/assets/designs/design-166.webp.asset.json";
+import d167 from "@/assets/designs/design-167.webp.asset.json";
+import d168 from "@/assets/designs/design-168.webp.asset.json";
+import d169 from "@/assets/designs/design-169.webp.asset.json";
+import d170 from "@/assets/designs/design-170.webp.asset.json";
+import d171 from "@/assets/designs/design-171.webp.asset.json";
+import d172 from "@/assets/designs/design-172.webp.asset.json";
+import d173 from "@/assets/designs/design-173.webp.asset.json";
+import d174 from "@/assets/designs/design-174.webp.asset.json";
 import d152 from "@/assets/designs/design-152.webp.asset.json";
 import d153 from "@/assets/designs/design-153.webp.asset.json";
 import d154 from "@/assets/designs/design-154.webp.asset.json";
@@ -334,4 +343,13 @@ export const designs: Design[] = [
   { id: "design-163", title: "MouSaSAT Poster — Module 35 min", category: "MouSaSAT Ads", image: d163.url },
   { id: "design-164", title: "MouSaSAT Poster — Full Test", category: "MouSaSAT Ads", image: d164.url },
   { id: "design-165", title: "MouSaSAT Poster — Four Modules", category: "MouSaSAT Ads", image: d165.url },
+  { id: "design-166", title: "Portfolio Chapter — Prologue", category: "Personal", image: d166.url },
+  { id: "design-167", title: "Portfolio Chapter — Origin", category: "Personal", image: d167.url },
+  { id: "design-168", title: "Portfolio Chapter — Arsenal", category: "Personal", image: d168.url },
+  { id: "design-169", title: "Portfolio Chapter — Lab", category: "Personal", image: d169.url },
+  { id: "design-170", title: "Portfolio Chapter — Screenings", category: "Personal", image: d170.url },
+  { id: "design-171", title: "Portfolio Chapter — Connect", category: "Personal", image: d171.url },
+  { id: "design-172", title: "Portfolio Chapter — AI", category: "Personal", image: d172.url },
+  { id: "design-173", title: "Portfolio Chapter — Cyber", category: "Personal", image: d173.url },
+  { id: "design-174", title: "Portfolio Chapter — Web Dev", category: "Personal", image: d174.url },
 ];
