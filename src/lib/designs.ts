@@ -69,6 +69,36 @@ import d69 from "@/assets/designs/design-69.webp.asset.json";
 import d70 from "@/assets/designs/design-70.webp.asset.json";
 import d71 from "@/assets/designs/design-71.webp.asset.json";
 import d72 from "@/assets/designs/design-72.webp.asset.json";
+import d73 from "@/assets/designs/design-73.webp.asset.json";
+import d74 from "@/assets/designs/design-74.webp.asset.json";
+import d75 from "@/assets/designs/design-75.webp.asset.json";
+import d76 from "@/assets/designs/design-76.webp.asset.json";
+import d77 from "@/assets/designs/design-77.webp.asset.json";
+import d78 from "@/assets/designs/design-78.webp.asset.json";
+import d79 from "@/assets/designs/design-79.webp.asset.json";
+import d80 from "@/assets/designs/design-80.webp.asset.json";
+import d81 from "@/assets/designs/design-81.webp.asset.json";
+import d82 from "@/assets/designs/design-82.webp.asset.json";
+import d83 from "@/assets/designs/design-83.webp.asset.json";
+import d84 from "@/assets/designs/design-84.webp.asset.json";
+import d85 from "@/assets/designs/design-85.webp.asset.json";
+import d86 from "@/assets/designs/design-86.webp.asset.json";
+import d87 from "@/assets/designs/design-87.webp.asset.json";
+import d88 from "@/assets/designs/design-88.webp.asset.json";
+import d89 from "@/assets/designs/design-89.webp.asset.json";
+import d90 from "@/assets/designs/design-90.webp.asset.json";
+import d91 from "@/assets/designs/design-91.webp.asset.json";
+import d92 from "@/assets/designs/design-92.webp.asset.json";
+import d93 from "@/assets/designs/design-93.webp.asset.json";
+import d94 from "@/assets/designs/design-94.webp.asset.json";
+import d95 from "@/assets/designs/design-95.webp.asset.json";
+import d96 from "@/assets/designs/design-96.webp.asset.json";
+import d97 from "@/assets/designs/design-97.webp.asset.json";
+import d98 from "@/assets/designs/design-98.webp.asset.json";
+import d99 from "@/assets/designs/design-99.webp.asset.json";
+import d100 from "@/assets/designs/design-100.webp.asset.json";
+import d101 from "@/assets/designs/design-101.webp.asset.json";
+import d102 from "@/assets/designs/design-102.webp.asset.json";
 
 export type Design = {
   id: string;
@@ -150,4 +180,34 @@ export const designs: Design[] = [
   { id: "mousasat-meme-5", title: "1500+ on the Screen", category: "MouSaSAT Memes", image: d70.url },
   { id: "mousasat-meme-6", title: "Score Not Found 404", category: "MouSaSAT Memes", image: d71.url },
   { id: "mousasat-meme-7", title: "Still Studying at 3 AM", category: "MouSaSAT Memes", image: d72.url },
+  { id: "design-73", title: "Built for the Real Exam", category: "MouSaSAT Showcase", image: d73.url },
+  { id: "design-74", title: "Stop Guessing. Start Scoring.", category: "MouSaSAT Showcase", image: d74.url },
+  { id: "design-75", title: "Live Teaching with Mr. Mousa", category: "MouSaSAT Showcase", image: d75.url },
+  { id: "design-76", title: "Master the Digital SAT", category: "MouSaSAT Showcase", image: d76.url },
+  { id: "design-77", title: "Every Point Has a Plan.", category: "MouSaSAT Showcase", image: d77.url },
+  { id: "design-78", title: "6,363 Real Questions", category: "MouSaSAT Showcase", image: d78.url },
+  { id: "design-79", title: "Real SAT Vocabulary — Monthly", category: "MouSaSAT Showcase", image: d79.url },
+  { id: "design-80", title: "88 Real SAT Tests", category: "MouSaSAT Showcase", image: d80.url },
+  { id: "design-81", title: "7 Days Free — Study Plan", category: "MouSaSAT Showcase", image: d81.url },
+  { id: "design-82", title: "When the Scores Drop", category: "MouSaSAT Memes", image: d82.url },
+  { id: "design-83", title: "Me After 4 Hours of Math", category: "MouSaSAT Memes", image: d83.url },
+  { id: "design-84", title: "Dressed for 1500+", category: "MouSaSAT Memes", image: d84.url },
+  { id: "design-85", title: "1500+ and Graduating", category: "MouSaSAT Memes", image: d85.url },
+  { id: "design-86", title: "Focus Mode: On", category: "MouSaSAT Memes", image: d86.url },
+  { id: "design-87", title: "Gaming Now, 1500+ Later", category: "MouSaSAT Memes", image: d87.url },
+  { id: "design-88", title: "Stealth Study Mode: On", category: "MouSaSAT Memes", image: d88.url },
+  { id: "design-89", title: "Not My First Module 2", category: "MouSaSAT Memes", image: d89.url },
+  { id: "design-90", title: "Small but Scored 1500+", category: "MouSaSAT Memes", image: d90.url },
+  { id: "design-91", title: "Actually, the Answer Is B", category: "MouSaSAT Memes", image: d91.url },
+  { id: "design-92", title: "Me After Math Module 2", category: "MouSaSAT Memes", image: d92.url },
+  { id: "design-93", title: "MouSaSAT — Subscribe Now", category: "MouSaSAT Showcase", image: d93.url },
+  { id: "design-94", title: "MouSaSAT — Built for 1500+", category: "MouSaSAT Showcase", image: d94.url },
+  { id: "design-95", title: "87 Real SAT Tests", category: "MouSaSAT Showcase", image: d95.url },
+  { id: "design-96", title: "6,293 Real Questions", category: "MouSaSAT Showcase", image: d96.url },
+  { id: "design-97", title: "Know Your 1500+ Score", category: "MouSaSAT Showcase", image: d97.url },
+  { id: "design-98", title: "Real SAT Vocabulary — Meanings", category: "MouSaSAT Showcase", image: d98.url },
+  { id: "design-99", title: "Real & Official Question Bank", category: "MouSaSAT Showcase", image: d99.url },
+  { id: "design-100", title: "New Topics for Your Success", category: "MouSaSAT Showcase", image: d100.url },
+  { id: "design-101", title: "Parent Follow-Up — Stay Updated", category: "MouSaSAT Showcase", image: d101.url },
+  { id: "design-102", title: "You Teach. We Run Everything Else. II", category: "MouSaSAT Showcase", image: d102.url },
 ];
