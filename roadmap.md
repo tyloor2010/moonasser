@@ -29,3 +29,4 @@
 - [x] Restyle Dev Field Book PDF in site style (dark theme) — fixed overflow, QA'd pages, delivered
 - [x] Dev Field Book light-mode version added (user's upload)
 - [x] Site: My Book entrance + /book page with both editions
+- [x] Rebuild dark book with original images (mascots + 10 project logos) + fix table/code parsing

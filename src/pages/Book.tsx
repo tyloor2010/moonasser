@@ -1,7 +1,7 @@
 import { ArrowLeft, BookOpen, Moon, Sun, Download } from "lucide-react";
 import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
-import darkBook from "@/assets/dev-field-book-dark.pdf.asset.json";
+import darkBook from "@/assets/dev-field-book-dark-v2.pdf.asset.json";
 import lightBook from "@/assets/dev-field-book-light.pdf.asset.json";
 
 const editions = [
@@ -36,7 +36,7 @@ const Book = () => {
             Web, robotics, games and AI — every page is something you will actually use.
             Copy the code, print the tables, keep it open while you build.
           </p>
-          <span className="font-handwritten text-xl text-muted-foreground" dir="rtl">اختار النسخة اللي تعجبك</span>
+          <span className="font-handwritten text-xl text-muted-foreground">pick the edition you like</span>
         </header>
 
         <div className="mx-auto grid max-w-4xl gap-6 sm:grid-cols-2">
