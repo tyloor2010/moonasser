@@ -111,7 +111,7 @@ const Projects = () => {
           {projects.map((project, index) => (
             <ScrollReveal key={index} delay={index * 100} direction={index % 2 === 0 ? "left" : "right"}>
               <Card
-                className="overflow-hidden bg-card/50 backdrop-blur-sm border-border/50 hover:border-primary transition-all duration-500 group hover:shadow-2xl hover:shadow-primary/20 cursor-pointer hover:-translate-y-2 h-full"
+                className="overflow-hidden bg-card/80 border-border/50 hover:border-primary transition-[transform,border-color,box-shadow] duration-500 group hover:shadow-2xl hover:shadow-primary/20 cursor-pointer hover:-translate-y-2 h-full"
                 onClick={() => setSelectedProject(project)}
               >
               <div className={`relative overflow-hidden aspect-square ${project.imageBg ?? ""}`}>
