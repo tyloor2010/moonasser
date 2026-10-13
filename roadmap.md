@@ -26,3 +26,7 @@
 - [x] Add batches of 9 + 21 designs
 - [x] Add ITC Vision Track project card design
 - [x] Personal-site poster in My Designs is now English
+- Restyle Dev Field Book PDF in site style (dark theme) — fix text overflowing outside boxes, QA all pages, deliver
+- Dev Field Book: finish dark-mode PDF (fix overflow, QA all pages)
+- Dev Field Book: light-mode version = uploaded cheatsheet_11-2.pdf
+- Site: add a stylish book card/icon (like the designs entrance) showing both versions
