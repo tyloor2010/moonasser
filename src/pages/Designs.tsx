@@ -46,7 +46,7 @@ const Designs = () => {
       <main className="container mx-auto px-5 pb-16 pt-12 md:pt-20">
         <div className="flex flex-wrap items-end justify-between gap-6 border-b border-border pb-8">
           <div><span className="mb-4 block font-handwritten text-2xl text-primary md:text-3xl">inside my head</span><h1 className="font-display text-5xl leading-[0.95] tracking-normal sm:text-7xl md:text-8xl">MY<br /><span className="text-primary">DESIGNS.</span></h1></div>
-          <div className="text-right"><p className="font-handwritten text-xl text-muted-foreground" dir="rtl">أفكار بقت صور</p><p className="mt-3 font-mono-tech text-xs text-muted-foreground">{String(designs.length).padStart(2, "0")} / WORKS</p></div>
+          <div className="text-right"><p className="font-handwritten text-xl text-muted-foreground">ideas turned into visuals</p><p className="mt-3 font-mono-tech text-xs text-muted-foreground">{String(designs.length).padStart(2, "0")} / WORKS</p></div>
         </div>
         {designs.length === 0 ? (
           <div className="flex min-h-[340px] flex-col items-center justify-center gap-5 py-16 text-center">
