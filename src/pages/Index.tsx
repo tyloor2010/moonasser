@@ -12,7 +12,7 @@ import About from "@/components/About";
 import ChapterDivider from "@/components/ChapterDivider";
 
 const Index = () => {
-  const [introDone, setIntroDone] = useState(false);
+  const [introDone, setIntroDone] = useState(() => window.location.hash !== "");
 
   return (
     <div className="relative">

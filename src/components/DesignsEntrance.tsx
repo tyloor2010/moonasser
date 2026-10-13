@@ -10,6 +10,11 @@ const DesignsEntrance = () => {
   const navigate = useNavigate();
 
   useEffect(() => () => clearTimeout(timer.current), []);
+  useEffect(() => {
+    if (window.location.hash !== "#designs") return;
+    const frame = requestAnimationFrame(() => document.getElementById("designs")?.scrollIntoView({ behavior: "instant" }));
+    return () => cancelAnimationFrame(frame);
+  }, []);
 
   const open = () => {
     setOpening(true);
