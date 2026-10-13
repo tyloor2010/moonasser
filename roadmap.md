@@ -15,3 +15,4 @@
 - [x] Add the Vision Track farewell stop-motion clip to the video gallery
 - [x] Add the My Designs opening folder and separate gallery page
 - [x] Add Mohamed's design artwork (7 designs added)
+- [x] Add second batch of 8 designs
