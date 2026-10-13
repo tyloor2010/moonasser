@@ -1,7 +1,7 @@
 import { ArrowLeft, BookOpen, Moon, Sun, Download } from "lucide-react";
 import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
-import darkBook from "@/assets/dev-field-book-dark-v2.pdf.asset.json";
+import darkBook from "@/assets/dev-field-book-dark-v3.pdf.asset.json";
 import lightBook from "@/assets/dev-field-book-light.pdf.asset.json";
 
 const editions = [
