@@ -36,7 +36,7 @@ const Book = () => {
             Web, robotics, games and AI — every page is something you will actually use.
             Copy the code, print the tables, keep it open while you build.
           </p>
-          <span className="font-handwritten text-xl text-muted-foreground" dir="rtl">اختار النسخة اللي تعجبك</span>
+          <span className="font-handwritten text-xl text-muted-foreground">pick the edition you like</span>
         </header>
 
         <div className="mx-auto grid max-w-4xl gap-6 sm:grid-cols-2">
