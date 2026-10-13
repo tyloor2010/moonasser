@@ -45,6 +45,7 @@ import d45 from "@/assets/designs/design-45.webp.asset.json";
 import d46 from "@/assets/designs/design-46.webp.asset.json";
 import d47 from "@/assets/designs/design-47.webp.asset.json";
 import d48 from "@/assets/designs/design-48.webp.asset.json";
+import d49 from "@/assets/designs/design-49.webp.asset.json";
 
 export type Design = {
   id: string;
@@ -102,4 +103,5 @@ export const designs: Design[] = [
   { id: "nasser-site-logo", title: "Nasser.site — Logo", category: "Branding", image: d46.url },
   { id: "nasser-developer", title: "Nasser Developer — Logo", category: "Branding", image: d47.url },
   { id: "mousasat-mobile", title: "MouSaSAT — Mobile Home Screen", category: "UI", image: d48.url },
+  { id: "mousasat-comment-unlock", title: "Comment \"Website\" to Unlock", category: "MouSaSAT Ads", image: d49.url },
 ];
