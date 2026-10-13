@@ -26,6 +26,12 @@ import d186 from "@/assets/designs/design-186.webp.asset.json";
 import d187 from "@/assets/designs/design-187.webp.asset.json";
 import d188 from "@/assets/designs/design-188.webp.asset.json";
 import d189 from "@/assets/designs/design-189.webp.asset.json";
+import d190 from "@/assets/designs/design-190.webp.asset.json";
+import d191 from "@/assets/designs/design-191.webp.asset.json";
+import d192 from "@/assets/designs/design-192.webp.asset.json";
+import d193 from "@/assets/designs/design-193.webp.asset.json";
+import d194 from "@/assets/designs/design-194.webp.asset.json";
+import d195 from "@/assets/designs/design-195.webp.asset.json";
 import d152 from "@/assets/designs/design-152.webp.asset.json";
 import d153 from "@/assets/designs/design-153.webp.asset.json";
 import d154 from "@/assets/designs/design-154.webp.asset.json";
@@ -382,4 +388,10 @@ export const designs: Design[] = [
   { id: "design-187", title: "MouSaSAT Ad — Nov 7", category: "MouSaSAT Ads", image: d187.url },
   { id: "design-188", title: "MouSaSAT Ad — AI Tutor", category: "MouSaSAT Ads", image: d188.url },
   { id: "design-189", title: "MouSaSAT Ad — Mr. Mousa", category: "MouSaSAT Ads", image: d189.url },
+  { id: "design-190", title: "MouSaSAT Ad — Papers II", category: "MouSaSAT Ads", image: d190.url },
+  { id: "design-191", title: "MouSaSAT Ad — Plan II", category: "MouSaSAT Ads", image: d191.url },
+  { id: "design-192", title: "MouSaSAT Ad — Test Day II", category: "MouSaSAT Ads", image: d192.url },
+  { id: "design-193", title: "MouSaSAT Ad — Guess II", category: "MouSaSAT Ads", image: d193.url },
+  { id: "design-194", title: "MouSaSAT Ad — 2026 II", category: "MouSaSAT Ads", image: d194.url },
+  { id: "design-195", title: "MouSaSAT Ad — Mousa II", category: "MouSaSAT Ads", image: d195.url },
 ];
