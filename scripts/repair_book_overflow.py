@@ -38,7 +38,10 @@ def repair(source_path, output_path, qa_path):
             if not lines or not any(line['bbox'][2] > rect.x1 - 6 for line in lines):
                 continue
             if not all('Mono' in span['font'] for line in lines for span in line['spans']):
-                raise ValueError(f'Mixed-content panel on page {number + 1}')
+                # Normal two-column tables have different text inset and already wrap.
+                if any(line['bbox'][2] > rect.x1 for line in lines):
+                    raise ValueError(f'Mixed-content overflow on page {number + 1}')
+                continue
             size = 7.2
             limit = int((rect.width - 16) / font.text_length('M', fontsize=size))
             wrapped = []
