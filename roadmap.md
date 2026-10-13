@@ -26,3 +26,4 @@
 - [x] Add batches of 9 + 21 designs
 - [x] Add ITC Vision Track project card design
 - [x] Personal-site poster in My Designs is now English
+- Restyle Dev Field Book PDF in site style (dark theme) — fix text overflowing outside boxes, QA all pages, deliver
