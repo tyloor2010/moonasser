@@ -430,6 +430,6 @@
 .design-folder:is(:hover, :focus-visible, .is-opening) .design-folder-sheet-one { transform: translateY(-18%) rotate(-11deg); }
 .design-folder:is(:hover, :focus-visible, .is-opening) .design-folder-sheet-two { transform: translateY(-12%) rotate(9deg); }
 .designs-grid { columns: 2; column-gap: 32px; }
-.designs-work { break-inside: avoid; margin-bottom: 32px; }
+.designs-work { break-inside: avoid; margin-bottom: 32px; content-visibility: auto; contain-intrinsic-size: auto 480px; }
 @media (max-width: 639px) { .designs-grid { columns: 1; } }
 @media (prefers-reduced-motion: reduce) { .design-folder *, .designs-work img { transition: none; } }
