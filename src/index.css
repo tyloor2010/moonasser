@@ -400,6 +400,8 @@
   background: hsl(var(--cinema-background) / 0.8);
   color: hsl(var(--cinema-foreground));
 }
+.mobile-menu-links { scrollbar-width: none; -ms-overflow-style: none; }
+.mobile-menu-links::-webkit-scrollbar { display: none; }
 .motion-filmstrip { scrollbar-width: thin; scrollbar-color: hsl(var(--primary)) hsl(var(--muted)); }
 .motion-seek { height: 20px; accent-color: hsl(var(--primary)); cursor: pointer; }
 .motion-cut { animation: motion-cut-in 320ms ease-out both; }
