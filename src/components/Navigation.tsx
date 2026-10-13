@@ -21,12 +21,14 @@ const Navigation = () => {
 
   useEffect(() => {
     const handleScroll = () => setIsScrolled(window.scrollY > 50);
-    window.addEventListener("scroll", handleScroll);
+    handleScroll();
+    window.addEventListener("scroll", handleScroll, { passive: true });
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
-  // Live Cairo clock for the menu footer
+  // Live Cairo clock for the menu footer — only ticks while the menu is open
   useEffect(() => {
+    if (!isMobileMenuOpen) return;
     const fmt = new Intl.DateTimeFormat("en-GB", {
       hour: "2-digit",
       minute: "2-digit",
@@ -38,7 +40,7 @@ const Navigation = () => {
     tick();
     const id = setInterval(tick, 1000);
     return () => clearInterval(id);
-  }, []);
+  }, [isMobileMenuOpen]);
 
   // Lock body scroll while the menu is open
   useEffect(() => {
