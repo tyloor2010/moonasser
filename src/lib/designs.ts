@@ -1,3 +1,13 @@
+import d152 from "@/assets/designs/design-152.webp.asset.json";
+import d153 from "@/assets/designs/design-153.webp.asset.json";
+import d154 from "@/assets/designs/design-154.webp.asset.json";
+import d155 from "@/assets/designs/design-155.webp.asset.json";
+import d156 from "@/assets/designs/design-156.webp.asset.json";
+import d157 from "@/assets/designs/design-157.webp.asset.json";
+import d158 from "@/assets/designs/design-158.webp.asset.json";
+import d159 from "@/assets/designs/design-159.webp.asset.json";
+import d160 from "@/assets/designs/design-160.webp.asset.json";
+import d161 from "@/assets/designs/design-161.webp.asset.json";
 import d147 from "@/assets/designs/design-147.webp.asset.json";
 import d148 from "@/assets/designs/design-148.webp.asset.json";
 import d149 from "@/assets/designs/design-149.webp.asset.json";
@@ -306,4 +316,14 @@ export const designs: Design[] = [
   { id: "design-149", title: "MouSaSAT Poster — Parents", category: "MouSaSAT Ads", image: d149.url },
   { id: "design-150", title: "MouSaSAT Poster — Countdown", category: "MouSaSAT Ads", image: d150.url },
   { id: "design-151", title: "MouSaSAT Poster — Instant", category: "MouSaSAT Ads", image: d151.url },
+  { id: "design-152", title: "MouSaSAT Poster — Past Papers", category: "MouSaSAT Ads", image: d152.url },
+  { id: "design-153", title: "MouSaSAT Poster — Bluebook Style", category: "MouSaSAT Ads", image: d153.url },
+  { id: "design-154", title: "MouSaSAT Poster — Timed & Scored", category: "MouSaSAT Ads", image: d154.url },
+  { id: "design-155", title: "MouSaSAT Poster — Score Instantly", category: "MouSaSAT Ads", image: d155.url },
+  { id: "design-156", title: "MouSaSAT Poster — Target 1500", category: "MouSaSAT Ads", image: d156.url },
+  { id: "design-157", title: "MouSaSAT Poster — Pick Your Date", category: "MouSaSAT Ads", image: d157.url },
+  { id: "design-158", title: "MouSaSAT Poster — Diagnose First", category: "MouSaSAT Ads", image: d158.url },
+  { id: "design-159", title: "MouSaSAT Poster — English & Math", category: "MouSaSAT Ads", image: d159.url },
+  { id: "design-160", title: "MouSaSAT Poster — Adaptive", category: "MouSaSAT Ads", image: d160.url },
+  { id: "design-161", title: "MouSaSAT Poster — Official 2026", category: "MouSaSAT Ads", image: d161.url },
 ];
