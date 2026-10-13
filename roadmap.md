@@ -23,3 +23,4 @@
 - [x] Add 7 MouSaSAT showcase designs
 - [x] Add 9 mascot/sticker designs
 - [x] Add 7 meme designs
+- [x] Add batches of 9 + 21 designs
