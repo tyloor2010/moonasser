@@ -9,6 +9,7 @@ const navLinks = [
   { href: "#skills", label: "Arsenal" },
   { href: "#projects", label: "Lab" },
   { href: "#designs", label: "Designs" },
+  { href: "#book", label: "Book" },
   { href: "#videos", label: "Screenings" },
   { href: "#contact", label: "Connect" },
 ];
