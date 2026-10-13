@@ -46,6 +46,13 @@ import d46 from "@/assets/designs/design-46.webp.asset.json";
 import d47 from "@/assets/designs/design-47.webp.asset.json";
 import d48 from "@/assets/designs/design-48.webp.asset.json";
 import d49 from "@/assets/designs/design-49.webp.asset.json";
+import d50 from "@/assets/designs/design-50.webp.asset.json";
+import d51 from "@/assets/designs/design-51.webp.asset.json";
+import d52 from "@/assets/designs/design-52.webp.asset.json";
+import d53 from "@/assets/designs/design-53.webp.asset.json";
+import d54 from "@/assets/designs/design-54.webp.asset.json";
+import d55 from "@/assets/designs/design-55.webp.asset.json";
+import d56 from "@/assets/designs/design-56.webp.asset.json";
 
 export type Design = {
   id: string;
@@ -104,4 +111,11 @@ export const designs: Design[] = [
   { id: "nasser-developer", title: "Nasser Developer — Logo", category: "Branding", image: d47.url },
   { id: "mousasat-mobile", title: "MouSaSAT — Mobile Home Screen", category: "UI", image: d48.url },
   { id: "mousasat-comment-unlock", title: "Comment \"Website\" to Unlock", category: "MouSaSAT Ads", image: d49.url },
+  { id: "mousasat-showcase-1", title: "5,258 Real Questions", category: "MouSaSAT Showcase", image: d50.url },
+  { id: "mousasat-showcase-2", title: "64 Real SAT Tests", category: "MouSaSAT Showcase", image: d51.url },
+  { id: "mousasat-showcase-3", title: "Real SAT Vocabulary", category: "MouSaSAT Showcase", image: d52.url },
+  { id: "mousasat-showcase-4", title: "Know Your 1600 Score", category: "MouSaSAT Showcase", image: d53.url },
+  { id: "mousasat-showcase-5", title: "You Teach. We Run Everything Else.", category: "MouSaSAT Showcase", image: d54.url },
+  { id: "mousasat-showcase-6", title: "Real SAT Vocabulary II", category: "MouSaSAT Showcase", image: d55.url },
+  { id: "mousasat-showcase-7", title: "Real SAT Vocabulary III", category: "MouSaSAT Showcase", image: d56.url },
 ];

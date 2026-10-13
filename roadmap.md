@@ -20,3 +20,4 @@
 - [x] Add fourth batch of 8 guide designs
 - [x] Add fifth batch of 8 designs (skipped 1 duplicate)
 - [x] Add 'Comment Website to Unlock' design
+- [x] Add 7 MouSaSAT showcase designs
