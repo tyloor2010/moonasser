@@ -20,6 +20,12 @@ import d180 from "@/assets/designs/design-180.webp.asset.json";
 import d181 from "@/assets/designs/design-181.webp.asset.json";
 import d182 from "@/assets/designs/design-182.webp.asset.json";
 import d183 from "@/assets/designs/design-183.webp.asset.json";
+import d184 from "@/assets/designs/design-184.webp.asset.json";
+import d185 from "@/assets/designs/design-185.webp.asset.json";
+import d186 from "@/assets/designs/design-186.webp.asset.json";
+import d187 from "@/assets/designs/design-187.webp.asset.json";
+import d188 from "@/assets/designs/design-188.webp.asset.json";
+import d189 from "@/assets/designs/design-189.webp.asset.json";
 import d152 from "@/assets/designs/design-152.webp.asset.json";
 import d153 from "@/assets/designs/design-153.webp.asset.json";
 import d154 from "@/assets/designs/design-154.webp.asset.json";
@@ -370,4 +376,10 @@ export const designs: Design[] = [
   { id: "design-181", title: "MouSaSAT Meme — Bus", category: "MouSaSAT Memes", image: d181.url },
   { id: "design-182", title: "MouSaSAT Meme — Guess", category: "MouSaSAT Memes", image: d182.url },
   { id: "design-183", title: "MouSaSAT Meme — Focus", category: "MouSaSAT Memes", image: d183.url },
+  { id: "design-184", title: "MouSaSAT Ad — Papers", category: "MouSaSAT Ads", image: d184.url },
+  { id: "design-185", title: "MouSaSAT Ad — Every Point", category: "MouSaSAT Ads", image: d185.url },
+  { id: "design-186", title: "MouSaSAT Ad — Target", category: "MouSaSAT Ads", image: d186.url },
+  { id: "design-187", title: "MouSaSAT Ad — Nov 7", category: "MouSaSAT Ads", image: d187.url },
+  { id: "design-188", title: "MouSaSAT Ad — AI Tutor", category: "MouSaSAT Ads", image: d188.url },
+  { id: "design-189", title: "MouSaSAT Ad — Mr. Mousa", category: "MouSaSAT Ads", image: d189.url },
 ];
