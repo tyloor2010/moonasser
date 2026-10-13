@@ -429,6 +429,14 @@
 .design-folder:is(:hover, :focus-visible, .is-opening) .design-folder-front { transform: rotateX(-24deg); border-color: hsl(var(--primary)); }
 .design-folder:is(:hover, :focus-visible, .is-opening) .design-folder-sheet-one { transform: translateY(-18%) rotate(-11deg); }
 .design-folder:is(:hover, :focus-visible, .is-opening) .design-folder-sheet-two { transform: translateY(-12%) rotate(9deg); }
+
+.dev-book { aspect-ratio: 1.65; isolation: isolate; perspective: 1200px; }
+.dev-book-pages { position: absolute; inset: 8% 6% 6% 10%; border: 1px solid hsl(var(--border)); border-radius: 4px 10px 10px 4px; background:
+  repeating-linear-gradient(to right, hsl(var(--foreground)) 0 2px, hsl(var(--muted)) 2px 5px);
+  transition: transform 420ms ease; }
+.dev-book-cover { position: absolute; inset: 4% 8% 8% 6%; border: 1px solid hsl(var(--primary) / .6); border-left: 6px solid hsl(var(--primary)); border-radius: 4px 12px 12px 4px; background: hsl(var(--card)); transform-origin: left center; transition: transform 480ms cubic-bezier(.4,0,.2,1), border-color 420ms ease, box-shadow 420ms ease; box-shadow: 0 18px 40px -18px hsl(var(--primary) / .35); }
+.dev-book:is(:hover, :focus-visible, .is-opening) .dev-book-cover { transform: rotateY(-38deg); border-color: hsl(var(--primary)); box-shadow: 24px 24px 50px -20px hsl(var(--primary) / .5); }
+.dev-book:is(:hover, :focus-visible, .is-opening) .dev-book-pages { transform: translateX(4%); }
 .designs-grid { columns: 2; column-gap: 32px; }
 .designs-work { break-inside: avoid; margin-bottom: 32px; content-visibility: auto; contain-intrinsic-size: auto 840px; }
 @media (max-width: 639px) { .designs-grid { columns: 1; } }
