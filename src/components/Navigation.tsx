@@ -103,13 +103,13 @@ const Navigation = () => {
           <div className="pointer-events-none absolute inset-x-0 bottom-0 h-1/2 bg-gradient-to-t from-primary/10 to-transparent" />
 
           {/* Links */}
-          <nav className="flex-1 flex flex-col justify-center px-8 pt-14 pb-4 space-y-1 overflow-y-auto">
+          <nav aria-label="Mobile navigation" className="mobile-menu-links mt-14 min-h-0 flex-1 flex flex-col justify-start px-8 pt-4 pb-4 space-y-1 overflow-y-auto overscroll-contain">
             {navLinks.map((link, i) => (
               <a
                 key={link.href}
                 href={link.href}
                 onClick={() => setIsMobileMenuOpen(false)}
-                className="group relative flex items-baseline gap-4 py-2.5 animate-menu-item"
+                className="group relative flex shrink-0 items-baseline gap-4 py-2.5 animate-menu-item"
                 style={{ animationDelay: `${0.08 + i * 0.06}s` }}
               >
                 <span className="font-handwritten text-xl text-primary">
