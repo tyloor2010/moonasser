@@ -2,6 +2,7 @@ import { useState, lazy, Suspense } from "react";
 const Skills = lazy(() => import("@/components/Skills"));
 const Projects = lazy(() => import("@/components/Projects"));
 const DesignsEntrance = lazy(() => import("@/components/DesignsEntrance"));
+const BookEntrance = lazy(() => import("@/components/BookEntrance"));
 const Videos = lazy(() => import("@/components/Videos"));
 const Contact = lazy(() => import("@/components/Contact"));
 const Footer = lazy(() => import("@/components/Footer"));
@@ -35,6 +36,7 @@ const Index = () => {
       <ChapterDivider chapter={3} title="The Lab" subtitle="Experiments, prototypes, and lessons" />
       <Projects />
        <DesignsEntrance />
+       <BookEntrance />
 
       {/* Chapter 4: The Screenings */}
       <ChapterDivider chapter={4} title="The Screenings" subtitle="Work in motion" />

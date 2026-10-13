@@ -9,6 +9,7 @@ import { ThemeProvider } from "./components/ThemeProvider";
 import { lazy, Suspense } from "react";
 
 const Designs = lazy(() => import("./pages/Designs"));
+const Book = lazy(() => import("./pages/Book"));
 
 const queryClient = new QueryClient();
 
@@ -22,6 +23,7 @@ const App = () => (
           <Routes>
             <Route path="/" element={<Index />} />
             <Route path="/designs" element={<Suspense fallback={<div className="min-h-svh bg-background" />}><Designs /></Suspense>} />
+            <Route path="/book" element={<Suspense fallback={<div className="min-h-svh bg-background" />}><Book /></Suspense>} />
             {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
             <Route path="*" element={<NotFound />} />
           </Routes>

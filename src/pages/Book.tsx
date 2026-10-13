@@ -1,19 +1,21 @@
 import { ArrowLeft, BookOpen, Moon, Sun, Download } from "lucide-react";
 import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
+import darkBook from "@/assets/dev-field-book-dark.pdf.asset.json";
+import lightBook from "@/assets/dev-field-book-light.pdf.asset.json";
 
 const editions = [
   {
     title: "Dark Edition",
     description: "The site-style version. Deep navy pages, blue accents, mono code blocks — made for late-night reading.",
-    href: "/book/dev-field-book-dark.pdf",
+    href: darkBook.url,
     icon: Moon,
     tag: "MATCHES THE SITE",
   },
   {
     title: "Light Edition",
     description: "The classic version. Clean white pages, easy on the printer — made for desks and notebooks.",
-    href: "/book/dev-field-book-light.pdf",
+    href: lightBook.url,
     icon: Sun,
     tag: "PRINT FRIENDLY",
   },
