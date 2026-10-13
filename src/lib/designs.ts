@@ -99,6 +99,7 @@ import d99 from "@/assets/designs/design-99.webp.asset.json";
 import d100 from "@/assets/designs/design-100.webp.asset.json";
 import d101 from "@/assets/designs/design-101.webp.asset.json";
 import d102 from "@/assets/designs/design-102.webp.asset.json";
+import d103 from "@/assets/designs/design-103.webp.asset.json";
 
 export type Design = {
   id: string;
@@ -210,4 +211,5 @@ export const designs: Design[] = [
   { id: "design-100", title: "New Topics for Your Success", category: "MouSaSAT Showcase", image: d100.url },
   { id: "design-101", title: "Parent Follow-Up — Stay Updated", category: "MouSaSAT Showcase", image: d101.url },
   { id: "design-102", title: "You Teach. We Run Everything Else. II", category: "MouSaSAT Showcase", image: d102.url },
+  { id: "itc-2026-visiontrack-card", title: "ITC-Egypt 2026 — Vision Track AI Project Card", category: "Events", image: d103.url },
 ];

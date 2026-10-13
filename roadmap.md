@@ -24,3 +24,4 @@
 - [x] Add 9 mascot/sticker designs
 - [x] Add 7 meme designs
 - [x] Add batches of 9 + 21 designs
+- [x] Add ITC Vision Track project card design
