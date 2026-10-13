@@ -25,3 +25,4 @@
 - [x] Add 7 meme designs
 - [x] Add batches of 9 + 21 designs
 - [x] Add ITC Vision Track project card design
+- [x] Personal-site poster in My Designs is now English
