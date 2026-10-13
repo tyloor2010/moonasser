@@ -108,6 +108,15 @@ import d108 from "@/assets/designs/design-108.webp.asset.json";
 import d109 from "@/assets/designs/design-109.webp.asset.json";
 import d110 from "@/assets/designs/design-110.webp.asset.json";
 import d111 from "@/assets/designs/design-111.webp.asset.json";
+import d112 from "@/assets/designs/design-112.webp.asset.json";
+import d113 from "@/assets/designs/design-113.webp.asset.json";
+import d114 from "@/assets/designs/design-114.webp.asset.json";
+import d115 from "@/assets/designs/design-115.webp.asset.json";
+import d116 from "@/assets/designs/design-116.webp.asset.json";
+import d117 from "@/assets/designs/design-117.webp.asset.json";
+import d118 from "@/assets/designs/design-118.webp.asset.json";
+import d119 from "@/assets/designs/design-119.webp.asset.json";
+import d120 from "@/assets/designs/design-120.webp.asset.json";
 
 export type Design = {
   id: string;
@@ -228,4 +237,13 @@ export const designs: Design[] = [
   { id: "design-109", title: "Master the SAT — Books", category: "SAT", image: d109.url },
   { id: "design-110", title: "RealSATPrep — Hero", category: "SAT", image: d110.url },
   { id: "design-111", title: "Voyager — Explore the Space", category: "UI", image: d111.url },
+  { id: "design-112", title: "MouSaSAT — Logo", category: "Branding", image: d112.url },
+  { id: "design-113", title: "VisionTrack AI — Logo", category: "Branding", image: d113.url },
+  { id: "design-114", title: "Nasser.site — Wordmark", category: "Branding", image: d114.url },
+  { id: "design-115", title: "SiderEdu — Logo", category: "Branding", image: d115.url },
+  { id: "design-116", title: "M. — Personal Monogram", category: "Branding", image: d116.url },
+  { id: "design-117", title: "Mohamed Nasser — Banner", category: "Branding", image: d117.url },
+  { id: "design-118", title: "VisionTrack AI — Logo II", category: "Branding", image: d118.url },
+  { id: "design-119", title: "RealSATPrep — Logo", category: "Branding", image: d119.url },
+  { id: "design-120", title: "STEMer Zone — Logo", category: "Branding", image: d120.url },
 ];
