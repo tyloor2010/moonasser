@@ -414,3 +414,22 @@
 @media (prefers-reduced-motion: reduce) {
   .motion-cut { animation: none; }
 }
+
+/* The archive folder uses transform-only motion, with no continuous animation. */
+.design-folder { aspect-ratio: 1.65; isolation: isolate; perspective: 1000px; }
+.design-folder-back { position: absolute; inset: 12% 5% 3%; border: 1px solid hsl(var(--primary) / .5); border-radius: 8px; background: hsl(var(--primary) / .12); }
+.design-folder-back::before { content: ''; position: absolute; top: -15px; left: -1px; width: 37%; height: 20px; border: 1px solid hsl(var(--primary) / .5); border-bottom: 0; border-radius: 8px 8px 0 0; background: hsl(var(--muted)); }
+.design-folder-sheet { position: absolute; inset: 12% 14% 13%; border: 1px solid hsl(var(--border)); background: hsl(var(--foreground)); border-radius: 4px; overflow: hidden; transition: transform 420ms ease; }
+.design-folder-sheet-one { transform: rotate(-7deg); }
+.design-folder-sheet-two { transform: rotate(5deg); background: hsl(var(--muted)); }
+.design-folder-front { position: absolute; inset: 26% 0 0; border: 1px solid hsl(var(--primary) / .6); border-radius: 8px; background: hsl(var(--card)); transform-origin: bottom; transition: transform 420ms ease, border-color 420ms ease; }
+.design-sheet-line { position: absolute; top: 16%; left: 10%; width: 65%; height: 14%; background: hsl(var(--primary)); }
+.design-sheet-circle { position: absolute; right: 10%; bottom: 12%; width: 40%; aspect-ratio: 1; border-radius: 50%; border: 10px solid hsl(var(--primary)); }
+.design-sheet-grid { position: absolute; inset: 12%; background-image: linear-gradient(hsl(var(--primary) / .3) 1px, transparent 1px), linear-gradient(90deg, hsl(var(--primary) / .3) 1px, transparent 1px); background-size: 24px 24px; }
+.design-folder:is(:hover, :focus-visible, .is-opening) .design-folder-front { transform: rotateX(-24deg); border-color: hsl(var(--primary)); }
+.design-folder:is(:hover, :focus-visible, .is-opening) .design-folder-sheet-one { transform: translateY(-18%) rotate(-11deg); }
+.design-folder:is(:hover, :focus-visible, .is-opening) .design-folder-sheet-two { transform: translateY(-12%) rotate(9deg); }
+.designs-grid { columns: 2; column-gap: 32px; }
+.designs-work { break-inside: avoid; margin-bottom: 32px; }
+@media (max-width: 639px) { .designs-grid { columns: 1; } }
+@media (prefers-reduced-motion: reduce) { .design-folder *, .designs-work img { transition: none; } }
