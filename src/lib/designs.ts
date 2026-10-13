@@ -29,6 +29,14 @@ import d28 from "@/assets/designs/design-28.webp.asset.json";
 import d29 from "@/assets/designs/design-29.webp.asset.json";
 import d30 from "@/assets/designs/design-30.webp.asset.json";
 import d31 from "@/assets/designs/design-31.webp.asset.json";
+import d32 from "@/assets/designs/design-32.webp.asset.json";
+import d33 from "@/assets/designs/design-33.webp.asset.json";
+import d34 from "@/assets/designs/design-34.webp.asset.json";
+import d35 from "@/assets/designs/design-35.webp.asset.json";
+import d36 from "@/assets/designs/design-36.webp.asset.json";
+import d37 from "@/assets/designs/design-37.webp.asset.json";
+import d38 from "@/assets/designs/design-38.webp.asset.json";
+import d39 from "@/assets/designs/design-39.webp.asset.json";
 
 export type Design = {
   id: string;
@@ -70,4 +78,12 @@ export const designs: Design[] = [
   { id: "mousasat-ad-14", title: "Stuck on a Question? Ask AI.", category: "MouSaSAT Ads", image: d29.url },
   { id: "mousasat-ad-15", title: "Your Son's Score on WhatsApp", category: "MouSaSAT Ads", image: d30.url },
   { id: "mousasat-ad-16", title: "Practice the Real Thing", category: "MouSaSAT Ads", image: d31.url },
+  { id: "mousasat-guide-1", title: "How to Use the AI Tutor", category: "MouSaSAT Guides", image: d32.url },
+  { id: "mousasat-guide-2", title: "How to Take a Full Mock SAT", category: "MouSaSAT Guides", image: d33.url },
+  { id: "mousasat-guide-3", title: "How Parents Follow Their Child", category: "MouSaSAT Guides", image: d34.url },
+  { id: "mousasat-guide-4", title: "How to Use Courses", category: "MouSaSAT Guides", image: d35.url },
+  { id: "mousasat-guide-5", title: "How to Read Your Analytics", category: "MouSaSAT Guides", image: d36.url },
+  { id: "mousasat-guide-6", title: "How to Follow Your Study Plan", category: "MouSaSAT Guides", image: d37.url },
+  { id: "mousasat-guide-7", title: "How to Solve Assignments", category: "MouSaSAT Guides", image: d38.url },
+  { id: "mousasat-guide-8", title: "How to Check Your Subscription", category: "MouSaSAT Guides", image: d39.url },
 ];
