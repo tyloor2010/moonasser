@@ -1,3 +1,13 @@
+import d137 from "@/assets/designs/design-137.webp.asset.json";
+import d138 from "@/assets/designs/design-138.webp.asset.json";
+import d139 from "@/assets/designs/design-139.webp.asset.json";
+import d140 from "@/assets/designs/design-140.webp.asset.json";
+import d141 from "@/assets/designs/design-141.webp.asset.json";
+import d142 from "@/assets/designs/design-142.webp.asset.json";
+import d143 from "@/assets/designs/design-143.webp.asset.json";
+import d144 from "@/assets/designs/design-144.webp.asset.json";
+import d145 from "@/assets/designs/design-145.webp.asset.json";
+import d146 from "@/assets/designs/design-146.webp.asset.json";
 import d127 from "@/assets/designs/design-127.webp.asset.json";
 import d128 from "@/assets/designs/design-128.webp.asset.json";
 import d129 from "@/assets/designs/design-129.webp.asset.json";
@@ -276,4 +286,14 @@ export const designs: Design[] = [
   { id: "design-134", title: "MouSaSAT — AI Tutor", category: "MouSaSAT Showcase", image: d134.url },
   { id: "design-135", title: "MouSaSAT — For Parents", category: "MouSaSAT Showcase", image: d135.url },
   { id: "design-136", title: "MouSaSAT — Got a Code?", category: "MouSaSAT Showcase", image: d136.url },
+  { id: "design-137", title: "MouSaSAT Poster — Practice Daily", category: "MouSaSAT Ads", image: d137.url },
+  { id: "design-138", title: "MouSaSAT Poster — Score", category: "MouSaSAT Ads", image: d138.url },
+  { id: "design-139", title: "MouSaSAT Poster — Free", category: "MouSaSAT Ads", image: d139.url },
+  { id: "design-140", title: "MouSaSAT Poster — Real Tests", category: "MouSaSAT Ads", image: d140.url },
+  { id: "design-141", title: "MouSaSAT Poster — Question Bank", category: "MouSaSAT Ads", image: d141.url },
+  { id: "design-142", title: "MouSaSAT Poster — Reading Topics", category: "MouSaSAT Ads", image: d142.url },
+  { id: "design-143", title: "MouSaSAT Poster — Vocabulary", category: "MouSaSAT Ads", image: d143.url },
+  { id: "design-144", title: "MouSaSAT Poster — Courses", category: "MouSaSAT Ads", image: d144.url },
+  { id: "design-145", title: "MouSaSAT Poster — Study Plan", category: "MouSaSAT Ads", image: d145.url },
+  { id: "design-146", title: "MouSaSAT Poster — Plans 2026", category: "MouSaSAT Ads", image: d146.url },
 ];
