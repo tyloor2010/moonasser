@@ -60,7 +60,7 @@ const Designs = () => {
               {visible.map((design, index) => (
                 <article key={design.id} className="designs-work">
                   <Button variant="ghost" className="group block h-auto w-full overflow-hidden rounded-none p-0 hover:bg-transparent" aria-label={`View ${design.title}`} onClick={() => setSelected(index)}>
-                    <img src={design.image} alt={design.title} loading="lazy" className="max-h-[640px] w-full object-contain transition-transform duration-500 motion-safe:group-hover:scale-[1.025]" />
+                    <div className="aspect-[4/5] w-full bg-muted/30"><img src={design.image} alt={design.title} loading="lazy" decoding="async" className="h-full w-full object-contain transition-transform duration-500 motion-safe:group-hover:scale-[1.025]" /></div>
                   </Button>
                   <div className="flex items-start justify-between gap-3 py-4"><div><h2 className="text-lg font-semibold">{design.title}</h2><p className="mt-1 text-xs text-muted-foreground">{design.category}</p></div><ArrowUpRight className="h-5 w-5 text-primary" /></div>
                 </article>
