@@ -14,6 +14,12 @@ import d174 from "@/assets/designs/design-174.webp.asset.json";
 import d175 from "@/assets/designs/design-175.webp.asset.json";
 import d176 from "@/assets/designs/design-176.webp.asset.json";
 import d177 from "@/assets/designs/design-177.webp.asset.json";
+import d178 from "@/assets/designs/design-178.webp.asset.json";
+import d179 from "@/assets/designs/design-179.webp.asset.json";
+import d180 from "@/assets/designs/design-180.webp.asset.json";
+import d181 from "@/assets/designs/design-181.webp.asset.json";
+import d182 from "@/assets/designs/design-182.webp.asset.json";
+import d183 from "@/assets/designs/design-183.webp.asset.json";
 import d152 from "@/assets/designs/design-152.webp.asset.json";
 import d153 from "@/assets/designs/design-153.webp.asset.json";
 import d154 from "@/assets/designs/design-154.webp.asset.json";
@@ -358,4 +364,10 @@ export const designs: Design[] = [
   { id: "design-175", title: "Portfolio Chapter — Hero", category: "Personal", image: d175.url },
   { id: "design-176", title: "Portfolio Chapter — MouSaSAT", category: "Personal", image: d176.url },
   { id: "design-177", title: "Portfolio Chapter — Follow", category: "Personal", image: d177.url },
+  { id: "design-178", title: "MouSaSAT Meme — Official Apology", category: "MouSaSAT Memes", image: d178.url },
+  { id: "design-179", title: "MouSaSAT Meme — Chick", category: "MouSaSAT Memes", image: d179.url },
+  { id: "design-180", title: "MouSaSAT Meme — Chill", category: "MouSaSAT Memes", image: d180.url },
+  { id: "design-181", title: "MouSaSAT Meme — Bus", category: "MouSaSAT Memes", image: d181.url },
+  { id: "design-182", title: "MouSaSAT Meme — Guess", category: "MouSaSAT Memes", image: d182.url },
+  { id: "design-183", title: "MouSaSAT Meme — Focus", category: "MouSaSAT Memes", image: d183.url },
 ];
