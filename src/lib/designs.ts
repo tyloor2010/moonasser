@@ -119,7 +119,7 @@ import d120 from "@/assets/designs/design-120.webp.asset.json";
 import d121 from "@/assets/designs/design-121.webp.asset.json";
 import d122 from "@/assets/designs/design-122.webp.asset.json";
 import d123 from "@/assets/designs/design-123.webp.asset.json";
-import d124 from "@/assets/designs/design-124.webp.asset.json";
+import d124 from "@/assets/designs/design-124-en.webp.asset.json";
 
 export type Design = {
   id: string;
@@ -251,5 +251,5 @@ export const designs: Design[] = [
   { id: "design-121", title: "It's All Mohamed Nasser.", category: "Branding", image: d121.url },
   { id: "design-122", title: "Vision Box — Smart Vision Unit", category: "Events", image: d122.url },
   { id: "design-123", title: "Web Security 01 — Keep .env Private", category: "Personal", image: d123.url },
-  { id: "design-124", title: "My Website — moonasser.site", category: "Branding", image: d124.url },
+  { id: "design-124", title: "My Personal Website — moonasser.site", category: "Branding", image: d124.url },
 ];
