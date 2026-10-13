@@ -110,7 +110,6 @@ import d110 from "@/assets/designs/design-110.webp.asset.json";
 import d111 from "@/assets/designs/design-111.webp.asset.json";
 import d112 from "@/assets/designs/design-112.webp.asset.json";
 import d113 from "@/assets/designs/design-113.webp.asset.json";
-import d114 from "@/assets/designs/design-114.webp.asset.json";
 import d115 from "@/assets/designs/design-115.webp.asset.json";
 import d116 from "@/assets/designs/design-116.webp.asset.json";
 import d117 from "@/assets/designs/design-117.webp.asset.json";
@@ -239,7 +238,6 @@ export const designs: Design[] = [
   { id: "design-111", title: "Voyager — Explore the Space", category: "UI", image: d111.url },
   { id: "design-112", title: "MouSaSAT — Logo", category: "Branding", image: d112.url },
   { id: "design-113", title: "VisionTrack AI — Logo", category: "Branding", image: d113.url },
-  { id: "design-114", title: "Nasser.site — Wordmark", category: "Branding", image: d114.url },
   { id: "design-115", title: "SiderEdu — Logo", category: "Branding", image: d115.url },
   { id: "design-116", title: "M. — Personal Monogram", category: "Branding", image: d116.url },
   { id: "design-117", title: "Mohamed Nasser — Banner", category: "Branding", image: d117.url },
