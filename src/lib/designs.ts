@@ -62,6 +62,13 @@ import d62 from "@/assets/designs/design-62.webp.asset.json";
 import d63 from "@/assets/designs/design-63.webp.asset.json";
 import d64 from "@/assets/designs/design-64.webp.asset.json";
 import d65 from "@/assets/designs/design-65.webp.asset.json";
+import d66 from "@/assets/designs/design-66.webp.asset.json";
+import d67 from "@/assets/designs/design-67.webp.asset.json";
+import d68 from "@/assets/designs/design-68.webp.asset.json";
+import d69 from "@/assets/designs/design-69.webp.asset.json";
+import d70 from "@/assets/designs/design-70.webp.asset.json";
+import d71 from "@/assets/designs/design-71.webp.asset.json";
+import d72 from "@/assets/designs/design-72.webp.asset.json";
 
 export type Design = {
   id: string;
@@ -136,4 +143,11 @@ export const designs: Design[] = [
   { id: "mousasat-mascot-7", title: "Bye Bye Low Scores", category: "Mascots & Stickers", image: d63.url },
   { id: "mousasat-mascot-8", title: "SAT Hero", category: "Mascots & Stickers", image: d64.url },
   { id: "mousasat-mascot-9", title: "Your 1600 Starts Here", category: "Mascots & Stickers", image: d65.url },
+  { id: "mousasat-meme-1", title: "Walking Into the Exam Like", category: "MouSaSAT Memes", image: d66.url },
+  { id: "mousasat-meme-2", title: "When They Ask If the SAT Was Hard", category: "MouSaSAT Memes", image: d67.url },
+  { id: "mousasat-meme-3", title: "Me After a 1500+", category: "MouSaSAT Memes", image: d68.url },
+  { id: "mousasat-meme-4", title: "SAT Hero Mode: On", category: "MouSaSAT Memes", image: d69.url },
+  { id: "mousasat-meme-5", title: "1500+ on the Screen", category: "MouSaSAT Memes", image: d70.url },
+  { id: "mousasat-meme-6", title: "Score Not Found 404", category: "MouSaSAT Memes", image: d71.url },
+  { id: "mousasat-meme-7", title: "Still Studying at 3 AM", category: "MouSaSAT Memes", image: d72.url },
 ];
