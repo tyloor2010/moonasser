@@ -16,4 +16,4 @@
 - [x] Add the My Designs opening folder and separate gallery page
 - [x] Add Mohamed's design artwork (7 designs added)
 - [x] Add second batch of 8 designs
-- [ ] Add third batch of 16 designs
+- [x] Add third batch of 16 designs
