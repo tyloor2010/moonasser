@@ -18,3 +18,4 @@
 - [x] Add second batch of 8 designs
 - [x] Add third batch of 16 designs
 - [x] Add fourth batch of 8 guide designs
+- [x] Add fifth batch of 8 designs (skipped 1 duplicate)
