@@ -14,4 +14,4 @@
 - [x] Add the vertical Vision Track short to the video gallery
 - [x] Add the Vision Track farewell stop-motion clip to the video gallery
 - [x] Add the My Designs opening folder and separate gallery page
-- [ ] Add Mohamed's design artwork — waiting for his uploads
+- [x] Add Mohamed's design artwork (7 designs added)
