@@ -30,4 +30,4 @@
 - [x] Dev Field Book light-mode version added (user's upload)
 - [x] Site: My Book entrance + /book page with both editions
 - [x] Rebuild dark book with original images (mascots + 10 project logos) + fix table/code parsing
-- [ ] Repair remaining text overflow throughout the dark book and visually verify the revised pages
+- [x] Repair remaining text overflow throughout the dark book and visually verify the revised pages
