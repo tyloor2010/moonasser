@@ -100,6 +100,14 @@ import d100 from "@/assets/designs/design-100.webp.asset.json";
 import d101 from "@/assets/designs/design-101.webp.asset.json";
 import d102 from "@/assets/designs/design-102.webp.asset.json";
 import d103 from "@/assets/designs/design-103.webp.asset.json";
+import d104 from "@/assets/designs/design-104.webp.asset.json";
+import d105 from "@/assets/designs/design-105.webp.asset.json";
+import d106 from "@/assets/designs/design-106.webp.asset.json";
+import d107 from "@/assets/designs/design-107.webp.asset.json";
+import d108 from "@/assets/designs/design-108.webp.asset.json";
+import d109 from "@/assets/designs/design-109.webp.asset.json";
+import d110 from "@/assets/designs/design-110.webp.asset.json";
+import d111 from "@/assets/designs/design-111.webp.asset.json";
 
 export type Design = {
   id: string;
@@ -212,4 +220,12 @@ export const designs: Design[] = [
   { id: "design-101", title: "Parent Follow-Up — Stay Updated", category: "MouSaSAT Showcase", image: d101.url },
   { id: "design-102", title: "You Teach. We Run Everything Else. II", category: "MouSaSAT Showcase", image: d102.url },
   { id: "itc-2026-visiontrack-card", title: "ITC-Egypt 2026 — Vision Track AI Project Card", category: "Events", image: d103.url },
+  { id: "design-104", title: "Sider IGCSE — Logo", category: "Branding", image: d104.url },
+  { id: "design-105", title: "DroneRoute AI — Logo", category: "Branding", image: d105.url },
+  { id: "design-106", title: "Eagle Eye — ITC 2026 Logo", category: "Branding", image: d106.url },
+  { id: "design-107", title: "MedAtlas — Logo", category: "Branding", image: d107.url },
+  { id: "design-108", title: "Step Education — Logo", category: "Branding", image: d108.url },
+  { id: "design-109", title: "Master the SAT — Books", category: "SAT", image: d109.url },
+  { id: "design-110", title: "RealSATPrep — Hero", category: "SAT", image: d110.url },
+  { id: "design-111", title: "Voyager — Explore the Space", category: "UI", image: d111.url },
 ];
