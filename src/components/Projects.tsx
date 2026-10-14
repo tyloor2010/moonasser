@@ -11,6 +11,8 @@ import siderIgcseLogo from "@/assets/projects/siderigcse-logo.webp";
 import stemEgyptHubImage from "@/assets/projects/stem-egypt-hub.webp";
 
 import visiontrackAsset from "@/assets/projects/visiontrack-ai-logo.jpg.asset.json";
+import visiontrackV2Asset from "@/assets/projects/visiontrack-ai-v2-logo.png.asset.json";
+
 
 
 
@@ -27,6 +29,16 @@ const Projects = () => {
       imageBg: "bg-black",
       tools: ["AI", "Computer Vision", "Python", "ITC 2026"],
     },
+    {
+      title: "VisionTrack AI v2",
+      category: "AI / Computer Vision",
+      description: "Search & Match — the next step for VisionTrack.",
+      detailedDescription: "VisionTrack AI v2 is the second generation of my missing-persons search system, upgraded with a Search & Match engine that matches faces and identities across camera feeds in real time — faster results when every second counts.",
+      image: visiontrackV2Asset.url,
+      imageBg: "bg-black",
+      tools: ["AI", "Computer Vision", "Search & Match", "ITC 2026"],
+    },
+
     {
       title: "SiderEdu",
       category: "EdTech Platform",
