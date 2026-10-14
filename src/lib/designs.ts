@@ -83,6 +83,10 @@ import d243 from "@/assets/designs/design-243.webp.asset.json";
 import d244 from "@/assets/designs/design-244.webp.asset.json";
 import d245 from "@/assets/designs/design-245.webp.asset.json";
 import d246 from "@/assets/designs/design-246.webp.asset.json";
+import d247 from "@/assets/designs/design-247.webp.asset.json";
+import d248 from "@/assets/designs/design-248.webp.asset.json";
+import d249 from "@/assets/designs/design-249.webp.asset.json";
+import d250 from "@/assets/designs/design-250.webp.asset.json";
 import d152 from "@/assets/designs/design-152.webp.asset.json";
 import d153 from "@/assets/designs/design-153.webp.asset.json";
 import d154 from "@/assets/designs/design-154.webp.asset.json";
@@ -496,4 +500,8 @@ export const designs: Design[] = [
   { id: "design-244", title: "SAT Carousel — Step 2: Build Your Hardest Word List", category: "MouSaSAT Showcase", image: d244.url },
   { id: "design-245", title: "SAT Carousel — Step 3: Review & Lock It In", category: "MouSaSAT Showcase", image: d245.url },
   { id: "design-246", title: "SAT Carousel — Stop Wasting Time — Start Now!", category: "MouSaSAT Showcase", image: d246.url },
+  { id: "design-247", title: "SAT Carousel — October 2026 Trial Is Finally Here!", category: "MouSaSAT Showcase", image: d247.url },
+  { id: "design-248", title: "SAT Carousel — Fresh Out of the Exam Room!", category: "MouSaSAT Showcase", image: d248.url },
+  { id: "design-249", title: "SAT Carousel — Why Practice the October Trial?", category: "MouSaSAT Showcase", image: d249.url },
+  { id: "design-250", title: "SAT Carousel — Ready to Ace Your Next Trial?", category: "MouSaSAT Showcase", image: d250.url },
 ];
