@@ -1,3 +1,5 @@
+import d251 from "@/assets/designs/design-251.webp.asset.json";
+import d252 from "@/assets/designs/design-252.webp.asset.json";
 import d162 from "@/assets/designs/design-162.webp.asset.json";
 import d163 from "@/assets/designs/design-163.webp.asset.json";
 import d164 from "@/assets/designs/design-164.webp.asset.json";
