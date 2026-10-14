@@ -18,9 +18,7 @@ const Index = () => {
   // Warm up the lazy sections while the visitor is still reading the top
   // of the page, so reaching them never waits on a network fetch.
   useEffect(() => {
-    const idle = (cb: () => void) =>
-      "requestIdleCallback" in window ? window.requestIdleCallback(cb, { timeout: 3000 }) : window.setTimeout(cb, 1800);
-    const id = idle(() => {
+    const warm = () => {
       void import("@/components/Skills");
       void import("@/components/Projects");
       void import("@/components/DesignsEntrance");
@@ -28,12 +26,15 @@ const Index = () => {
       void import("@/components/Videos");
       void import("@/components/Contact");
       void import("@/components/Footer");
-    });
-    return () => {
-      if ("cancelIdleCallback" in window) window.cancelIdleCallback(id as number);
-      else window.clearTimeout(id as number);
     };
+    if (typeof window.requestIdleCallback === "function") {
+      const id = window.requestIdleCallback(warm, { timeout: 3000 });
+      return () => window.cancelIdleCallback(id);
+    }
+    const timer = window.setTimeout(warm, 1800);
+    return () => window.clearTimeout(timer);
   }, []);
+
 
   return (
     <div className="relative">
