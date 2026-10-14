@@ -64,6 +64,20 @@ import d224 from "@/assets/designs/design-224.webp.asset.json";
 import d225 from "@/assets/designs/design-225.webp.asset.json";
 import d226 from "@/assets/designs/design-226.webp.asset.json";
 import d227 from "@/assets/designs/design-227.webp.asset.json";
+import d228 from "@/assets/designs/design-228.webp.asset.json";
+import d229 from "@/assets/designs/design-229.webp.asset.json";
+import d230 from "@/assets/designs/design-230.webp.asset.json";
+import d231 from "@/assets/designs/design-231.webp.asset.json";
+import d232 from "@/assets/designs/design-232.webp.asset.json";
+import d233 from "@/assets/designs/design-233.webp.asset.json";
+import d234 from "@/assets/designs/design-234.webp.asset.json";
+import d235 from "@/assets/designs/design-235.webp.asset.json";
+import d236 from "@/assets/designs/design-236.webp.asset.json";
+import d237 from "@/assets/designs/design-237.webp.asset.json";
+import d238 from "@/assets/designs/design-238.webp.asset.json";
+import d239 from "@/assets/designs/design-239.webp.asset.json";
+import d240 from "@/assets/designs/design-240.webp.asset.json";
+import d241 from "@/assets/designs/design-241.webp.asset.json";
 import d152 from "@/assets/designs/design-152.webp.asset.json";
 import d153 from "@/assets/designs/design-153.webp.asset.json";
 import d154 from "@/assets/designs/design-154.webp.asset.json";
@@ -458,4 +472,18 @@ export const designs: Design[] = [
   { id: "design-225", title: "SAT Carousel — 3. Track Your Mistake History", category: "MouSaSAT Showcase", image: d225.url },
   { id: "design-226", title: "SAT Carousel — How to Track Your Mistakes", category: "MouSaSAT Showcase", image: d226.url },
   { id: "design-227", title: "SAT Carousel — Want the Platform Link?", category: "MouSaSAT Showcase", image: d227.url },
+  { id: "design-228", title: "SAT Carousel — Stop Wasting Time on SAT Prep", category: "MouSaSAT Showcase", image: d228.url },
+  { id: "design-229", title: "SAT Carousel — The Trap Most Students Fall Into", category: "MouSaSAT Showcase", image: d229.url },
+  { id: "design-230", title: "SAT Carousel — What Should You Focus On?", category: "MouSaSAT Showcase", image: d230.url },
+  { id: "design-231", title: "SAT Carousel — Access All Real SAT Exams", category: "MouSaSAT Showcase", image: d231.url },
+  { id: "design-232", title: "SAT Carousel — Get the Website Link", category: "MouSaSAT Showcase", image: d232.url },
+  { id: "design-233", title: "SAT Carousel — Last 2 Days Before the Trial", category: "MouSaSAT Showcase", image: d233.url },
+  { id: "design-234", title: "SAT Carousel — Stop Solving New Questions", category: "MouSaSAT Showcase", image: d234.url },
+  { id: "design-235", title: "SAT Carousel — Focus 100% on Mistakes History", category: "MouSaSAT Showcase", image: d235.url },
+  { id: "design-236", title: "SAT Carousel — The Only Way to Boost Your Score", category: "MouSaSAT Showcase", image: d236.url },
+  { id: "design-237", title: "SAT Carousel — Want Mistake History?", category: "MouSaSAT Showcase", image: d237.url },
+  { id: "design-238", title: "SAT Carousel — Free SAT Website", category: "MouSaSAT Showcase", image: d238.url },
+  { id: "design-239", title: "SAT Carousel — Real SAT Exams 100% Free", category: "MouSaSAT Showcase", image: d239.url },
+  { id: "design-240", title: "SAT Carousel — Built by an American Diploma Student", category: "MouSaSAT Showcase", image: d240.url },
+  { id: "design-241", title: "SAT Carousel — Want Access to the Free Website?", category: "MouSaSAT Showcase", image: d241.url },
 ];
