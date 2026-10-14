@@ -23,6 +23,8 @@ import mousasatStoryIii from "@/assets/videos/mousasat-story-iii.mp4.asset.json"
 import visionTrackStopMotion from "@/assets/videos/Vision_Track_StopMotion.mp4.asset.json";
 import visionTrackFarewell from "@/assets/videos/Vision_Track_Farewell_StopMotion.mp4.asset.json";
 import visionTrackShort from "@/assets/videos/Vision_Track_Short_9x16.mp4.asset.json";
+import mousaSatAnimated from "@/assets/videos/MousaSAT_animated.mp4.asset.json";
+
 
 
 
@@ -46,6 +48,8 @@ import poster16 from "@/assets/videos/posters/mousasat-story-iii.jpg.asset.json"
 import poster17 from "@/assets/videos/posters/Vision_Track_StopMotion.jpg.asset.json";
 import poster19 from "@/assets/videos/posters/Vision_Track_Farewell_StopMotion.jpg.asset.json";
 import poster18 from "@/assets/videos/posters/Vision_Track_Short_9x16.jpg.asset.json";
+import poster20 from "@/assets/videos/posters/MousaSAT_animated.jpg.asset.json";
+
 
 
 const posters: Record<string, string> = {
