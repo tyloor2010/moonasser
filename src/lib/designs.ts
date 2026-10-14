@@ -1,3 +1,5 @@
+import d251 from "@/assets/designs/design-251.webp.asset.json";
+import d252 from "@/assets/designs/design-252.webp.asset.json";
 import d162 from "@/assets/designs/design-162.webp.asset.json";
 import d163 from "@/assets/designs/design-163.webp.asset.json";
 import d164 from "@/assets/designs/design-164.webp.asset.json";
@@ -504,4 +506,6 @@ export const designs: Design[] = [
   { id: "design-248", title: "SAT Carousel — Fresh Out of the Exam Room!", category: "MouSaSAT Showcase", image: d248.url },
   { id: "design-249", title: "SAT Carousel — Why Practice the October Trial?", category: "MouSaSAT Showcase", image: d249.url },
   { id: "design-250", title: "SAT Carousel — Ready to Ace Your Next Trial?", category: "MouSaSAT Showcase", image: d250.url },
+  { id: "design-251", title: "VisionTrack AI v2 — Square Logo", category: "Branding", image: d251.url },
+  { id: "design-252", title: "VisionTrack AI v2 — Wide Logo", category: "Branding", image: d252.url },
 ];
