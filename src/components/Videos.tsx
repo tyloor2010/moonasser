@@ -73,6 +73,8 @@ const posters: Record<string, string> = {
   "Vision_Track_StopMotion": poster17.url,
   "Vision_Track_Farewell_StopMotion": poster19.url,
   "Vision_Track_Short_9x16": poster18.url,
+  "MousaSAT_animated": poster20.url,
+
 
 };
 
@@ -233,6 +235,15 @@ const videos: VideoItem[] = [
     duration: "0:56",
     portrait: true,
   },
+  {
+    title: "MouSaSAT — Animated Guide",
+    category: "Motion Design",
+    description: "The animated MouSaSAT guide — the SAT story, told frame by frame.",
+    src: mousaSatAnimated.url,
+    duration: "0:18",
+    portrait: true,
+  },
+
 
 ];
 
