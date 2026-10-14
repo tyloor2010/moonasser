@@ -76,6 +76,7 @@ const posters: Record<string, string> = {
   "Vision_Track_Farewell_StopMotion": poster19.url,
   "Vision_Track_Short_9x16": poster18.url,
   "MousaSAT_animated": poster20.url,
+  "MousaSAT_v2": poster21.url,
 
 
 };
@@ -245,9 +246,14 @@ const videos: VideoItem[] = [
     duration: "0:18",
     portrait: true,
   },
-
-
-];
+  {
+    title: "MouSaSAT — Animated Guide II",
+    category: "Motion Design",
+    description: "The MouSaSAT story continues — another animated cut, made for the phone.",
+    src: mousaSatV2.url,
+    duration: "0:18",
+    portrait: true,
+  },
 
 const formatTime = (seconds: number) => {
   if (!Number.isFinite(seconds)) return "0:00";
