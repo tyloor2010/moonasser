@@ -42,6 +42,22 @@ import d202 from "@/assets/designs/design-202.webp.asset.json";
 import d203 from "@/assets/designs/design-203.webp.asset.json";
 import d204 from "@/assets/designs/design-204.webp.asset.json";
 import d205 from "@/assets/designs/design-205.webp.asset.json";
+import d206 from "@/assets/designs/design-206.webp.asset.json";
+import d207 from "@/assets/designs/design-207.webp.asset.json";
+import d208 from "@/assets/designs/design-208.webp.asset.json";
+import d209 from "@/assets/designs/design-209.webp.asset.json";
+import d210 from "@/assets/designs/design-210.webp.asset.json";
+import d211 from "@/assets/designs/design-211.webp.asset.json";
+import d212 from "@/assets/designs/design-212.webp.asset.json";
+import d213 from "@/assets/designs/design-213.webp.asset.json";
+import d214 from "@/assets/designs/design-214.webp.asset.json";
+import d215 from "@/assets/designs/design-215.webp.asset.json";
+import d216 from "@/assets/designs/design-216.webp.asset.json";
+import d217 from "@/assets/designs/design-217.webp.asset.json";
+import d218 from "@/assets/designs/design-218.webp.asset.json";
+import d219 from "@/assets/designs/design-219.webp.asset.json";
+import d220 from "@/assets/designs/design-220.webp.asset.json";
+import d221 from "@/assets/designs/design-221.webp.asset.json";
 import d152 from "@/assets/designs/design-152.webp.asset.json";
 import d153 from "@/assets/designs/design-153.webp.asset.json";
 import d154 from "@/assets/designs/design-154.webp.asset.json";
@@ -414,4 +430,20 @@ export const designs: Design[] = [
   { id: "design-203", title: "MouSaSAT Poster — No Guess", category: "MouSaSAT Ads", image: d203.url },
   { id: "design-204", title: "MouSaSAT Poster — The Real Tests", category: "MouSaSAT Ads", image: d204.url },
   { id: "design-205", title: "MouSaSAT Poster — 07 November", category: "MouSaSAT Ads", image: d205.url },
+  { id: "design-206", title: "MouSaSAT Poster — Trial 10 Is Live", category: "MouSaSAT Ads", image: d206.url },
+  { id: "design-207", title: "MouSaSAT Poster — Take a Test With Me?", category: "MouSaSAT Ads", image: d207.url },
+  { id: "design-208", title: "MouSaSAT Poster — Practice Is Not Boring", category: "MouSaSAT Ads", image: d208.url },
+  { id: "design-209", title: "MouSaSAT Poster — You Can't Pause the Timer", category: "MouSaSAT Ads", image: d209.url },
+  { id: "design-210", title: "MouSaSAT Poster — SAT Basics", category: "MouSaSAT Ads", image: d210.url },
+  { id: "design-211", title: "SAT Carousel — Want the Link?", category: "MouSaSAT Showcase", image: d211.url },
+  { id: "design-212", title: "SAT Carousel — Hit Your Target Score", category: "MouSaSAT Showcase", image: d212.url },
+  { id: "design-213", title: "SAT Carousel — The Real Challenge", category: "MouSaSAT Showcase", image: d213.url },
+  { id: "design-214", title: "SAT Carousel — The Secret Nobody Tells You", category: "MouSaSAT Showcase", image: d214.url },
+  { id: "design-215", title: "SAT Carousel — We Have the Solution", category: "MouSaSAT Showcase", image: d215.url },
+  { id: "design-216", title: "SAT Carousel — Get the Link", category: "MouSaSAT Showcase", image: d216.url },
+  { id: "design-217", title: "SAT Carousel — The SAT Is Not Easy", category: "MouSaSAT Showcase", image: d217.url },
+  { id: "design-218", title: "SAT Carousel — Crack the College Board's Mind", category: "MouSaSAT Showcase", image: d218.url },
+  { id: "design-219", title: "SAT Carousel — The Real SAT Secret", category: "MouSaSAT Showcase", image: d219.url },
+  { id: "design-220", title: "SAT Carousel — The Solution Is Here", category: "MouSaSAT Showcase", image: d220.url },
+  { id: "design-221", title: "SAT Carousel — Free Trials Access", category: "MouSaSAT Showcase", image: d221.url },
 ];
