@@ -1,4 +1,4 @@
-import { useState, lazy, Suspense } from "react";
+import { useState, useEffect, lazy, Suspense } from "react";
 const Skills = lazy(() => import("@/components/Skills"));
 const Projects = lazy(() => import("@/components/Projects"));
 const DesignsEntrance = lazy(() => import("@/components/DesignsEntrance"));
@@ -14,6 +14,27 @@ import ChapterDivider from "@/components/ChapterDivider";
 
 const Index = () => {
   const [introDone, setIntroDone] = useState(() => window.location.hash !== "");
+
+  // Warm up the lazy sections while the visitor is still reading the top
+  // of the page, so reaching them never waits on a network fetch.
+  useEffect(() => {
+    const warm = () => {
+      void import("@/components/Skills");
+      void import("@/components/Projects");
+      void import("@/components/DesignsEntrance");
+      void import("@/components/BookEntrance");
+      void import("@/components/Videos");
+      void import("@/components/Contact");
+      void import("@/components/Footer");
+    };
+    if (typeof window.requestIdleCallback === "function") {
+      const id = window.requestIdleCallback(warm, { timeout: 3000 });
+      return () => window.cancelIdleCallback(id);
+    }
+    const timer = window.setTimeout(warm, 1800);
+    return () => window.clearTimeout(timer);
+  }, []);
+
 
   return (
     <div className="relative">
