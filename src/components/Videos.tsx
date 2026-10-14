@@ -23,6 +23,8 @@ import mousasatStoryIii from "@/assets/videos/mousasat-story-iii.mp4.asset.json"
 import visionTrackStopMotion from "@/assets/videos/Vision_Track_StopMotion.mp4.asset.json";
 import visionTrackFarewell from "@/assets/videos/Vision_Track_Farewell_StopMotion.mp4.asset.json";
 import visionTrackShort from "@/assets/videos/Vision_Track_Short_9x16.mp4.asset.json";
+import mousaSatAnimated from "@/assets/videos/MousaSAT_animated.mp4.asset.json";
+
 
 
 
@@ -46,6 +48,8 @@ import poster16 from "@/assets/videos/posters/mousasat-story-iii.jpg.asset.json"
 import poster17 from "@/assets/videos/posters/Vision_Track_StopMotion.jpg.asset.json";
 import poster19 from "@/assets/videos/posters/Vision_Track_Farewell_StopMotion.jpg.asset.json";
 import poster18 from "@/assets/videos/posters/Vision_Track_Short_9x16.jpg.asset.json";
+import poster20 from "@/assets/videos/posters/MousaSAT_animated.jpg.asset.json";
+
 
 
 const posters: Record<string, string> = {
@@ -69,6 +73,8 @@ const posters: Record<string, string> = {
   "Vision_Track_StopMotion": poster17.url,
   "Vision_Track_Farewell_StopMotion": poster19.url,
   "Vision_Track_Short_9x16": poster18.url,
+  "MousaSAT_animated": poster20.url,
+
 
 };
 
@@ -229,6 +235,15 @@ const videos: VideoItem[] = [
     duration: "0:56",
     portrait: true,
   },
+  {
+    title: "MouSaSAT — Animated Guide",
+    category: "Motion Design",
+    description: "The animated MouSaSAT guide — the SAT story, told frame by frame.",
+    src: mousaSatAnimated.url,
+    duration: "0:18",
+    portrait: true,
+  },
+
 
 ];
 
