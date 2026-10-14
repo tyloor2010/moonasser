@@ -78,6 +78,11 @@ import d238 from "@/assets/designs/design-238.webp.asset.json";
 import d239 from "@/assets/designs/design-239.webp.asset.json";
 import d240 from "@/assets/designs/design-240.webp.asset.json";
 import d241 from "@/assets/designs/design-241.webp.asset.json";
+import d242 from "@/assets/designs/design-242.webp.asset.json";
+import d243 from "@/assets/designs/design-243.webp.asset.json";
+import d244 from "@/assets/designs/design-244.webp.asset.json";
+import d245 from "@/assets/designs/design-245.webp.asset.json";
+import d246 from "@/assets/designs/design-246.webp.asset.json";
 import d152 from "@/assets/designs/design-152.webp.asset.json";
 import d153 from "@/assets/designs/design-153.webp.asset.json";
 import d154 from "@/assets/designs/design-154.webp.asset.json";
@@ -486,4 +491,9 @@ export const designs: Design[] = [
   { id: "design-239", title: "SAT Carousel — Real SAT Exams 100% Free", category: "MouSaSAT Showcase", image: d239.url },
   { id: "design-240", title: "SAT Carousel — Built by an American Diploma Student", category: "MouSaSAT Showcase", image: d240.url },
   { id: "design-241", title: "SAT Carousel — Want Access to the Free Website?", category: "MouSaSAT Showcase", image: d241.url },
+  { id: "design-242", title: "SAT Carousel — Struggling With Digital SAT Vocab?", category: "MouSaSAT Showcase", image: d242.url },
+  { id: "design-243", title: "SAT Carousel — Step 1: Smart Organization", category: "MouSaSAT Showcase", image: d243.url },
+  { id: "design-244", title: "SAT Carousel — Step 2: Build Your Hardest Word List", category: "MouSaSAT Showcase", image: d244.url },
+  { id: "design-245", title: "SAT Carousel — Step 3: Review & Lock It In", category: "MouSaSAT Showcase", image: d245.url },
+  { id: "design-246", title: "SAT Carousel — Stop Wasting Time — Start Now!", category: "MouSaSAT Showcase", image: d246.url },
 ];
