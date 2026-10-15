@@ -1,6 +1,18 @@
 import d251 from "@/assets/designs/design-251.webp.asset.json";
 import d252 from "@/assets/designs/design-252.webp.asset.json";
 import d253 from "@/assets/projects/stem-edu-logo.webp.asset.json";
+import d254 from "@/assets/designs/design-254.webp.asset.json";
+import d255 from "@/assets/designs/design-255.webp.asset.json";
+import d256 from "@/assets/designs/design-256.webp.asset.json";
+import d257 from "@/assets/designs/design-257.webp.asset.json";
+import d258 from "@/assets/designs/design-258.webp.asset.json";
+import d259 from "@/assets/designs/design-259.webp.asset.json";
+import d260 from "@/assets/designs/design-260.webp.asset.json";
+import d261 from "@/assets/designs/design-261.webp.asset.json";
+import d262 from "@/assets/designs/design-262.webp.asset.json";
+import d263 from "@/assets/designs/design-263.webp.asset.json";
+import d264 from "@/assets/designs/design-264.webp.asset.json";
+
 import d162 from "@/assets/designs/design-162.webp.asset.json";
 import d163 from "@/assets/designs/design-163.webp.asset.json";
 import d164 from "@/assets/designs/design-164.webp.asset.json";
@@ -510,4 +522,16 @@ export const designs: Design[] = [
   { id: "design-251", title: "VisionTrack AI v2 — Square Logo", category: "Branding", image: d251.url },
   { id: "design-252", title: "VisionTrack AI v2 — Wide Logo", category: "Branding", image: d252.url },
   { id: "design-253", title: "STEM Edu — Neon Book Logo", category: "Branding", image: d253.url },
+  { id: "design-254", title: "VisionTrack AI — One Person in a Crowd", category: "VisionTrack Showcase", image: d254.url },
+  { id: "design-255", title: "VisionTrack AI — The Search Area Grows Every Hour", category: "VisionTrack Showcase", image: d255.url },
+  { id: "design-256", title: "VisionTrack AI — Face Blurry? Read the Rest.", category: "VisionTrack Showcase", image: d256.url },
+  { id: "design-257", title: "VisionTrack AI — The AI Points. A Person Decides.", category: "VisionTrack Showcase", image: d257.url },
+  { id: "design-258", title: "VisionTrack AI — Six Feeds. One Screen. One Decision.", category: "VisionTrack Showcase", image: d258.url },
+  { id: "design-259", title: "VisionTrack AI — The First Hours Decide.", category: "VisionTrack Showcase", image: d259.url },
+  { id: "design-260", title: "VisionTrack AI — Seen at 22:47. Flagged at 22:51.", category: "VisionTrack Showcase", image: d260.url },
+  { id: "design-261", title: "VisionTrack AI — Behind Every Box Is Someone's Family.", category: "VisionTrack Showcase", image: d261.url },
+  { id: "design-262", title: "VisionTrack AI — Never 100%. Always Reviewed.", category: "VisionTrack Showcase", image: d262.url },
+  { id: "design-263", title: "VisionTrack AI — Find Them Faster.", category: "VisionTrack Showcase", image: d263.url },
+  { id: "design-264", title: "VisionTrack AI — Every Minute Counts. (Poster)", category: "VisionTrack Showcase", image: d264.url },
 ];
+
