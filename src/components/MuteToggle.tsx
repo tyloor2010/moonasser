@@ -54,7 +54,7 @@ const MuteToggle = () => {
       </span>
 
       {/* State label */}
-      <span className="hidden font-mono-tech text-[9px] tracking-[0.22em] text-muted-foreground transition-colors duration-500 group-hover:text-primary md:block">
+      <span className="hidden font-mono-tech text-[9px] tracking-[0.22em] text-muted-foreground transition-colors duration-500 group-hover:text-primary lg:block">
         {muted ? "SOUND OFF" : "SOUND ON"}
       </span>
     </button>

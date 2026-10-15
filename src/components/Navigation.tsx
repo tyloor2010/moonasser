@@ -70,7 +70,7 @@ const Navigation = () => {
               </span>
             </div>
 
-            <div className="hidden md:flex ml-auto items-center space-x-6">
+            <div className="hidden md:flex ml-auto min-w-0 items-center space-x-4 lg:space-x-6">
               {navLinks.map((link) => (
                 <a
                   key={link.href}
@@ -82,7 +82,7 @@ const Navigation = () => {
               ))}
             </div>
 
-            <div className="ml-auto flex items-center gap-1.5 md:ml-5 md:gap-3">
+            <div className="ml-auto flex shrink-0 items-center gap-1.5 md:ml-4 md:gap-3">
               <MuteToggle />
               <Button
                 variant="ghost"
