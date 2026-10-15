@@ -12,6 +12,7 @@ import stemEgyptHubImage from "@/assets/projects/stem-egypt-hub.webp";
 
 import visiontrackAsset from "@/assets/projects/visiontrack-ai-logo.jpg.asset.json";
 import visiontrackV2Asset from "@/assets/projects/visiontrack-ai-v2-logo.png.asset.json";
+import stepEducationAsset from "@/assets/projects/step-education.webp.asset.json";
 
 
 
@@ -88,6 +89,15 @@ const Projects = () => {
       image: stemEgyptHubImage,
       imageBg: "bg-white",
       link: "https://stem-egypt-hub.lovable.app/",
+      tools: ["React", "TypeScript", "Web Platform"],
+    },
+    {
+      title: "Step Education",
+      category: "EdTech Platform",
+      description: "Step by step to your future — an education platform for guided learning.",
+      detailedDescription: "Step Education is an education platform built around one idea: move forward step by step. I designed and built the experience so learners can follow a clear, simple path — step by step to their future.",
+      image: stepEducationAsset.url,
+      imageBg: "bg-white",
       tools: ["React", "TypeScript", "Web Platform"],
     },
   ];
