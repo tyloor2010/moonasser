@@ -8,7 +8,7 @@ import siderEduLogo from "@/assets/projects/sideredu-logo.webp";
 import mousasatLogo from "@/assets/projects/mousasat-logo.webp";
 import realsatprepLogo from "@/assets/projects/realsatprep-logo.webp";
 import siderIgcseLogo from "@/assets/projects/siderigcse-logo.webp";
-import stemEgyptHubImage from "@/assets/projects/stem-egypt-hub.webp";
+import stemEduLogoAsset from "@/assets/projects/stem-edu-logo.webp.asset.json";
 
 import visiontrackAsset from "@/assets/projects/visiontrack-ai-logo.jpg.asset.json";
 import visiontrackV2Asset from "@/assets/projects/visiontrack-ai-v2-logo.png.asset.json";
@@ -86,7 +86,7 @@ const Projects = () => {
       category: "EdTech Platform",
       description: "A STEM learning hub for Egyptian secondary students — lessons, question banks, and e-exams.",
       detailedDescription: "STEM Egypt Hub is an online learning platform for secondary students in Egypt — curriculum-aligned content, video lessons, live classes, a question bank, e-exams, and progress reports for parents.",
-      image: stemEgyptHubImage,
+      image: stemEduLogoAsset.url,
       imageBg: "bg-white",
       link: "https://stem-egypt-hub.lovable.app/",
       tools: ["React", "TypeScript", "Web Platform"],
