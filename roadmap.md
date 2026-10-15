@@ -31,3 +31,6 @@
 - [x] Site: My Book entrance + /book page with both editions
 - [x] Rebuild dark book with original images (mascots + 10 project logos) + fix table/code parsing
 - [x] Repair remaining text overflow throughout the dark book and visually verify the revised pages
+- [x] Restore STEM Egypt Hub's original image and put the neon book emblem on the Step Education card
+- [x] Add 11 VisionTrack AI posters to My Designs (new "VisionTrack Showcase" section)
+
