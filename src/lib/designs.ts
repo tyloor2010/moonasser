@@ -12,6 +12,9 @@ import d261 from "@/assets/designs/design-261.webp.asset.json";
 import d262 from "@/assets/designs/design-262.webp.asset.json";
 import d263 from "@/assets/designs/design-263.webp.asset.json";
 import d264 from "@/assets/designs/design-264.webp.asset.json";
+import d265 from "@/assets/designs/design-265.webp.asset.json";
+import d266 from "@/assets/designs/design-266.webp.asset.json";
+import d267 from "@/assets/designs/design-267.webp.asset.json";
 
 import d162 from "@/assets/designs/design-162.webp.asset.json";
 import d163 from "@/assets/designs/design-163.webp.asset.json";
@@ -533,5 +536,8 @@ export const designs: Design[] = [
   { id: "design-262", title: "VisionTrack AI — Never 100%. Always Reviewed.", category: "VisionTrack Showcase", image: d262.url },
   { id: "design-263", title: "VisionTrack AI — Find Them Faster.", category: "VisionTrack Showcase", image: d263.url },
   { id: "design-264", title: "VisionTrack AI — Every Minute Counts. (Poster)", category: "VisionTrack Showcase", image: d264.url },
+  { id: "design-265", title: "Exam Meme — Research Mode", category: "Memes", image: d265.url },
+  { id: "design-266", title: "Exam Meme — Night Before the Exam", category: "Memes", image: d266.url },
+  { id: "design-267", title: "Exam Meme — Exam Panic", category: "Memes", image: d267.url },
 ];
 
