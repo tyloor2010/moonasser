@@ -25,6 +25,8 @@ import visionTrackFarewell from "@/assets/videos/Vision_Track_Farewell_StopMotio
 import visionTrackShort from "@/assets/videos/Vision_Track_Short_9x16.mp4.asset.json";
 import mousaSatAnimated from "@/assets/videos/MousaSAT_animated.mp4.asset.json";
 import mousaSatV2 from "@/assets/videos/MousaSAT_v2.mp4.asset.json";
+import visionTrackReelV2 from "@/assets/videos/VisionTrack_AI_reel_v2.mp4.asset.json";
+import poster22 from "@/assets/videos/posters/VisionTrack_AI_reel_v2.jpg.asset.json";
 
 
 
@@ -77,6 +79,7 @@ const posters: Record<string, string> = {
   "Vision_Track_Short_9x16": poster18.url,
   "MousaSAT_animated": poster20.url,
   "MousaSAT_v2": poster21.url,
+  "VisionTrack_AI_reel_v2": poster22.url,
 
 
 };
@@ -254,6 +257,15 @@ const videos: VideoItem[] = [
     duration: "0:18",
     portrait: true,
   },
+  {
+    title: "VisionTrack AI — Reel II",
+    category: "Motion Design",
+    description: "The VisionTrack AI v2 reel — search, match, and find them faster, cut for the phone.",
+    src: visionTrackReelV2.url,
+    duration: "0:50",
+    portrait: true,
+  },
+
 
 ];
 
