@@ -15,6 +15,15 @@ import d264 from "@/assets/designs/design-264.webp.asset.json";
 import d265 from "@/assets/designs/design-265.webp.asset.json";
 import d266 from "@/assets/designs/design-266.webp.asset.json";
 import d267 from "@/assets/designs/design-267.webp.asset.json";
+import d268 from "@/assets/designs/design-268.webp.asset.json";
+import d269 from "@/assets/designs/design-269.webp.asset.json";
+import d270 from "@/assets/designs/design-270.webp.asset.json";
+import d271 from "@/assets/designs/design-271.webp.asset.json";
+import d272 from "@/assets/designs/design-272.webp.asset.json";
+import d273 from "@/assets/designs/design-273.webp.asset.json";
+import d274 from "@/assets/designs/design-274.webp.asset.json";
+import d275 from "@/assets/designs/design-275.webp.asset.json";
+import d276 from "@/assets/designs/design-276.webp.asset.json";
 
 import d162 from "@/assets/designs/design-162.webp.asset.json";
 import d163 from "@/assets/designs/design-163.webp.asset.json";
@@ -539,5 +548,14 @@ export const designs: Design[] = [
   { id: "design-265", title: "Exam Meme — Research Mode", category: "Memes", image: d265.url },
   { id: "design-266", title: "Exam Meme — Night Before the Exam", category: "Memes", image: d266.url },
   { id: "design-267", title: "Exam Meme — Exam Panic", category: "Memes", image: d267.url },
+  { id: "design-268", title: "MouSaSAT Results — 01: Real SAT. Real Results!", category: "MouSaSAT Showcase", image: d268.url },
+  { id: "design-269", title: "MouSaSAT Results — 02: Reading & Writing 740 / 700", category: "MouSaSAT Showcase", image: d269.url },
+  { id: "design-270", title: "MouSaSAT Results — 03: Reading & Writing 700 / 690", category: "MouSaSAT Showcase", image: d270.url },
+  { id: "design-271", title: "MouSaSAT Results — 04: Reading & Writing 690 / 670", category: "MouSaSAT Showcase", image: d271.url },
+  { id: "design-272", title: "MouSaSAT Results — 05: Reading & Writing 660 / 660", category: "MouSaSAT Showcase", image: d272.url },
+  { id: "design-273", title: "MouSaSAT Results — 06: Reading & Writing 660 / 650", category: "MouSaSAT Showcase", image: d273.url },
+  { id: "design-274", title: "MouSaSAT Results — 07: Reading & Writing 640 / 640", category: "MouSaSAT Showcase", image: d274.url },
+  { id: "design-275", title: "MouSaSAT Results — 08: Reading & Writing 600 / 560 / 530", category: "MouSaSAT Showcase", image: d275.url },
+  { id: "design-276", title: "MouSaSAT Results — 09: Your Turn to Score!", category: "MouSaSAT Showcase", image: d276.url },
 ];
 
