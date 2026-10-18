@@ -24,6 +24,7 @@ import d273 from "@/assets/designs/design-273.webp.asset.json";
 import d274 from "@/assets/designs/design-274.webp.asset.json";
 import d275 from "@/assets/designs/design-275.webp.asset.json";
 import d276 from "@/assets/designs/design-276.webp.asset.json";
+import d277 from "@/assets/designs/design-277.webp.asset.json";
 
 import d162 from "@/assets/designs/design-162.webp.asset.json";
 import d163 from "@/assets/designs/design-163.webp.asset.json";
@@ -557,5 +558,6 @@ export const designs: Design[] = [
   { id: "design-274", title: "MouSaSAT Results — 07: Reading & Writing 640 / 640", category: "MouSaSAT Showcase", image: d274.url },
   { id: "design-275", title: "MouSaSAT Results — 08: Reading & Writing 600 / 560 / 530", category: "MouSaSAT Showcase", image: d275.url },
   { id: "design-276", title: "MouSaSAT Results — 09: Your Turn to Score!", category: "MouSaSAT Showcase", image: d276.url },
+  { id: "design-277", title: "VisionTrack AI v2 — Find Anyone in Any Video", category: "VisionTrack Showcase", image: d277.url },
 ];
 
