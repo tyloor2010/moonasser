@@ -1,7 +1,8 @@
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 import Index from "./pages/Index";
 import { ThemeProvider } from "./components/ThemeProvider";
-import { lazy, Suspense } from "react";
+import { Suspense } from "react";
+import { lazyWithRetry as lazy } from "./lib/lazyWithRetry";
 
 const Designs = lazy(() => import("./pages/Designs"));
 const Book = lazy(() => import("./pages/Book"));
