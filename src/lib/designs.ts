@@ -25,6 +25,11 @@ import d274 from "@/assets/designs/design-274.webp.asset.json";
 import d275 from "@/assets/designs/design-275.webp.asset.json";
 import d276 from "@/assets/designs/design-276.webp.asset.json";
 import d277 from "@/assets/designs/design-277.webp.asset.json";
+import d278 from "@/assets/designs/design-278.webp.asset.json";
+import d279 from "@/assets/designs/design-279.webp.asset.json";
+import d280 from "@/assets/designs/design-280.webp.asset.json";
+import d281 from "@/assets/designs/design-281.webp.asset.json";
+import d282 from "@/assets/designs/design-282.webp.asset.json";
 
 import d162 from "@/assets/designs/design-162.webp.asset.json";
 import d163 from "@/assets/designs/design-163.webp.asset.json";
@@ -559,5 +564,10 @@ export const designs: Design[] = [
   { id: "design-275", title: "MouSaSAT Results — 08: Reading & Writing 600 / 560 / 530", category: "MouSaSAT Showcase", image: d275.url },
   { id: "design-276", title: "MouSaSAT Results — 09: Your Turn to Score!", category: "MouSaSAT Showcase", image: d276.url },
   { id: "design-277", title: "VisionTrack AI v2 — Find Anyone in Any Video", category: "VisionTrack Showcase", image: d277.url },
+  { id: "design-278", title: "MouSaSAT 3 vs. 1 — 01: The SAT Trap", category: "MouSaSAT Showcase", image: d278.url },
+  { id: "design-279", title: "MouSaSAT 3 vs. 1 — 02: When Does the Trick Work?", category: "MouSaSAT Showcase", image: d279.url },
+  { id: "design-280", title: "MouSaSAT 3 vs. 1 — 03: Don't Use It Anywhere Else", category: "MouSaSAT Showcase", image: d280.url },
+  { id: "design-281", title: "MouSaSAT 3 vs. 1 — 04: Why It Hurts More Than It Helps", category: "MouSaSAT Showcase", image: d281.url },
+  { id: "design-282", title: "MouSaSAT 3 vs. 1 — 05: Send It to Your Friends", category: "MouSaSAT Showcase", image: d282.url },
 ];
 
