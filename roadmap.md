@@ -35,4 +35,5 @@
 - [x] Add 11 VisionTrack AI posters to My Designs (new "VisionTrack Showcase" section)
 - [x] Add nine MouSaSAT results carousel slides to My Designs in numbered order
 - [x] Add five MouSaSAT 3-vs-1 SAT slides to My Designs in numbered order
+- [ ] Add five MouSaSAT Adaptive SAT slides to My Designs in numbered order
 
