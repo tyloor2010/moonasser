@@ -35,6 +35,16 @@ import d284 from "@/assets/designs/design-284.webp.asset.json";
 import d285 from "@/assets/designs/design-285.webp.asset.json";
 import d286 from "@/assets/designs/design-286.webp.asset.json";
 import d287 from "@/assets/designs/design-287.webp.asset.json";
+import d288 from "@/assets/designs/design-288.webp.asset.json";
+import d289 from "@/assets/designs/design-289.webp.asset.json";
+import d290 from "@/assets/designs/design-290.webp.asset.json";
+import d291 from "@/assets/designs/design-291.webp.asset.json";
+import d292 from "@/assets/designs/design-292.webp.asset.json";
+import d293 from "@/assets/designs/design-293.webp.asset.json";
+import d294 from "@/assets/designs/design-294.webp.asset.json";
+import d295 from "@/assets/designs/design-295.webp.asset.json";
+import d296 from "@/assets/designs/design-296.webp.asset.json";
+import d297 from "@/assets/designs/design-297.webp.asset.json";
 
 import d162 from "@/assets/designs/design-162.webp.asset.json";
 import d163 from "@/assets/designs/design-163.webp.asset.json";
@@ -579,5 +589,15 @@ export const designs: Design[] = [
   { id: "design-285", title: "MouSaSAT Adaptive SAT — 03: Module 1 to Module 2", category: "MouSaSAT Showcase", image: d285.url },
   { id: "design-286", title: "MouSaSAT Adaptive SAT — 04: Why It Matters", category: "MouSaSAT Showcase", image: d286.url },
   { id: "design-287", title: "MouSaSAT Adaptive SAT — 05: Practice the Real Thing", category: "MouSaSAT Showcase", image: d287.url },
+  { id: "design-288", title: "MouSaSAT — AI Tutor Chat", category: "UI", image: d288.url },
+  { id: "design-289", title: "MouSaSAT Parents — 01: Real SAT + Real Scores", category: "MouSaSAT Showcase", image: d289.url },
+  { id: "design-290", title: "MouSaSAT Parents — 02: Reach Your Target Score", category: "MouSaSAT Showcase", image: d290.url },
+  { id: "design-291", title: "MouSaSAT Parents — 03: Fast Response", category: "MouSaSAT Showcase", image: d291.url },
+  { id: "design-292", title: "MouSaSAT Parents — 04: We Listen", category: "MouSaSAT Showcase", image: d292.url },
+  { id: "design-293", title: "MouSaSAT Parents — 05: Mistake History", category: "MouSaSAT Showcase", image: d293.url },
+  { id: "design-294", title: "MouSaSAT Parents — 06: Track and Avoid Mistakes", category: "MouSaSAT Showcase", image: d294.url },
+  { id: "design-295", title: "MouSaSAT Parents — 07: Real SAT + Question Bank", category: "MouSaSAT Showcase", image: d295.url },
+  { id: "design-296", title: "MouSaSAT Parents — 08: Dream It. We Build It!", category: "MouSaSAT Showcase", image: d296.url },
+  { id: "design-297", title: "MouSaSAT Parents — 09: Get the Details", category: "MouSaSAT Showcase", image: d297.url },
 ];
 
