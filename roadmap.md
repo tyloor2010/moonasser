@@ -40,3 +40,4 @@
 - [x] Add ten MouSaSAT practice-library posters to My Designs
 - [x] Add three MouSaSAT question-bank comparison posters to My Designs
 
+- [x] Real SAT Prep card now shows the new yellow logo (served as a site asset)
