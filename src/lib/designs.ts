@@ -30,6 +30,11 @@ import d279 from "@/assets/designs/design-279.webp.asset.json";
 import d280 from "@/assets/designs/design-280.webp.asset.json";
 import d281 from "@/assets/designs/design-281.webp.asset.json";
 import d282 from "@/assets/designs/design-282.webp.asset.json";
+import d283 from "@/assets/designs/design-283.webp.asset.json";
+import d284 from "@/assets/designs/design-284.webp.asset.json";
+import d285 from "@/assets/designs/design-285.webp.asset.json";
+import d286 from "@/assets/designs/design-286.webp.asset.json";
+import d287 from "@/assets/designs/design-287.webp.asset.json";
 
 import d162 from "@/assets/designs/design-162.webp.asset.json";
 import d163 from "@/assets/designs/design-163.webp.asset.json";
@@ -569,5 +574,10 @@ export const designs: Design[] = [
   { id: "design-280", title: "MouSaSAT 3 vs. 1 — 03: Don't Use It Anywhere Else", category: "MouSaSAT Showcase", image: d280.url },
   { id: "design-281", title: "MouSaSAT 3 vs. 1 — 04: Why It Hurts More Than It Helps", category: "MouSaSAT Showcase", image: d281.url },
   { id: "design-282", title: "MouSaSAT 3 vs. 1 — 05: Send It to Your Friends", category: "MouSaSAT Showcase", image: d282.url },
+  { id: "design-283", title: "MouSaSAT Adaptive SAT — 01: Adaptive SAT", category: "MouSaSAT Showcase", image: d283.url },
+  { id: "design-284", title: "MouSaSAT Adaptive SAT — 02: Meet the Modules", category: "MouSaSAT Showcase", image: d284.url },
+  { id: "design-285", title: "MouSaSAT Adaptive SAT — 03: Module 1 to Module 2", category: "MouSaSAT Showcase", image: d285.url },
+  { id: "design-286", title: "MouSaSAT Adaptive SAT — 04: Why It Matters", category: "MouSaSAT Showcase", image: d286.url },
+  { id: "design-287", title: "MouSaSAT Adaptive SAT — 05: Practice the Real Thing", category: "MouSaSAT Showcase", image: d287.url },
 ];
 
