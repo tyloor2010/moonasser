@@ -45,6 +45,16 @@ import d294 from "@/assets/designs/design-294.webp.asset.json";
 import d295 from "@/assets/designs/design-295.webp.asset.json";
 import d296 from "@/assets/designs/design-296.webp.asset.json";
 import d297 from "@/assets/designs/design-297.webp.asset.json";
+import d298 from "@/assets/designs/design-298.webp.asset.json";
+import d299 from "@/assets/designs/design-299.webp.asset.json";
+import d300 from "@/assets/designs/design-300.webp.asset.json";
+import d301 from "@/assets/designs/design-301.webp.asset.json";
+import d302 from "@/assets/designs/design-302.webp.asset.json";
+import d303 from "@/assets/designs/design-303.webp.asset.json";
+import d304 from "@/assets/designs/design-304.webp.asset.json";
+import d305 from "@/assets/designs/design-305.webp.asset.json";
+import d306 from "@/assets/designs/design-306.webp.asset.json";
+import d307 from "@/assets/designs/design-307.webp.asset.json";
 
 import d162 from "@/assets/designs/design-162.webp.asset.json";
 import d163 from "@/assets/designs/design-163.webp.asset.json";
@@ -599,5 +609,15 @@ export const designs: Design[] = [
   { id: "design-295", title: "MouSaSAT Parents — 07: Real SAT + Question Bank", category: "MouSaSAT Showcase", image: d295.url },
   { id: "design-296", title: "MouSaSAT Parents — 08: Dream It. We Build It!", category: "MouSaSAT Showcase", image: d296.url },
   { id: "design-297", title: "MouSaSAT Parents — 09: Get the Details", category: "MouSaSAT Showcase", image: d297.url },
+  { id: "design-298", title: "MouSaSAT Practice Library — Our Question Bank", category: "MouSaSAT Showcase", image: d298.url },
+  { id: "design-299", title: "MouSaSAT Practice Library — Reading & Writing", category: "MouSaSAT Showcase", image: d299.url },
+  { id: "design-300", title: "MouSaSAT Practice Library — SAT Math", category: "MouSaSAT Showcase", image: d300.url },
+  { id: "design-301", title: "MouSaSAT Practice Library — English + Math", category: "MouSaSAT Showcase", image: d301.url },
+  { id: "design-302", title: "MouSaSAT Practice Library — Real SAT Tests", category: "MouSaSAT Showcase", image: d302.url },
+  { id: "design-303", title: "MouSaSAT Practice Library — Your SAT Practice Library", category: "MouSaSAT Showcase", image: d303.url },
+  { id: "design-304", title: "MouSaSAT Practice Library — Practice by Topic", category: "MouSaSAT Showcase", image: d304.url },
+  { id: "design-305", title: "MouSaSAT Practice Library — Four Years of SAT Practice", category: "MouSaSAT Showcase", image: d305.url },
+  { id: "design-306", title: "MouSaSAT Practice Library — Know Your SAT Score", category: "MouSaSAT Showcase", image: d306.url },
+  { id: "design-307", title: "MouSaSAT Practice Library — More Practice. More Preparation.", category: "MouSaSAT Showcase", image: d307.url },
 ];
 
