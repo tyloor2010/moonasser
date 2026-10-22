@@ -55,6 +55,9 @@ import d304 from "@/assets/designs/design-304.webp.asset.json";
 import d305 from "@/assets/designs/design-305.webp.asset.json";
 import d306 from "@/assets/designs/design-306.webp.asset.json";
 import d307 from "@/assets/designs/design-307.webp.asset.json";
+import d308 from "@/assets/designs/design-308.webp.asset.json";
+import d309 from "@/assets/designs/design-309.webp.asset.json";
+import d310 from "@/assets/designs/design-310.webp.asset.json";
 
 import d162 from "@/assets/designs/design-162.webp.asset.json";
 import d163 from "@/assets/designs/design-163.webp.asset.json";
@@ -619,5 +622,8 @@ export const designs: Design[] = [
   { id: "design-305", title: "MouSaSAT Practice Library — Four Years of SAT Practice", category: "MouSaSAT Showcase", image: d305.url },
   { id: "design-306", title: "MouSaSAT Practice Library — Know Your SAT Score", category: "MouSaSAT Showcase", image: d306.url },
   { id: "design-307", title: "MouSaSAT Practice Library — More Practice. More Preparation.", category: "MouSaSAT Showcase", image: d307.url },
+  { id: "design-308", title: "MouSaSAT Comparison — Question Banks", category: "MouSaSAT Showcase", image: d308.url },
+  { id: "design-309", title: "MouSaSAT Comparison — Combined Total", category: "MouSaSAT Showcase", image: d309.url },
+  { id: "design-310", title: "MouSaSAT Comparison — 6,933 Practice Questions", category: "MouSaSAT Showcase", image: d310.url },
 ];
 
