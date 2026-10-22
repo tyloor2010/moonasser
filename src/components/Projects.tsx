@@ -6,7 +6,7 @@ import ScrollReveal from "./ScrollReveal";
 import { Dialog, DialogContent, DialogHeader, DialogTitle } from "@/components/ui/dialog";
 import siderEduLogo from "@/assets/projects/sideredu-logo.webp";
 import mousasatLogo from "@/assets/projects/mousasat-logo.webp";
-import realsatprepLogo from "@/assets/projects/realsatprep-logo.webp";
+import realsatprepLogoAsset from "@/assets/projects/realsatprep-logo-yellow.webp.asset.json";
 import siderIgcseLogo from "@/assets/projects/siderigcse-logo.webp";
 import stemEduLogoAsset from "@/assets/projects/stem-edu-logo.webp.asset.json";
 import stemEgyptHubAsset from "@/assets/projects/stem-egypt-hub.webp.asset.json";
@@ -67,7 +67,7 @@ const Projects = () => {
       category: "EdTech Platform",
       description: "Real practice, real prep — a hub for serious SAT preparation.",
       detailedDescription: "Real SAT Prep brings practice and preparation together in one place. Built from scratch with a bold, energetic identity that matches how it feels to actually improve your score.",
-      image: realsatprepLogo,
+      image: realsatprepLogoAsset.url,
       imageBg: "bg-white",
       link: "https://realsatprep.com",
       tools: ["React", "TypeScript", "Web Platform"],
