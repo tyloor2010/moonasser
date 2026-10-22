@@ -34,4 +34,5 @@
 - [x] Restore STEM Egypt Hub's original image and put the neon book emblem on the Step Education card
 - [x] Add 11 VisionTrack AI posters to My Designs (new "VisionTrack Showcase" section)
 - [x] Add nine MouSaSAT results carousel slides to My Designs in numbered order
+- [ ] Add five MouSaSAT 3-vs-1 SAT slides to My Designs in numbered order
 
