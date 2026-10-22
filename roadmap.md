@@ -36,5 +36,5 @@
 - [x] Add nine MouSaSAT results carousel slides to My Designs in numbered order
 - [x] Add five MouSaSAT 3-vs-1 SAT slides to My Designs in numbered order
 - [x] Add five MouSaSAT Adaptive SAT slides to My Designs in numbered order
-- [ ] Add nine MouSaSAT parent carousel slides and the AI Tutor screenshot to My Designs
+- [x] Add nine MouSaSAT parent carousel slides and the AI Tutor screenshot to My Designs
 
