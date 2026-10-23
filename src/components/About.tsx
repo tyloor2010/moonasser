@@ -46,6 +46,18 @@ const About = () => {
               </p>
             </ScrollReveal>
 
+            <ScrollReveal delay={250}>
+              <p>
+                I don't just learn for fun — I{" "}
+                <span className="text-foreground font-semibold">sell digital products</span> too:{" "}
+                <span className="text-primary">websites</span>,{" "}
+                <span className="text-foreground">videos</span>,{" "}
+                <span className="text-primary">motion graphics</span>, and{" "}
+                <span className="text-foreground">creative designs</span> — everything crafted
+                hands-on and ready for real people to use.
+              </p>
+            </ScrollReveal>
+
             <ScrollReveal direction="left" delay={300}>
               <div className="border-l-2 border-primary/40 pl-6 py-2 my-8">
                 <p

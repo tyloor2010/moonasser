@@ -107,7 +107,7 @@ const Hero = () => {
 
               <div className="hidden md:block bg-card border border-border rounded-full px-5 py-2.5">
                 <span className="font-mono-tech text-sm text-muted-foreground">
-                  High School Student · AI · Cybersecurity · Web Dev
+                  Selling Digital Products · Websites · Videos · Motion Graphics · Creative Design
                 </span>
               </div>
             </div>
