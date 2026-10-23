@@ -106,8 +106,12 @@ const Hero = () => {
               </div>
 
               <div className="hidden md:block bg-card border border-border rounded-full px-5 py-2.5">
-                <span className="font-mono-tech text-sm text-muted-foreground">
-                  Selling Digital Products · Websites · Videos · Motion Graphics · Creative Design
+                <span className="font-mono-tech text-sm text-foreground font-medium">
+                  Selling Digital Products
+                  <span className="text-primary"> · </span>Websites
+                  <span className="text-primary"> · </span>Videos
+                  <span className="text-primary"> · </span>Motion Graphics
+                  <span className="text-primary"> · </span>Creative Design
                 </span>
               </div>
             </div>
