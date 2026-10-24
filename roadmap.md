@@ -46,4 +46,4 @@
 - [x] Add the latest sixteen uploaded designs
 - [x] Add the October 24 WhatsApp video to Screenings with a browser-compatible copy and thumbnail
 - [x] Add the SiderEdu teachers poster to My Designs
-- [ ] Add all thirty numbered SiderEdu designs in order
+- [x] Add all thirty numbered SiderEdu designs in order
