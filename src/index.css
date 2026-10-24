@@ -323,6 +323,15 @@
   .dock-shadow {
     box-shadow: 0 20px 60px -10px hsl(0 0% 0% / 0.6), 0 0 0 1px hsl(var(--border));
   }
+  /* Phones: lighter shadow + no idle float animation — both cost frames while scrolling */
+  @media (max-width: 767px) {
+    .dock-shadow {
+      box-shadow: 0 10px 24px -12px hsl(0 0% 0% / 0.55), 0 0 0 1px hsl(var(--border));
+    }
+    .animate-float {
+      animation: none;
+    }
+  }
 }
 
 @layer utilities {
