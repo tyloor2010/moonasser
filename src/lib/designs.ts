@@ -1,4 +1,11 @@
 import d251 from "@/assets/designs/design-251.webp.asset.json";
+import d311 from "@/assets/designs/design-311.webp.asset.json";
+import d312 from "@/assets/designs/design-312.webp.asset.json";
+import d313 from "@/assets/designs/design-313.webp.asset.json";
+import d314 from "@/assets/designs/design-314.webp.asset.json";
+import d315 from "@/assets/designs/design-315.webp.asset.json";
+import d316 from "@/assets/designs/design-316.webp.asset.json";
+import d317 from "@/assets/designs/design-317.webp.asset.json";
 import d252 from "@/assets/designs/design-252.webp.asset.json";
 import d253 from "@/assets/projects/stem-edu-logo.webp.asset.json";
 import d254 from "@/assets/designs/design-254.webp.asset.json";
@@ -625,5 +632,12 @@ export const designs: Design[] = [
   { id: "design-308", title: "MouSaSAT Comparison — Question Banks", category: "MouSaSAT Showcase", image: d308.url },
   { id: "design-309", title: "MouSaSAT Comparison — Combined Total", category: "MouSaSAT Showcase", image: d309.url },
   { id: "design-310", title: "MouSaSAT Comparison — 6,933 Practice Questions", category: "MouSaSAT Showcase", image: d310.url },
+  { id: "design-311", title: "MouSaSAT — Today's Menu", category: "MouSaSAT Showcase", image: d311.url },
+  { id: "design-312", title: "MouSaSAT — The 1500+ Student Trading Card", category: "MouSaSAT Showcase", image: d312.url },
+  { id: "design-313", title: "MouSaSAT — Assembly Instructions", category: "MouSaSAT Showcase", image: d313.url },
+  { id: "design-314", title: "MouSaSAT — Real SAT Practice Warning", category: "MouSaSAT Showcase", image: d314.url },
+  { id: "design-315", title: "MouSaSAT — Three New Reasons to Practice", category: "MouSaSAT Showcase", image: d315.url },
+  { id: "design-316", title: "MouSaSAT — SAT Question of the Day", category: "MouSaSAT Showcase", image: d316.url },
+  { id: "design-317", title: "MouSaSAT — SAT Question Answer", category: "MouSaSAT Showcase", image: d317.url },
 ];
 

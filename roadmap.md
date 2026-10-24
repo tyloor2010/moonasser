@@ -41,3 +41,4 @@
 - [x] Add three MouSaSAT question-bank comparison posters to My Designs
 
 - [x] Real SAT Prep card now shows the new yellow logo (served as a site asset)
+- [x] Add seven MouSaSAT menu, trading-card, practice, and question posters in numbered order
