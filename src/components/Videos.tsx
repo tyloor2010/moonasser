@@ -26,6 +26,8 @@ import visionTrackShort from "@/assets/videos/Vision_Track_Short_9x16.mp4.asset.
 import mousaSatAnimated from "@/assets/videos/MousaSAT_animated.mp4.asset.json";
 import mousaSatV2 from "@/assets/videos/MousaSAT_v2.mp4.asset.json";
 import visionTrackReelV2 from "@/assets/videos/VisionTrack_AI_reel_v2.mp4.asset.json";
+import desertJumpReel from "@/assets/videos/desert-jump-reel.mp4.asset.json";
+import desertJumpPoster from "@/assets/videos/posters/desert-jump-reel.jpg.asset.json";
 import poster22 from "@/assets/videos/posters/VisionTrack_AI_reel_v2.jpg.asset.json";
 
 
@@ -80,6 +82,7 @@ const posters: Record<string, string> = {
   "MousaSAT_animated": poster20.url,
   "MousaSAT_v2": poster21.url,
   "VisionTrack_AI_reel_v2": poster22.url,
+  "desert-jump-reel": desertJumpPoster.url,
 
 
 };
@@ -208,6 +211,13 @@ const videos: VideoItem[] = [
     src: whatsappVideo.url,
     duration: "0:03",
     portrait: true,
+  },
+  {
+    title: "Desert Jump — Reel",
+    category: "Creative Reel",
+    description: "A five-second desert jump cut.",
+    src: desertJumpReel.url,
+    duration: "0:05",
   },
   {
     title: "MouSaSAT — Story",
