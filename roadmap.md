@@ -47,3 +47,4 @@
 - [x] Add the October 24 WhatsApp video to Screenings with a browser-compatible copy and thumbnail
 - [x] Add the SiderEdu teachers poster to My Designs
 - [x] Add all thirty numbered SiderEdu designs in order
+- 2026-10-24: Added résumé PDF (Resume-2 upload) as Lovable Asset and a 'Download My Résumé' button in Contact section below the email card.
