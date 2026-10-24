@@ -39,6 +39,21 @@ const Contact = () => {
           </a>
         </ScrollReveal>
 
+        {/* Résumé download */}
+        <ScrollReveal direction="scale" delay={200}>
+          <a
+            href={resumeAsset.url}
+            download="Mohamed_Nasser_Resume.pdf"
+            className="group flex items-center justify-center gap-3 max-w-xl mx-auto mb-12 rounded-2xl border border-border/50 bg-card/60 px-6 py-5 transition-colors duration-300 hover:border-primary/60"
+          >
+            <FileDown className="w-5 h-5 text-primary shrink-0" />
+            <span className="font-mono-tech text-sm md:text-base text-foreground">
+              Download My Résumé
+            </span>
+            <ArrowUpRight className="w-4 h-4 text-muted-foreground shrink-0 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-primary" />
+          </a>
+        </ScrollReveal>
+
         {/* Social icons — simple row */}
         <ScrollReveal delay={250}>
           <div className="flex flex-wrap items-center justify-center gap-4">
