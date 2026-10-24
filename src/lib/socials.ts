@@ -1,6 +1,6 @@
 import { Github, Globe, Instagram, Linkedin, Rocket, type LucideIcon } from "lucide-react";
 
-export const EMAIL = "mohamednasser75689@gmail.com";
+export const EMAIL = "moonasser.official@gmail.com";
 
 export type Social = {
   label: string;
