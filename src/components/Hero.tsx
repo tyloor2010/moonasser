@@ -162,7 +162,7 @@ const Hero = () => {
 
       {/* Floating dock */}
       <div className="fixed bottom-6 left-1/2 -translate-x-1/2 z-30">
-        <div className="dock-shadow bg-card/90 backdrop-blur-xl rounded-full px-3 py-3 flex items-center gap-1">
+        <div className="dock-shadow bg-card md:bg-card/90 md:backdrop-blur-xl rounded-full px-3 py-3 flex items-center gap-1">
           {dockItems.map(({ icon: Icon, label, href }) => (
             <a
               key={label}

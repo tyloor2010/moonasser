@@ -151,7 +151,7 @@ const Projects = () => {
                     target="_blank"
                     rel="noopener noreferrer"
                     onClick={(e) => e.stopPropagation()}
-                    className="absolute bottom-4 right-4 flex items-center gap-2 px-3.5 py-2 rounded-full bg-primary/90 backdrop-blur-sm text-primary-foreground text-xs font-semibold opacity-0 group-hover:opacity-100 translate-y-2 group-hover:translate-y-0 transition-all duration-500 hover:bg-primary"
+                    className="absolute bottom-4 right-4 flex items-center gap-2 px-3.5 py-2 rounded-full bg-primary md:bg-primary/90 md:backdrop-blur-sm text-primary-foreground text-xs font-semibold opacity-0 group-hover:opacity-100 translate-y-2 group-hover:translate-y-0 transition-all duration-500 hover:bg-primary"
                   >
                     <ExternalLink className="w-3.5 h-3.5" />
                     Visit site
@@ -160,7 +160,7 @@ const Projects = () => {
 
                 <div className="absolute inset-0 bg-gradient-to-t from-background/80 via-transparent to-transparent opacity-80 dark:from-background dark:via-background/40 group-hover:opacity-50 transition-opacity duration-500" />
 
-                <Badge className="absolute top-4 right-4 bg-primary/90 backdrop-blur-sm border border-primary/50 text-xs">
+                <Badge className="absolute top-4 right-4 bg-primary md:bg-primary/90 md:backdrop-blur-sm border border-primary/50 text-xs">
                   {project.category}
                 </Badge>
                 <div className="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-all duration-500">

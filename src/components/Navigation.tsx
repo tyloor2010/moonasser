@@ -55,7 +55,7 @@ const Navigation = () => {
       <nav
         className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 ${
           isScrolled || isMobileMenuOpen
-            ? "bg-card/80 backdrop-blur-lg border-b border-border/30"
+            ? "bg-card md:bg-card/80 md:backdrop-blur-lg border-b border-border/30"
             : "bg-transparent"
         }`}
       >
