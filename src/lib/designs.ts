@@ -1,3 +1,25 @@
+import d318 from "@/assets/designs/design-318.webp.asset.json";
+import d319 from "@/assets/designs/design-319.webp.asset.json";
+import d320 from "@/assets/designs/design-320.webp.asset.json";
+import d321 from "@/assets/designs/design-321.webp.asset.json";
+import d322 from "@/assets/designs/design-322.webp.asset.json";
+import d323 from "@/assets/designs/design-323.webp.asset.json";
+import d324 from "@/assets/designs/design-324.webp.asset.json";
+import d325 from "@/assets/designs/design-325.webp.asset.json";
+import d326 from "@/assets/designs/design-326.webp.asset.json";
+import d327 from "@/assets/designs/design-327.webp.asset.json";
+import d328 from "@/assets/designs/design-328.webp.asset.json";
+import d329 from "@/assets/designs/design-329.webp.asset.json";
+import d330 from "@/assets/designs/design-330.webp.asset.json";
+import d331 from "@/assets/designs/design-331.webp.asset.json";
+import d332 from "@/assets/designs/design-332.webp.asset.json";
+import d333 from "@/assets/designs/design-333.webp.asset.json";
+import d334 from "@/assets/designs/design-334.webp.asset.json";
+import d335 from "@/assets/designs/design-335.webp.asset.json";
+import d336 from "@/assets/designs/design-336.webp.asset.json";
+import d337 from "@/assets/designs/design-337.webp.asset.json";
+import d338 from "@/assets/designs/design-338.webp.asset.json";
+import d339 from "@/assets/designs/design-339.webp.asset.json";
 import d251 from "@/assets/designs/design-251.webp.asset.json";
 import d311 from "@/assets/designs/design-311.webp.asset.json";
 import d312 from "@/assets/designs/design-312.webp.asset.json";
@@ -639,5 +661,26 @@ export const designs: Design[] = [
   { id: "design-315", title: "MouSaSAT — Three New Reasons to Practice", category: "MouSaSAT Showcase", image: d315.url },
   { id: "design-316", title: "MouSaSAT — SAT Question of the Day", category: "MouSaSAT Showcase", image: d316.url },
   { id: "design-317", title: "MouSaSAT — SAT Question Answer", category: "MouSaSAT Showcase", image: d317.url },
+  { id: "design-318", title: "MouSaSAT — Report Card", category: "MouSaSAT Showcase", image: d318.url },
+  { id: "design-319", title: "MouSaSAT — Your SAT Sticker Pack", category: "MouSaSAT Showcase", image: d319.url },
+  { id: "design-320", title: "MouSaSAT — Before and After", category: "MouSaSAT Showcase", image: d320.url },
+  { id: "design-321", title: "MouSaSAT — Myth vs. Fact", category: "MouSaSAT Showcase", image: d321.url },
+  { id: "design-322", title: "MouSaSAT — Before November 7 Checklist", category: "MouSaSAT Showcase", image: d322.url },
+  { id: "design-323", title: "MouSaSAT — Practice at Real Length", category: "MouSaSAT Showcase", image: d323.url },
+  { id: "design-324", title: "MouSaSAT — No Luck. Real SAT.", category: "MouSaSAT Showcase", image: d324.url },
+  { id: "design-325", title: "MouSaSAT — SAT Practice Answer Sheet", category: "MouSaSAT Showcase", image: d325.url },
+  { id: "design-326", title: "MouSaSAT — SAT Prep To-Do List", category: "MouSaSAT Showcase", image: d326.url },
+  { id: "design-327", title: "MouSaSAT — Test Day Countdown", category: "MouSaSAT Showcase", image: d327.url },
+  { id: "design-328", title: "MouSaSAT — Your Score Is Loading", category: "MouSaSAT Showcase", image: d328.url },
+  { id: "design-329", title: "MouSaSAT — Target Score Receipt", category: "MouSaSAT Showcase", image: d329.url },
+  { id: "design-330", title: "MouSaSAT — Your Seat to 1500+", category: "MouSaSAT Showcase", image: d330.url },
+  { id: "design-331", title: "SiderEdu — Everything in One Place", category: "SiderEdu", image: d331.url },
+  { id: "design-332", title: "SiderEdu — What Are You Waiting For?", category: "SiderEdu", image: d332.url },
+  { id: "design-333", title: "MouSaSAT — Accurate SAT Scoring", category: "MouSaSAT Showcase", image: d333.url },
+  { id: "design-334", title: "MouSaSAT — Real SAT Practice Story", category: "MouSaSAT Showcase", image: d334.url },
+  { id: "design-335", title: "MouSaSAT — Trial 10 Is Live Story", category: "MouSaSAT Showcase", image: d335.url },
+  { id: "design-336", title: "MouSaSAT — Limited Seats Story", category: "MouSaSAT Showcase", image: d336.url },
+  { id: "design-337", title: "MouSaSAT — Real SAT Score Story", category: "MouSaSAT Showcase", image: d337.url },
+  { id: "design-338", title: "MouSaSAT — Question Bank Story", category: "MouSaSAT Showcase", image: d338.url },
+  { id: "design-339", title: "MouSaSAT — Real SAT Exams Clipboard", category: "MouSaSAT Showcase", image: d339.url },
 ];
-

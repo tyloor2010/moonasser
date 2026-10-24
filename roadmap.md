@@ -42,3 +42,6 @@
 
 - [x] Real SAT Prep card now shows the new yellow logo (served as a site asset)
 - [x] Add seven MouSaSAT menu, trading-card, practice, and question posters in numbered order
+- [x] Add the next six MouSaSAT posters in order
+- [x] Add the latest sixteen uploaded designs
+- [x] Add the October 24 WhatsApp video to Screenings with a browser-compatible copy and thumbnail
