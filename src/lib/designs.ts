@@ -1,3 +1,33 @@
+import d341 from "@/assets/designs/design-341.webp.asset.json";
+import d342 from "@/assets/designs/design-342.webp.asset.json";
+import d343 from "@/assets/designs/design-343.webp.asset.json";
+import d344 from "@/assets/designs/design-344.webp.asset.json";
+import d345 from "@/assets/designs/design-345.webp.asset.json";
+import d346 from "@/assets/designs/design-346.webp.asset.json";
+import d347 from "@/assets/designs/design-347.webp.asset.json";
+import d348 from "@/assets/designs/design-348.webp.asset.json";
+import d349 from "@/assets/designs/design-349.webp.asset.json";
+import d350 from "@/assets/designs/design-350.webp.asset.json";
+import d351 from "@/assets/designs/design-351.webp.asset.json";
+import d352 from "@/assets/designs/design-352.webp.asset.json";
+import d353 from "@/assets/designs/design-353.webp.asset.json";
+import d354 from "@/assets/designs/design-354.webp.asset.json";
+import d355 from "@/assets/designs/design-355.webp.asset.json";
+import d356 from "@/assets/designs/design-356.webp.asset.json";
+import d357 from "@/assets/designs/design-357.webp.asset.json";
+import d358 from "@/assets/designs/design-358.webp.asset.json";
+import d359 from "@/assets/designs/design-359.webp.asset.json";
+import d360 from "@/assets/designs/design-360.webp.asset.json";
+import d361 from "@/assets/designs/design-361.webp.asset.json";
+import d362 from "@/assets/designs/design-362.webp.asset.json";
+import d363 from "@/assets/designs/design-363.webp.asset.json";
+import d364 from "@/assets/designs/design-364.webp.asset.json";
+import d365 from "@/assets/designs/design-365.webp.asset.json";
+import d366 from "@/assets/designs/design-366.webp.asset.json";
+import d367 from "@/assets/designs/design-367.webp.asset.json";
+import d368 from "@/assets/designs/design-368.webp.asset.json";
+import d369 from "@/assets/designs/design-369.webp.asset.json";
+import d370 from "@/assets/designs/design-370.webp.asset.json";
 import d340 from "@/assets/designs/design-340.webp.asset.json";
 import d318 from "@/assets/designs/design-318.webp.asset.json";
 import d319 from "@/assets/designs/design-319.webp.asset.json";
@@ -685,4 +715,34 @@ export const designs: Design[] = [
   { id: "design-338", title: "MouSaSAT — Question Bank Story", category: "MouSaSAT Showcase", image: d338.url },
   { id: "design-339", title: "MouSaSAT — Real SAT Exams Clipboard", category: "MouSaSAT Showcase", image: d339.url },
   { id: "design-340", title: "SiderEdu — Teach Without Limits", category: "SiderEdu", image: d340.url },
+  { id: "design-341", title: "SiderEdu — 01: Lost in Your Studies?", category: "SiderEdu", image: d341.url },
+  { id: "design-342", title: "SiderEdu — 02: Tired of Searching?", category: "SiderEdu", image: d342.url },
+  { id: "design-343", title: "SiderEdu — 03: Falling Behind?", category: "SiderEdu", image: d343.url },
+  { id: "design-344", title: "SiderEdu — 04: Everything in One Place", category: "SiderEdu", image: d344.url },
+  { id: "design-345", title: "SiderEdu — 05: Start in Three Steps", category: "SiderEdu", image: d345.url },
+  { id: "design-346", title: "SiderEdu — 06: Present Perfect Question", category: "SiderEdu", image: d346.url },
+  { id: "design-347", title: "SiderEdu — 07: Present Perfect Answer", category: "SiderEdu", image: d347.url },
+  { id: "design-348", title: "SiderEdu — 08: There, Their or They’re?", category: "SiderEdu", image: d348.url },
+  { id: "design-349", title: "SiderEdu — 09: They’re — The Answer", category: "SiderEdu", image: d349.url },
+  { id: "design-350", title: "SiderEdu — 10: Much or Many?", category: "SiderEdu", image: d350.url },
+  { id: "design-351", title: "SiderEdu — 11: Many — The Answer", category: "SiderEdu", image: d351.url },
+  { id: "design-352", title: "SiderEdu — 12: 25-Minute Study Sessions", category: "SiderEdu", image: d352.url },
+  { id: "design-353", title: "SiderEdu — 13: Put Your Phone Away", category: "SiderEdu", image: d353.url },
+  { id: "design-354", title: "SiderEdu — 14: Explain It Out Loud", category: "SiderEdu", image: d354.url },
+  { id: "design-355", title: "SiderEdu — 15: The Hardest Subject First", category: "SiderEdu", image: d355.url },
+  { id: "design-356", title: "SiderEdu — 16: Seven Days, Not One Night", category: "SiderEdu", image: d356.url },
+  { id: "design-357", title: "SiderEdu — 17: 685 Students", category: "SiderEdu", image: d357.url },
+  { id: "design-358", title: "SiderEdu — 18: 47 Courses", category: "SiderEdu", image: d358.url },
+  { id: "design-359", title: "SiderEdu — 19: 24/7 AI Assistant", category: "SiderEdu", image: d359.url },
+  { id: "design-360", title: "SiderEdu — 20: Parent Progress Check", category: "SiderEdu", image: d360.url },
+  { id: "design-361", title: "SiderEdu — 21: Results in Your Account", category: "SiderEdu", image: d361.url },
+  { id: "design-362", title: "SiderEdu — 22: For Teachers", category: "SiderEdu", image: d362.url },
+  { id: "design-363", title: "SiderEdu — 23: Your Courses, Students and Classes", category: "SiderEdu", image: d363.url },
+  { id: "design-364", title: "SiderEdu — 24: Live Classes", category: "SiderEdu", image: d364.url },
+  { id: "design-365", title: "SiderEdu — 25: Timed Exams", category: "SiderEdu", image: d365.url },
+  { id: "design-366", title: "SiderEdu — 26: Where Did You Study?", category: "SiderEdu", image: d366.url },
+  { id: "design-367", title: "SiderEdu — 27: Instant Exam Results", category: "SiderEdu", image: d367.url },
+  { id: "design-368", title: "SiderEdu — 28: Did You Study Today?", category: "SiderEdu", image: d368.url },
+  { id: "design-369", title: "SiderEdu — 29: Your Hardest Subject", category: "SiderEdu", image: d369.url },
+  { id: "design-370", title: "SiderEdu — 30: Ready to Start?", category: "SiderEdu", image: d370.url },
 ];
