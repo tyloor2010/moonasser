@@ -1,6 +1,7 @@
-import { ArrowUpRight, Mail } from "lucide-react";
+import { ArrowUpRight, FileDown, Mail } from "lucide-react";
 import ScrollReveal from "./ScrollReveal";
 import { EMAIL, SOCIALS } from "@/lib/socials";
+import resumeAsset from "@/assets/resume.pdf.asset.json";
 
 const Contact = () => {
   return (
