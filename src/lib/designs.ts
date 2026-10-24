@@ -1,3 +1,4 @@
+import d340 from "@/assets/designs/design-340.webp.asset.json";
 import d318 from "@/assets/designs/design-318.webp.asset.json";
 import d319 from "@/assets/designs/design-319.webp.asset.json";
 import d320 from "@/assets/designs/design-320.webp.asset.json";
@@ -683,4 +684,5 @@ export const designs: Design[] = [
   { id: "design-337", title: "MouSaSAT — Real SAT Score Story", category: "MouSaSAT Showcase", image: d337.url },
   { id: "design-338", title: "MouSaSAT — Question Bank Story", category: "MouSaSAT Showcase", image: d338.url },
   { id: "design-339", title: "MouSaSAT — Real SAT Exams Clipboard", category: "MouSaSAT Showcase", image: d339.url },
+  { id: "design-340", title: "SiderEdu — Teach Without Limits", category: "SiderEdu", image: d340.url },
 ];
