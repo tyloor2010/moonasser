@@ -1,4 +1,6 @@
 # Roadmap
+ 
+- [ ] Add and verify the seven SiderEdu guide posters and six additional SiderEdu posters uploaded October 25
 
 - [x] Redesign the video gallery with cinematic framing, real previews, and lightweight switching
 
