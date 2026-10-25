@@ -1,5 +1,15 @@
 import d392 from "@/assets/designs/design-392.webp.asset.json";
 import d393 from "@/assets/designs/design-393.webp.asset.json";
+import d395 from "@/assets/designs/design-395.webp.asset.json";
+import d396 from "@/assets/designs/design-396.webp.asset.json";
+import d397 from "@/assets/designs/design-397.webp.asset.json";
+import d398 from "@/assets/designs/design-398.webp.asset.json";
+import d399 from "@/assets/designs/design-399.webp.asset.json";
+import d400 from "@/assets/designs/design-400.webp.asset.json";
+import d401 from "@/assets/designs/design-401.webp.asset.json";
+import d402 from "@/assets/designs/design-402.webp.asset.json";
+import d403 from "@/assets/designs/design-403.webp.asset.json";
+import d404 from "@/assets/designs/design-404.webp.asset.json";
 import d394 from "@/assets/designs/design-394.webp.asset.json";
 import d384 from "@/assets/designs/design-384.webp.asset.json";
 import d385 from "@/assets/designs/design-385.webp.asset.json";
@@ -793,4 +803,14 @@ export const designs: Design[] = [
   { id: "design-392", title: "MouSaSAT — Taking the November SAT?", category: "MouSaSAT Showcase", image: d392.url },
   { id: "design-393", title: "MouSaSAT — The November Plan Is Ready", category: "MouSaSAT Showcase", image: d393.url },
   { id: "design-394", title: "MouSaSAT — Comment November Plan", category: "MouSaSAT Showcase", image: d394.url },
+  { id: "design-395", title: "SiderEdu — Ask the Assistant Anytime", category: "SiderEdu", image: d395.url },
+  { id: "design-396", title: "SiderEdu — Got a Code? Activate It", category: "SiderEdu", image: d396.url },
+  { id: "design-397", title: "SiderEdu — Pay and Track Your Payment", category: "SiderEdu", image: d397.url },
+  { id: "design-398", title: "SiderEdu — Find Your Course Easily", category: "SiderEdu", image: d398.url },
+  { id: "design-399", title: "SiderEdu — Parents Follow Along", category: "SiderEdu", image: d399.url },
+  { id: "design-400", title: "SiderEdu — Your Certificate After the Course", category: "SiderEdu", image: d400.url },
+  { id: "design-401", title: "SiderEdu — Live Classes Right There", category: "SiderEdu", image: d401.url },
+  { id: "design-402", title: "SiderEdu — Sign In with Email or Google", category: "SiderEdu", image: d402.url },
+  { id: "design-403", title: "SiderEdu — Install It on Your Phone", category: "SiderEdu", image: d403.url },
+  { id: "design-404", title: "SiderEdu — A New Article Every Thursday", category: "SiderEdu", image: d404.url },
 ];
