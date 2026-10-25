@@ -1,5 +1,5 @@
 import { useState, useEffect, Suspense } from "react";
-import { lazyWithRetry as lazy } from "@/lib/lazyWithRetry";
+import { lazyWithRetry as lazy, prefetch } from "@/lib/lazyWithRetry";
 const Skills = lazy(() => import("@/components/Skills"));
 const Projects = lazy(() => import("@/components/Projects"));
 const DesignsEntrance = lazy(() => import("@/components/DesignsEntrance"));
@@ -20,13 +20,13 @@ const Index = () => {
   // of the page, so reaching them never waits on a network fetch.
   useEffect(() => {
     const warm = () => {
-      void import("@/components/Skills");
-      void import("@/components/Projects");
-      void import("@/components/DesignsEntrance");
-      void import("@/components/BookEntrance");
-      void import("@/components/Videos");
-      void import("@/components/Contact");
-      void import("@/components/Footer");
+      prefetch(() => import("@/components/Skills"));
+      prefetch(() => import("@/components/Projects"));
+      prefetch(() => import("@/components/DesignsEntrance"));
+      prefetch(() => import("@/components/BookEntrance"));
+      prefetch(() => import("@/components/Videos"));
+      prefetch(() => import("@/components/Contact"));
+      prefetch(() => import("@/components/Footer"));
     };
     if (typeof window.requestIdleCallback === "function") {
       const id = window.requestIdleCallback(warm, { timeout: 3000 });
