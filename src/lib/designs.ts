@@ -1,3 +1,16 @@
+import d371 from "@/assets/designs/design-371.webp.asset.json";
+import d378 from "@/assets/designs/design-378.webp.asset.json";
+import d379 from "@/assets/designs/design-379.webp.asset.json";
+import d380 from "@/assets/designs/design-380.webp.asset.json";
+import d381 from "@/assets/designs/design-381.webp.asset.json";
+import d382 from "@/assets/designs/design-382.webp.asset.json";
+import d383 from "@/assets/designs/design-383.webp.asset.json";
+import d372 from "@/assets/designs/design-372.webp.asset.json";
+import d373 from "@/assets/designs/design-373.webp.asset.json";
+import d374 from "@/assets/designs/design-374.webp.asset.json";
+import d375 from "@/assets/designs/design-375.webp.asset.json";
+import d376 from "@/assets/designs/design-376.webp.asset.json";
+import d377 from "@/assets/designs/design-377.webp.asset.json";
 import d341 from "@/assets/designs/design-341.webp.asset.json";
 import d342 from "@/assets/designs/design-342.webp.asset.json";
 import d343 from "@/assets/designs/design-343.webp.asset.json";
@@ -745,4 +758,17 @@ export const designs: Design[] = [
   { id: "design-368", title: "SiderEdu — 28: Did You Study Today?", category: "SiderEdu", image: d368.url },
   { id: "design-369", title: "SiderEdu — 29: Your Hardest Subject", category: "SiderEdu", image: d369.url },
   { id: "design-370", title: "SiderEdu — 30: Ready to Start?", category: "SiderEdu", image: d370.url },
+  { id: "design-371", title: "SiderEdu — Payment Step by Step", category: "SiderEdu", image: d371.url },
+  { id: "design-372", title: "SiderEdu — Homework in One Place", category: "SiderEdu", image: d372.url },
+  { id: "design-373", title: "SiderEdu — Find Your Course", category: "SiderEdu", image: d373.url },
+  { id: "design-374", title: "SiderEdu — Lesson by Lesson", category: "SiderEdu", image: d374.url },
+  { id: "design-375", title: "SiderEdu — Lesson Notes and Questions", category: "SiderEdu", image: d375.url },
+  { id: "design-376", title: "SiderEdu — Lesson Code or Course Code?", category: "SiderEdu", image: d376.url },
+  { id: "design-377", title: "SiderEdu — Need Help?", category: "SiderEdu", image: d377.url },
+  { id: "design-378", title: "SiderEdu — Before and After", category: "SiderEdu", image: d378.url },
+  { id: "design-379", title: "SiderEdu — Study Without Getting Lost", category: "SiderEdu", image: d379.url },
+  { id: "design-380", title: "SiderEdu — Before the Exam", category: "SiderEdu", image: d380.url },
+  { id: "design-381", title: "SiderEdu — Start Today, Not Tomorrow", category: "SiderEdu", image: d381.url },
+  { id: "design-382", title: "SiderEdu — Automatically Graded", category: "SiderEdu", image: d382.url },
+  { id: "design-383", title: "SiderEdu — Got a Code from Your Teacher?", category: "SiderEdu", image: d383.url },
 ];
