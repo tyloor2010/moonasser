@@ -1,3 +1,6 @@
+import d392 from "@/assets/designs/design-392.webp.asset.json";
+import d393 from "@/assets/designs/design-393.webp.asset.json";
+import d394 from "@/assets/designs/design-394.webp.asset.json";
 import d384 from "@/assets/designs/design-384.webp.asset.json";
 import d385 from "@/assets/designs/design-385.webp.asset.json";
 import d386 from "@/assets/designs/design-386.webp.asset.json";
@@ -787,4 +790,7 @@ export const designs: Design[] = [
   { id: "design-389", title: "MouSaSAT — Greetings from Test Day", category: "MouSaSAT Showcase", image: d389.url },
   { id: "design-390", title: "MouSaSAT — SAT Room House Rules", category: "MouSaSAT Showcase", image: d390.url },
   { id: "design-391", title: "MouSaSAT — The 1500+ Study Playlist", category: "MouSaSAT Showcase", image: d391.url },
+  { id: "design-392", title: "MouSaSAT — Taking the November SAT?", category: "MouSaSAT Showcase", image: d392.url },
+  { id: "design-393", title: "MouSaSAT — The November Plan Is Ready", category: "MouSaSAT Showcase", image: d393.url },
+  { id: "design-394", title: "MouSaSAT — Comment November Plan", category: "MouSaSAT Showcase", image: d394.url },
 ];
