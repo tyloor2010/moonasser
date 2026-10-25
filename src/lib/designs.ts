@@ -10,6 +10,11 @@ import d401 from "@/assets/designs/design-401.webp.asset.json";
 import d402 from "@/assets/designs/design-402.webp.asset.json";
 import d403 from "@/assets/designs/design-403.webp.asset.json";
 import d404 from "@/assets/designs/design-404.webp.asset.json";
+import d405 from "@/assets/designs/design-405.webp.asset.json";
+import d406 from "@/assets/designs/design-406.webp.asset.json";
+import d407 from "@/assets/designs/design-407.webp.asset.json";
+import d408 from "@/assets/designs/design-408.webp.asset.json";
+import d409 from "@/assets/designs/design-409.webp.asset.json";
 import d394 from "@/assets/designs/design-394.webp.asset.json";
 import d384 from "@/assets/designs/design-384.webp.asset.json";
 import d385 from "@/assets/designs/design-385.webp.asset.json";
@@ -813,4 +818,9 @@ export const designs: Design[] = [
   { id: "design-402", title: "SiderEdu — Sign In with Email or Google", category: "SiderEdu", image: d402.url },
   { id: "design-403", title: "SiderEdu — Install It on Your Phone", category: "SiderEdu", image: d403.url },
   { id: "design-404", title: "SiderEdu — A New Article Every Thursday", category: "SiderEdu", image: d404.url },
+  { id: "design-405", title: "SiderEdu — Timed Practice Exams", category: "SiderEdu", image: d405.url },
+  { id: "design-406", title: "SiderEdu — SiderEdu in Numbers", category: "SiderEdu", image: d406.url },
+  { id: "design-407", title: "SiderEdu — The Spec Sheet", category: "SiderEdu", image: d407.url },
+  { id: "design-408", title: "SiderEdu — Wanted: Early Studier", category: "SiderEdu", image: d408.url },
+  { id: "design-409", title: "SiderEdu — Today's Classes", category: "SiderEdu", image: d409.url },
 ];
