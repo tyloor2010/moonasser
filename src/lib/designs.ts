@@ -1,3 +1,11 @@
+import d384 from "@/assets/designs/design-384.webp.asset.json";
+import d385 from "@/assets/designs/design-385.webp.asset.json";
+import d386 from "@/assets/designs/design-386.webp.asset.json";
+import d387 from "@/assets/designs/design-387.webp.asset.json";
+import d388 from "@/assets/designs/design-388.webp.asset.json";
+import d389 from "@/assets/designs/design-389.webp.asset.json";
+import d390 from "@/assets/designs/design-390.webp.asset.json";
+import d391 from "@/assets/designs/design-391.webp.asset.json";
 import d371 from "@/assets/designs/design-371.webp.asset.json";
 import d378 from "@/assets/designs/design-378.webp.asset.json";
 import d379 from "@/assets/designs/design-379.webp.asset.json";
@@ -771,4 +779,12 @@ export const designs: Design[] = [
   { id: "design-381", title: "SiderEdu — Start Today, Not Tomorrow", category: "SiderEdu", image: d381.url },
   { id: "design-382", title: "SiderEdu — Automatically Graded", category: "SiderEdu", image: d382.url },
   { id: "design-383", title: "SiderEdu — Got a Code from Your Teacher?", category: "SiderEdu", image: d383.url },
+  { id: "design-384", title: "MouSaSAT — Your Week to November 7", category: "MouSaSAT Showcase", image: d384.url },
+  { id: "design-385", title: "MouSaSAT — The 1500+ Student Trading Card", category: "MouSaSAT Showcase", image: d385.url },
+  { id: "design-386", title: "MouSaSAT — Which Student Are You?", category: "MouSaSAT Showcase", image: d386.url },
+  { id: "design-387", title: "MouSaSAT — Assembly Instructions II", category: "MouSaSAT Showcase", image: d387.url },
+  { id: "design-388", title: "MouSaSAT — Practice vs. Guessing: Final Score", category: "MouSaSAT Showcase", image: d388.url },
+  { id: "design-389", title: "MouSaSAT — Greetings from Test Day", category: "MouSaSAT Showcase", image: d389.url },
+  { id: "design-390", title: "MouSaSAT — SAT Room House Rules", category: "MouSaSAT Showcase", image: d390.url },
+  { id: "design-391", title: "MouSaSAT — The 1500+ Study Playlist", category: "MouSaSAT Showcase", image: d391.url },
 ];
