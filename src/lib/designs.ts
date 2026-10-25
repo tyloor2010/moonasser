@@ -1,3 +1,10 @@
+import d371 from "@/assets/designs/design-371.webp.asset.json";
+import d372 from "@/assets/designs/design-372.webp.asset.json";
+import d373 from "@/assets/designs/design-373.webp.asset.json";
+import d374 from "@/assets/designs/design-374.webp.asset.json";
+import d375 from "@/assets/designs/design-375.webp.asset.json";
+import d376 from "@/assets/designs/design-376.webp.asset.json";
+import d377 from "@/assets/designs/design-377.webp.asset.json";
 import d341 from "@/assets/designs/design-341.webp.asset.json";
 import d342 from "@/assets/designs/design-342.webp.asset.json";
 import d343 from "@/assets/designs/design-343.webp.asset.json";
@@ -745,4 +752,11 @@ export const designs: Design[] = [
   { id: "design-368", title: "SiderEdu — 28: Did You Study Today?", category: "SiderEdu", image: d368.url },
   { id: "design-369", title: "SiderEdu — 29: Your Hardest Subject", category: "SiderEdu", image: d369.url },
   { id: "design-370", title: "SiderEdu — 30: Ready to Start?", category: "SiderEdu", image: d370.url },
+  { id: "design-371", title: "SiderEdu — Payment Step by Step", category: "SiderEdu", image: d371.url },
+  { id: "design-372", title: "SiderEdu — Homework in One Place", category: "SiderEdu", image: d372.url },
+  { id: "design-373", title: "SiderEdu — Find Your Course", category: "SiderEdu", image: d373.url },
+  { id: "design-374", title: "SiderEdu — Lesson by Lesson", category: "SiderEdu", image: d374.url },
+  { id: "design-375", title: "SiderEdu — Lesson Notes and Questions", category: "SiderEdu", image: d375.url },
+  { id: "design-376", title: "SiderEdu — Lesson Code or Course Code?", category: "SiderEdu", image: d376.url },
+  { id: "design-377", title: "SiderEdu — Need Help?", category: "SiderEdu", image: d377.url },
 ];
