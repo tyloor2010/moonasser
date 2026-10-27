@@ -2,6 +2,8 @@ import { useEffect, useRef, useState } from "react";
 import { ArrowLeft, ArrowRight, Play, Pause, Volume2, VolumeX, Maximize, RotateCcw } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import ScrollReveal from "./ScrollReveal";
+import parentPaymentGuide from "@/assets/videos/MousaSAT_parent_payment_link_9x16_v2.webm.asset.json";
+import parentPaymentPoster from "@/assets/videos/posters/MousaSAT_parent_payment_link_9x16_v2.jpg.asset.json";
 
 import mousasatIntro from "@/assets/videos/Mousasat_Intro.mp4.asset.json";
 import mousasatOutro from "@/assets/videos/Mousasat_Outro.mp4.asset.json";
@@ -83,6 +85,7 @@ const posters: Record<string, string> = {
   "MousaSAT_v2": poster21.url,
   "VisionTrack_AI_reel_v2": poster22.url,
   "desert-jump-reel": desertJumpPoster.url,
+  "MousaSAT_parent_payment_link_9x16_v2": parentPaymentPoster.url,
 
 
 };
@@ -273,6 +276,14 @@ const videos: VideoItem[] = [
     description: "The VisionTrack AI v2 reel — search, match, and find them faster, cut for the phone.",
     src: visionTrackReelV2.url,
     duration: "0:50",
+    portrait: true,
+  },
+  {
+    title: "MouSaSAT — Parent Payment Guide",
+    category: "Motion Design",
+    description: "A step-by-step parent guide to paying through a MouSaSAT payment link.",
+    src: parentPaymentGuide.url,
+    duration: "1:05",
     portrait: true,
   },
 
