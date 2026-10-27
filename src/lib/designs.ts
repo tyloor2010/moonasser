@@ -1,3 +1,11 @@
+import d435 from "@/assets/designs/design-435.webp.asset.json";
+import d436 from "@/assets/designs/design-436.webp.asset.json";
+import d437 from "@/assets/designs/design-437.webp.asset.json";
+import d438 from "@/assets/designs/design-438.webp.asset.json";
+import d439 from "@/assets/designs/design-439.webp.asset.json";
+import d440 from "@/assets/designs/design-440.webp.asset.json";
+import d441 from "@/assets/designs/design-441.webp.asset.json";
+import d442 from "@/assets/designs/design-442.webp.asset.json";
 import d425 from "@/assets/designs/design-425.webp.asset.json";
 import d426 from "@/assets/designs/design-426.webp.asset.json";
 import d427 from "@/assets/designs/design-427.webp.asset.json";
@@ -873,4 +881,12 @@ export const designs: Design[] = [
   { id: "design-432", title: "MouSaSAT — Test Day Notifications", category: "MouSaSAT Showcase", image: d432.url },
   { id: "design-433", title: "MouSaSAT — Practice Terminal", category: "MouSaSAT Showcase", image: d433.url },
   { id: "design-434", title: "MouSaSAT — The Daily Practice", category: "MouSaSAT Showcase", image: d434.url },
+  { id: "design-435", title: "MouSaSAT — No Guessing, Real Papers", category: "MouSaSAT Showcase", image: d435.url },
+  { id: "design-436", title: "MouSaSAT — Greetings From 1500+", category: "MouSaSAT Showcase", image: d436.url },
+  { id: "design-437", title: "MouSaSAT — Boarding Pass to 1500+", category: "MouSaSAT Showcase", image: d437.url },
+  { id: "design-438", title: "MouSaSAT — Practice Receipt", category: "MouSaSAT Showcase", image: d438.url },
+  { id: "design-439", title: "MouSaSAT — Every Mistake, Logged", category: "MouSaSAT Showcase", image: d439.url },
+  { id: "design-440", title: "MouSaSAT — SAT Study Group", category: "MouSaSAT Showcase", image: d440.url },
+  { id: "design-441", title: "MouSaSAT — Final Round Scoreboard", category: "MouSaSAT Showcase", image: d441.url },
+  { id: "design-442", title: "MouSaSAT — November Report Card", category: "MouSaSAT Showcase", image: d442.url },
 ];
