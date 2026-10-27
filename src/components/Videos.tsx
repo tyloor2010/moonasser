@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from "react";
 import { ArrowLeft, ArrowRight, Play, Pause, Volume2, VolumeX, Maximize, RotateCcw } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import ScrollReveal from "./ScrollReveal";
-import parentPaymentGuide from "@/assets/videos/MousaSAT_parent_payment_link_9x16_v2.mp4.asset.json";
+import parentPaymentGuide from "@/assets/videos/MousaSAT_parent_payment_link_9x16_v2.webm.asset.json";
 import parentPaymentPoster from "@/assets/videos/posters/MousaSAT_parent_payment_link_9x16_v2.jpg.asset.json";
 
 import mousasatIntro from "@/assets/videos/Mousasat_Intro.mp4.asset.json";
