@@ -1,3 +1,13 @@
+import d425 from "@/assets/designs/design-425.webp.asset.json";
+import d426 from "@/assets/designs/design-426.webp.asset.json";
+import d427 from "@/assets/designs/design-427.webp.asset.json";
+import d428 from "@/assets/designs/design-428.webp.asset.json";
+import d429 from "@/assets/designs/design-429.webp.asset.json";
+import d430 from "@/assets/designs/design-430.webp.asset.json";
+import d431 from "@/assets/designs/design-431.webp.asset.json";
+import d432 from "@/assets/designs/design-432.webp.asset.json";
+import d433 from "@/assets/designs/design-433.webp.asset.json";
+import d434 from "@/assets/designs/design-434.webp.asset.json";
 import d419 from "@/assets/designs/design-419.webp.asset.json";
 import d420 from "@/assets/designs/design-420.webp.asset.json";
 import d421 from "@/assets/designs/design-421.webp.asset.json";
@@ -853,4 +863,14 @@ export const designs: Design[] = [
   { id: "design-422", title: "MouSaSAT — Mission 1500+", category: "MouSaSAT Showcase", image: d422.url },
   { id: "design-423", title: "MouSaSAT — Your Practice, Wrapped", category: "MouSaSAT Showcase", image: d423.url },
   { id: "design-424", title: "MouSaSAT — The 1500+ Album", category: "MouSaSAT Showcase", image: d424.url },
+  { id: "design-425", title: "MouSaSAT — Guessing Is a Bad Plan", category: "MouSaSAT Showcase", image: d425.url },
+  { id: "design-426", title: "MouSaSAT — 1500+ Practice Index", category: "MouSaSAT Showcase", image: d426.url },
+  { id: "design-427", title: "MouSaSAT — Arcade High Scores", category: "MouSaSAT Showcase", image: d427.url },
+  { id: "design-428", title: "MouSaSAT — Stick It on Your Brain", category: "MouSaSAT Showcase", image: d428.url },
+  { id: "design-429", title: "MouSaSAT — The 1500+ Tour", category: "MouSaSAT Showcase", image: d429.url },
+  { id: "design-430", title: "MouSaSAT — The Practice Menu", category: "MouSaSAT Showcase", image: d430.url },
+  { id: "design-431", title: "MouSaSAT — Your 1500 Player Card", category: "MouSaSAT Showcase", image: d431.url },
+  { id: "design-432", title: "MouSaSAT — Test Day Notifications", category: "MouSaSAT Showcase", image: d432.url },
+  { id: "design-433", title: "MouSaSAT — Practice Terminal", category: "MouSaSAT Showcase", image: d433.url },
+  { id: "design-434", title: "MouSaSAT — The Daily Practice", category: "MouSaSAT Showcase", image: d434.url },
 ];
