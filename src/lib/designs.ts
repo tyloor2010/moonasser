@@ -1,3 +1,6 @@
+import d416 from "@/assets/designs/design-416.webp.asset.json";
+import d417 from "@/assets/designs/design-417.webp.asset.json";
+import d418 from "@/assets/designs/design-418.webp.asset.json";
 import d410 from "@/assets/designs/design-410.webp.asset.json";
 import d411 from "@/assets/designs/design-411.webp.asset.json";
 import d412 from "@/assets/designs/design-412.webp.asset.json";
@@ -835,4 +838,7 @@ export const designs: Design[] = [
   { id: "design-413", title: "MouSaSAT — Practice Facts", category: "MouSaSAT Showcase", image: d413.url },
   { id: "design-414", title: "MouSaSAT — Line 1500: Your Target Score", category: "MouSaSAT Showcase", image: d414.url },
   { id: "design-415", title: "MouSaSAT — November 2026 Practice Calendar", category: "MouSaSAT Showcase", image: d415.url },
+  { id: "design-416", title: "Google AI Plus — Blue Package Poster", category: "Creative Posters", image: d416.url },
+  { id: "design-417", title: "Google AI Plus — All in One Subscription", category: "Creative Posters", image: d417.url },
+  { id: "design-418", title: "Google AI Plus — Work Faster", category: "Creative Posters", image: d418.url },
 ];
