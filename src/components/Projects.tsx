@@ -9,6 +9,7 @@ import mousasatLogo from "@/assets/projects/mousasat-logo.webp";
 import realsatprepLogoAsset from "@/assets/projects/realsatprep-logo-yellow.webp.asset.json";
 import siderIgcseLogo from "@/assets/projects/siderigcse-logo.webp";
 import stemEduLogoAsset from "@/assets/projects/stem-edu-logo.webp.asset.json";
+import fireharmonizeAsset from "@/assets/projects/fireharmonize-square.webp.asset.json";
 import stemEgyptHubAsset from "@/assets/projects/stem-egypt-hub.webp.asset.json";
 
 import visiontrackAsset from "@/assets/projects/visiontrack-ai-logo.jpg.asset.json";
