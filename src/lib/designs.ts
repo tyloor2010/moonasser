@@ -1,3 +1,9 @@
+import d419 from "@/assets/designs/design-419.webp.asset.json";
+import d420 from "@/assets/designs/design-420.webp.asset.json";
+import d421 from "@/assets/designs/design-421.webp.asset.json";
+import d422 from "@/assets/designs/design-422.webp.asset.json";
+import d423 from "@/assets/designs/design-423.webp.asset.json";
+import d424 from "@/assets/designs/design-424.webp.asset.json";
 import d416 from "@/assets/designs/design-416.webp.asset.json";
 import d417 from "@/assets/designs/design-417.webp.asset.json";
 import d418 from "@/assets/designs/design-418.webp.asset.json";
@@ -841,4 +847,10 @@ export const designs: Design[] = [
   { id: "design-416", title: "Google AI Plus — Blue Package Poster", category: "Creative Posters", image: d416.url },
   { id: "design-417", title: "Google AI Plus — All in One Subscription", category: "Creative Posters", image: d417.url },
   { id: "design-418", title: "Google AI Plus — Work Faster", category: "Creative Posters", image: d418.url },
+  { id: "design-419", title: "MouSaSAT — Open 24/7: Neon Sign", category: "MouSaSAT Showcase", image: d419.url },
+  { id: "design-420", title: "MouSaSAT — Exit 1500: Highway Sign", category: "MouSaSAT Showcase", image: d420.url },
+  { id: "design-421", title: "MouSaSAT — Wear the Score", category: "MouSaSAT Showcase", image: d421.url },
+  { id: "design-422", title: "MouSaSAT — Mission 1500+", category: "MouSaSAT Showcase", image: d422.url },
+  { id: "design-423", title: "MouSaSAT — Your Practice, Wrapped", category: "MouSaSAT Showcase", image: d423.url },
+  { id: "design-424", title: "MouSaSAT — The 1500+ Album", category: "MouSaSAT Showcase", image: d424.url },
 ];
