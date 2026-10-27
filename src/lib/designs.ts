@@ -1,3 +1,9 @@
+import d410 from "@/assets/designs/design-410.webp.asset.json";
+import d411 from "@/assets/designs/design-411.webp.asset.json";
+import d412 from "@/assets/designs/design-412.webp.asset.json";
+import d413 from "@/assets/designs/design-413.webp.asset.json";
+import d414 from "@/assets/designs/design-414.webp.asset.json";
+import d415 from "@/assets/designs/design-415.webp.asset.json";
 import d392 from "@/assets/designs/design-392.webp.asset.json";
 import d393 from "@/assets/designs/design-393.webp.asset.json";
 import d395 from "@/assets/designs/design-395.webp.asset.json";
@@ -823,4 +829,10 @@ export const designs: Design[] = [
   { id: "design-407", title: "SiderEdu — The Spec Sheet", category: "SiderEdu", image: d407.url },
   { id: "design-408", title: "SiderEdu — Wanted: Early Studier", category: "SiderEdu", image: d408.url },
   { id: "design-409", title: "SiderEdu — Today's Classes", category: "SiderEdu", image: d409.url },
+  { id: "design-410", title: "MouSaSAT — The Digital SAT Quarterly", category: "MouSaSAT Showcase", image: d410.url },
+  { id: "design-411", title: "MouSaSAT — Anatomy of a 1500+ Score", category: "MouSaSAT Showcase", image: d411.url },
+  { id: "design-412", title: "MouSaSAT — The Real SAT: Movie Poster", category: "MouSaSAT Showcase", image: d412.url },
+  { id: "design-413", title: "MouSaSAT — Practice Facts", category: "MouSaSAT Showcase", image: d413.url },
+  { id: "design-414", title: "MouSaSAT — Line 1500: Your Target Score", category: "MouSaSAT Showcase", image: d414.url },
+  { id: "design-415", title: "MouSaSAT — November 2026 Practice Calendar", category: "MouSaSAT Showcase", image: d415.url },
 ];
