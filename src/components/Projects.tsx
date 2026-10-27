@@ -102,6 +102,16 @@ const Projects = () => {
       imageBg: "bg-white",
       tools: ["React", "TypeScript", "Web Platform"],
     },
+    {
+      title: "FireHarmonize",
+      category: "Space / Data",
+      description: "NASA Space Apps Challenge 2026 — two satellites, one harmonized fire record.",
+      detailedDescription: "FireHarmonize is my NASA Space Apps Challenge 2026 project. It transforms authentic MODIS and VIIRS active-fire observations into a transparent, harmonized fire map — two satellites, one common view of fire activity around the planet.",
+      image: fireharmonizeAsset.url,
+      imageBg: "bg-white",
+      link: "https://nasacompetition.lovable.app/",
+      tools: ["NASA Space Apps", "MODIS × VIIRS", "Data"],
+    },
   ];
 
 
