@@ -1,3 +1,6 @@
+import d443 from "@/assets/designs/design-443.webp.asset.json";
+import d444 from "@/assets/designs/design-444.webp.asset.json";
+import d445 from "@/assets/designs/design-445.webp.asset.json";
 import d435 from "@/assets/designs/design-435.webp.asset.json";
 import d436 from "@/assets/designs/design-436.webp.asset.json";
 import d437 from "@/assets/designs/design-437.webp.asset.json";
@@ -889,4 +892,7 @@ export const designs: Design[] = [
   { id: "design-440", title: "MouSaSAT — SAT Study Group", category: "MouSaSAT Showcase", image: d440.url },
   { id: "design-441", title: "MouSaSAT — Final Round Scoreboard", category: "MouSaSAT Showcase", image: d441.url },
   { id: "design-442", title: "MouSaSAT — November Report Card", category: "MouSaSAT Showcase", image: d442.url },
+  { id: "design-443", title: "Google AI Plus — 2x Usage: Orange Concept", category: "Creative Posters", image: d443.url },
+  { id: "design-444", title: "Google AI Plus — 400GB: Sky Concept", category: "Creative Posters", image: d444.url },
+  { id: "design-445", title: "Google AI Plus — 200 Flow Credits: Yellow Concept", category: "Creative Posters", image: d445.url },
 ];
