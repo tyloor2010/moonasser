@@ -101,8 +101,6 @@ const Navigation = () => {
       {/* Full-screen cinematic mobile menu */}
       {isMobileMenuOpen && (
         <div className="fixed inset-0 z-40 md:hidden flex flex-col bg-background dark:bg-black overflow-hidden">
-          {/* Blue glow at the bottom */}
-          <div className="pointer-events-none absolute inset-x-0 bottom-0 h-1/2 bg-gradient-to-t from-primary/10 to-transparent" />
 
           {/* Links */}
           <nav aria-label="Mobile navigation" className="mobile-menu-links mt-14 min-h-0 flex-1 flex flex-col justify-start px-8 pt-4 pb-4 space-y-1 overflow-y-auto overscroll-contain">
@@ -126,7 +124,7 @@ const Navigation = () => {
           </nav>
 
           {/* Footer */}
-          <footer className="shrink-0 px-8 pb-8 pt-5 flex flex-col gap-4 border-t border-border/30 bg-gradient-to-t from-primary/5 to-transparent">
+          <footer className="shrink-0 px-8 pb-8 pt-5 flex flex-col gap-4 border-t border-border/30">
             <div className="flex items-center gap-3">
               <span className="relative flex h-2 w-2">
                 <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400 opacity-75" />
