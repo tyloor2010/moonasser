@@ -140,10 +140,10 @@ const Hero = () => {
               </div>
 
               {/* Avatar */}
-              <div className="relative w-[min(20rem,calc(100vw-3rem))] aspect-[320/416] h-auto sm:w-80 sm:h-[26rem] md:w-96 md:h-[32rem] lg:w-[26rem] lg:h-[34rem] rounded-2xl overflow-hidden bg-card border border-border animate-float">
+              <div className="relative w-[min(20rem,calc(100vw-3rem))] aspect-square h-auto sm:w-80 md:w-96 lg:w-[26rem] rounded-2xl overflow-hidden bg-card border border-border animate-float">
                 <img
                   src={profileImg}
-                  alt="Mohamed Nasser — cartoon avatar with headphones"
+                  alt="Mohamed Nasser — mascot face avatar"
                   className="w-full h-full object-cover object-center"
                 />
                 {/* Subtle vignette */}
