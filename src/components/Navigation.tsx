@@ -2,6 +2,7 @@ import { useState, useEffect } from "react";
 import { Menu, X, MapPin } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import MuteToggle from "./MuteToggle";
+import logoImg from "@/assets/mohamed-avatar.webp";
 
 const navLinks = [
   { href: "#home", label: "Prologue" },
@@ -62,8 +63,12 @@ const Navigation = () => {
         <div className="container mx-auto px-4">
           <div className="flex items-center justify-between h-14">
             <div className="flex items-center gap-3">
-              <a href="#home" className="text-lg font-bold glow-text font-mono tracking-wider">
-                MN
+              <a href="#home" aria-label="Home" className="block">
+                <img
+                  src={logoImg}
+                  alt="Mohamed Nasser"
+                  className="h-8 w-8 rounded-lg border border-border/50 object-cover"
+                />
               </a>
               <span className="hidden sm:flex items-center font-mono-tech text-[10px] tracking-[0.3em] text-muted-foreground">
                 ● PORTFOLIO / 2026
