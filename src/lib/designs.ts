@@ -1,3 +1,4 @@
+import d451 from "@/assets/designs/design-451.webp.asset.json";
 import d446 from "@/assets/designs/design-446.webp.asset.json";
 import d447 from "@/assets/designs/design-447.webp.asset.json";
 import d448 from "@/assets/designs/design-448.webp.asset.json";
@@ -905,4 +906,5 @@ export const designs: Design[] = [
   { id: "design-448", title: "MouSaSAT — Share & Earn: Story — Paper", category: "MouSaSAT Showcase", image: d448.url },
   { id: "design-449", title: "MouSaSAT — Share & Earn: Story — Night", category: "MouSaSAT Showcase", image: d449.url },
   { id: "design-450", title: "MouSaSAT — Send the Code. Get Paid. — Blue", category: "MouSaSAT Showcase", image: d450.url },
+  { id: "design-451", title: "MouSaSAT — Marketing Team Logo", category: "Branding", image: d451.url },
 ];
