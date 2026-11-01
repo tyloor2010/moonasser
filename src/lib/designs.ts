@@ -1,3 +1,8 @@
+import d446 from "@/assets/designs/design-446.webp.asset.json";
+import d447 from "@/assets/designs/design-447.webp.asset.json";
+import d448 from "@/assets/designs/design-448.webp.asset.json";
+import d449 from "@/assets/designs/design-449.webp.asset.json";
+import d450 from "@/assets/designs/design-450.webp.asset.json";
 import d443 from "@/assets/designs/design-443.webp.asset.json";
 import d444 from "@/assets/designs/design-444.webp.asset.json";
 import d445 from "@/assets/designs/design-445.webp.asset.json";
@@ -895,4 +900,9 @@ export const designs: Design[] = [
   { id: "design-443", title: "Google AI Plus — 2x Usage: Orange Concept", category: "Creative Posters", image: d443.url },
   { id: "design-444", title: "Google AI Plus — 400GB: Sky Concept", category: "Creative Posters", image: d444.url },
   { id: "design-445", title: "Google AI Plus — 200 Flow Credits: Yellow Concept", category: "Creative Posters", image: d445.url },
+  { id: "design-446", title: "MouSaSAT — Share & Earn: Get Your Code — Night", category: "MouSaSAT Showcase", image: d446.url },
+  { id: "design-447", title: "MouSaSAT — Share & Earn: Get Your Code — Paper", category: "MouSaSAT Showcase", image: d447.url },
+  { id: "design-448", title: "MouSaSAT — Share & Earn: Story — Paper", category: "MouSaSAT Showcase", image: d448.url },
+  { id: "design-449", title: "MouSaSAT — Share & Earn: Story — Night", category: "MouSaSAT Showcase", image: d449.url },
+  { id: "design-450", title: "MouSaSAT — Send the Code. Get Paid. — Blue", category: "MouSaSAT Showcase", image: d450.url },
 ];
