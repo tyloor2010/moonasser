@@ -2,8 +2,16 @@ import { useEffect, useRef, useState } from "react";
 import { ArrowLeft, ArrowRight, Play, Pause, Volume2, VolumeX, Maximize, RotateCcw } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import ScrollReveal from "./ScrollReveal";
-import parentPaymentGuide from "@/assets/videos/MousaSAT_parent_payment_link_9x16_v2.webm.asset.json";
-import parentPaymentPoster from "@/assets/videos/posters/MousaSAT_parent_payment_link_9x16_v2.jpg.asset.json";
+import siderLaunch from "@/assets/videos/sider-launch-reel_v2.mp4.asset.json";
+import mousasatLaunch from "@/assets/videos/WhatsApp_Video_2026-10-29_at_4.33.48_PM.mp4.asset.json";
+import fireLaunch from "@/assets/videos/fireharmonize-instagram-launch-clean.mp4.asset.json";
+import visionLaunch from "@/assets/videos/visiontrack-ai-instagram-launch.mp4.asset.json";
+import personalLaunch from "@/assets/videos/mohamed-nasser-launch-reel-v3.mp4.asset.json";
+import siderLaunchPoster from "@/assets/videos/posters/sider-launch-reel_v2.jpg.asset.json";
+import mousasatLaunchPoster from "@/assets/videos/posters/WhatsApp_Video_2026-10-29_at_4.33.48_PM-frame.jpg.asset.json";
+import fireLaunchPoster from "@/assets/videos/posters/fireharmonize-instagram-launch-clean.jpg.asset.json";
+import visionLaunchPoster from "@/assets/videos/posters/visiontrack-ai-instagram-launch.jpg.asset.json";
+import personalLaunchPoster from "@/assets/videos/posters/mohamed-nasser-launch-reel-v3.jpg.asset.json";
 
 import mousasatIntro from "@/assets/videos/Mousasat_Intro.mp4.asset.json";
 import mousasatOutro from "@/assets/videos/Mousasat_Outro.mp4.asset.json";
@@ -85,7 +93,11 @@ const posters: Record<string, string> = {
   "MousaSAT_v2": poster21.url,
   "VisionTrack_AI_reel_v2": poster22.url,
   "desert-jump-reel": desertJumpPoster.url,
-  "MousaSAT_parent_payment_link_9x16_v2": parentPaymentPoster.url,
+  "sider-launch-reel_v2": siderLaunchPoster.url,
+  "WhatsApp_Video_2026-10-29_at_4.33.48_PM": mousasatLaunchPoster.url,
+  "fireharmonize-instagram-launch-clean": fireLaunchPoster.url,
+  "visiontrack-ai-instagram-launch": visionLaunchPoster.url,
+  "mohamed-nasser-launch-reel-v3": personalLaunchPoster.url,
 
 
 };
@@ -279,11 +291,43 @@ const videos: VideoItem[] = [
     portrait: true,
   },
   {
-    title: "MouSaSAT — Parent Payment Guide",
+    title: "SiderEdu — Launch Reel",
     category: "Motion Design",
-    description: "A step-by-step parent guide to paying through a MouSaSAT payment link.",
-    src: parentPaymentGuide.url,
-    duration: "1:05",
+    description: "The SiderEdu launch, in a vertical reel.",
+    src: siderLaunch.url,
+    duration: "0:16",
+    portrait: true,
+  },
+  {
+    title: "MouSaSAT — Practice Showcase",
+    category: "Motion Design",
+    description: "A vertical showcase of MouSaSAT practice questions and exams.",
+    src: mousasatLaunch.url,
+    duration: "0:18",
+    portrait: true,
+  },
+  {
+    title: "FireHarmonize — Launch Reel",
+    category: "Motion Design",
+    description: "The FireHarmonize Instagram launch reel.",
+    src: fireLaunch.url,
+    duration: "0:15",
+    portrait: true,
+  },
+  {
+    title: "VisionTrack AI — Launch Reel",
+    category: "Motion Design",
+    description: "The VisionTrack AI Instagram launch reel.",
+    src: visionLaunch.url,
+    duration: "0:15",
+    portrait: true,
+  },
+  {
+    title: "Mohamed Nasser — Launch Reel",
+    category: "Personal Reel",
+    description: "My projects, skills, and creative work in a thirty-second launch reel.",
+    src: personalLaunch.url,
+    duration: "0:30",
     portrait: true,
   },
 

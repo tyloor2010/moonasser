@@ -1,7 +1,7 @@
 # Roadmap
  
-- [ ] Remove the MouSaSAT Parent Payment Guide video identified in the screenshot
-- [ ] Add the five November 1 uploaded launch videos with thumbnails
+- [x] Remove the MouSaSAT Parent Payment Guide video identified in the screenshot
+- [x] Add the five November 1 uploaded launch videos with thumbnails
  
 - [x] Add and verify the seven SiderEdu guide posters and six additional SiderEdu posters uploaded October 25
 
