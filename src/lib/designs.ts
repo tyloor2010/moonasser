@@ -1,3 +1,6 @@
+import d452 from "@/assets/designs/design-452.webp.asset.json";
+import d453 from "@/assets/designs/design-453.webp.asset.json";
+import d454 from "@/assets/designs/design-454.webp.asset.json";
 import d451 from "@/assets/designs/design-451.webp.asset.json";
 import d446 from "@/assets/designs/design-446.webp.asset.json";
 import d447 from "@/assets/designs/design-447.webp.asset.json";
@@ -907,4 +910,7 @@ export const designs: Design[] = [
   { id: "design-449", title: "MouSaSAT — Share & Earn: Story — Night", category: "MouSaSAT Showcase", image: d449.url },
   { id: "design-450", title: "MouSaSAT — Send the Code. Get Paid. — Blue", category: "MouSaSAT Showcase", image: d450.url },
   { id: "design-451", title: "MouSaSAT — Marketing Team Logo", category: "Branding", image: d451.url },
+  { id: "design-452", title: "MouSaSAT — Share & Earn: 01 — Share, Save, Earn", category: "MouSaSAT Showcase", image: d452.url },
+  { id: "design-453", title: "MouSaSAT — Share & Earn: 02 — Twenty for Them, Twenty for You", category: "MouSaSAT Showcase", image: d453.url },
+  { id: "design-454", title: "MouSaSAT — Share & Earn: 03 — Your Code, Your Side Hustle", category: "MouSaSAT Showcase", image: d454.url },
 ];
