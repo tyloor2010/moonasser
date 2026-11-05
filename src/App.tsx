@@ -12,7 +12,7 @@ const Fallback = <div className="min-h-svh bg-background" />;
 
 const App = () => (
   <ThemeProvider>
-    <BrowserRouter future={{ v7_startTransition: true, v7_relativeSplatPath: true }}>
+    <BrowserRouter>
       <Suspense fallback={Fallback}>
         <Routes>
           <Route path="/" element={<Index />} />
