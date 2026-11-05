@@ -91,12 +91,17 @@ const SiteHero = () => {
         {/* 3: red stage */}
         <div className="absolute inset-0 bg-reel-red" style={{ clipPath: `circle(${red * 150}vmax at 50% 50%)`, transform: `translateY(${-out * 100}%)` }}>
           <div className="absolute inset-0 flex flex-col items-center justify-center gap-8" style={{ transform: `translateY(${-lift * 38}vh)`, opacity: 1 - seg(p, 0.52, 0.58) }}>
-            <p className="max-w-[20ch] px-4 text-center text-2xl font-black leading-tight text-reel-paper md:text-5xl"
+            <div className="flex max-w-xl flex-col items-center px-6 text-center text-reel-paper"
               style={{ transform: `translateY(${(1 - intro) * 60}px)`, opacity: intro }}>
-              I'm Mohamed — a creative developer, motion graphics editor &amp; creative designer
-              <span className="mt-2 block">based in <span className="ml-1 inline-block rounded-md border-2 border-reel-ink bg-reel-yellow px-2 py-0.5 text-reel-ink shadow-[3px_3px_0_hsl(var(--reel-ink))]"
-                style={{ transform: `scale(${egypt}) rotate(-3deg)` }}>Alex</span></span>
-            </p>
+              <span className="text-sm font-bold uppercase tracking-[0.3em] text-reel-paper/80 md:text-base">hey, I'm</span>
+              <span className="mt-1 font-reel-display text-6xl leading-none md:text-8xl">Mohamed</span>
+              <span className="mt-4 text-lg font-bold leading-snug md:text-2xl">
+                creative developer · motion graphics editor · creative designer
+              </span>
+              <span className="mt-5 flex items-center gap-2 text-lg font-bold md:text-2xl">based in
+                <span className="inline-block rounded-md border-2 border-reel-ink bg-reel-yellow px-3 py-0.5 font-reel-display text-reel-ink shadow-[3px_3px_0_hsl(var(--reel-ink))]"
+                  style={{ transform: `scale(${egypt}) rotate(-3deg)` }}>Alex</span></span>
+            </div>
             <div className="w-full" style={{ opacity: tick, transform: `scaleY(${0.4 + tick * 0.6})` }}><Ticker /></div>
           </div>
 
