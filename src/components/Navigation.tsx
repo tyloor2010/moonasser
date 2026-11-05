@@ -106,7 +106,7 @@ const Navigation = () => {
 
       {/* Full-screen cinematic mobile menu */}
       {isMobileMenuOpen && (
-        <div className="fixed inset-0 z-40 md:hidden flex flex-col bg-background dark:bg-black overflow-hidden">
+        <div className="fixed inset-0 z-40 md:hidden flex flex-col bg-background overflow-hidden">
 
           {/* Links */}
           <nav aria-label="Mobile navigation" className="mobile-menu-links mt-14 min-h-0 flex-1 flex flex-col justify-start px-8 pt-4 pb-4 space-y-1 overflow-y-auto overscroll-contain">

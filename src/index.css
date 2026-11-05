@@ -16,103 +16,42 @@
     --reel-dark: 90 3% 15%;
   }
 
-  /* DARK (default) */
-  :root,
-  .dark {
-    --background: 0 0% 4%;
-    --foreground: 0 0% 98%;
-
-    --card: 0 0% 7%;
-    --card-foreground: 0 0% 98%;
-
-    --popover: 0 0% 6%;
-    --popover-foreground: 0 0% 98%;
-
-    --primary: 220 100% 60%;
-    --primary-foreground: 0 0% 100%;
-
-    --secondary: 0 0% 95%;
-    --secondary-foreground: 0 0% 4%;
-
-    --muted: 0 0% 12%;
-    --muted-foreground: 0 0% 65%;
-
-    --accent: 220 100% 60%;
-    --accent-foreground: 0 0% 100%;
-
-    --destructive: 0 85% 60%;
-    --destructive-foreground: 0 0% 98%;
-
-    --border: 0 0% 15%;
-    --input: 0 0% 12%;
-    --ring: 220 100% 60%;
-
-    --radius: 1rem;
-
-    --neon-cyan: 220 100% 60%;
-    --neon-magenta: 220 100% 60%;
-    --neon-blue: 220 100% 60%;
-    --ink-blue: 220 100% 60%;
-    --available-green: 142 76% 45%;
-
-    --gradient-neon: linear-gradient(135deg, hsl(220 100% 60%), hsl(220 100% 70%));
-    --gradient-dark: linear-gradient(180deg, hsl(0 0% 4%), hsl(0 0% 7%));
-
-    --glow-cyan: 0 0 30px hsl(220 100% 60% / 0.4);
-    --glow-magenta: 0 0 20px hsl(220 100% 60% / 0.3);
-    --glow-blue: 0 0 40px hsl(220 100% 60% / 0.5);
-
-    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-
-    --grid-line: 220 100% 60% / 0.025;
-    --cinema-background: 0 0% 0%;
-    --cinema-foreground: 0 0% 98%;
-  }
-
-  /* LIGHT */
-  .light {
-    --background: 40 25% 96%;
-    --foreground: 0 0% 8%;
-
+  /* Video-style palette: paper white, ink black, signal red, tag yellow (same in both modes) */
+  :root, .dark, .light {
+    --background: 60 9% 98%;
+    --foreground: 0 0% 7%;
     --card: 0 0% 100%;
-    --card-foreground: 0 0% 8%;
-
+    --card-foreground: 0 0% 7%;
     --popover: 0 0% 100%;
-    --popover-foreground: 0 0% 8%;
-
-    --primary: 220 100% 50%;
+    --popover-foreground: 0 0% 7%;
+    --primary: 0 92% 47%;
     --primary-foreground: 0 0% 100%;
-
-    --secondary: 0 0% 12%;
-    --secondary-foreground: 0 0% 100%;
-
-    --muted: 40 15% 92%;
-    --muted-foreground: 0 0% 35%;
-
-    --accent: 220 100% 50%;
-    --accent-foreground: 0 0% 100%;
-
-    --destructive: 0 85% 55%;
+    --secondary: 0 0% 7%;
+    --secondary-foreground: 60 9% 98%;
+    --muted: 60 5% 93%;
+    --muted-foreground: 0 0% 38%;
+    --accent: 43 96% 52%;
+    --accent-foreground: 0 0% 7%;
+    --destructive: 0 85% 50%;
     --destructive-foreground: 0 0% 100%;
-
-    --border: 0 0% 86%;
-    --input: 40 15% 92%;
-    --ring: 220 100% 50%;
-
-    --neon-cyan: 220 100% 50%;
-    --neon-magenta: 220 100% 50%;
-    --neon-blue: 220 100% 50%;
-    --ink-blue: 220 100% 50%;
-    --available-green: 142 76% 38%;
-
-    --gradient-neon: linear-gradient(135deg, hsl(220 100% 50%), hsl(220 100% 60%));
-    --gradient-dark: linear-gradient(180deg, hsl(40 25% 96%), hsl(0 0% 100%));
-
-    --glow-cyan: 0 0 30px hsl(220 100% 50% / 0.25);
-    --glow-magenta: 0 0 20px hsl(220 100% 50% / 0.2);
-    --glow-blue: 0 0 40px hsl(220 100% 50% / 0.35);
-
-    --grid-line: 220 100% 50% / 0.045;
+    --border: 0 0% 88%;
+    --input: 60 5% 93%;
+    --ring: 0 92% 47%;
+    --radius: 0.75rem;
+    --neon-cyan: 0 92% 47%;
+    --neon-magenta: 0 92% 47%;
+    --neon-blue: 0 92% 47%;
+    --ink-blue: 0 92% 47%;
+    --available-green: 142 70% 38%;
+    --gradient-neon: linear-gradient(135deg, hsl(0 92% 47%), hsl(0 92% 55%));
+    --gradient-dark: linear-gradient(180deg, hsl(60 9% 98%), hsl(0 0% 100%));
+    --glow-cyan: none;
+    --glow-magenta: none;
+    --glow-blue: 0 10px 30px -12px hsl(0 0% 0% / 0.25);
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --grid-line: 0 0% 0% / 0;
+    --cinema-background: 60 9% 98%;
+    --cinema-foreground: 0 0% 7%;
   }
 }
 
@@ -125,7 +64,7 @@
   body {
     @apply bg-background text-foreground;
     overflow-x: clip;
-    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
     font-feature-settings: "ss01", "cv01";
     -webkit-font-smoothing: antialiased;
   }
@@ -161,16 +100,17 @@
 
   /* Display typography helpers */
   .font-display {
-    font-family: 'Inter', sans-serif;
-    font-weight: 900;
-    letter-spacing: -0.04em;
+    font-family: 'Archivo Black', Impact, sans-serif;
+    font-weight: 400;
+    letter-spacing: -0.02em;
     line-height: 0.85;
   }
 
   .font-handwritten {
-    font-family: 'Permanent Marker', 'Caveat', cursive;
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
     font-weight: 400;
-    letter-spacing: 0.01em;
+    letter-spacing: -0.01em;
+    color: hsl(var(--primary));
   }
 
   .font-mono-tech {
@@ -179,18 +119,18 @@
 
   /* Inky blue handwritten text */
   .ink-text {
-    font-family: 'Permanent Marker', cursive;
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
     color: hsl(var(--ink-blue));
     transform: rotate(-2deg);
     display: inline-block;
   }
 
   .glow-text {
-    text-shadow: 0 0 20px hsl(var(--primary) / 0.4);
+    text-shadow: none;
   }
 
   .glow-text-magenta {
-    text-shadow: 0 0 20px hsl(var(--primary) / 0.4);
+    text-shadow: none;
   }
 
   /* Outlined display text */

@@ -6,32 +6,18 @@ interface ChapterDividerProps {
   subtitle?: string;
 }
 
-const ChapterDivider = ({ chapter, title, subtitle }: ChapterDividerProps) => {
-  return (
-    <ScrollReveal direction="scale">
-      <div className="relative py-20 md:py-28 flex items-center justify-center overflow-hidden">
-        <div className="absolute left-0 top-1/2 w-1/4 h-px bg-gradient-to-r from-transparent to-primary/60" />
-        <div className="absolute right-0 top-1/2 w-1/4 h-px bg-gradient-to-l from-transparent to-primary/60" />
-
-        <div className="relative z-10 text-center px-5 sm:px-8 max-w-full">
-          <span className="block font-mono-tech text-[10px] tracking-[0.5em] uppercase text-primary/70 mb-4">
-            ● Chapter {String(chapter).padStart(2, "0")}
-          </span>
-          <h2 className="font-display text-[clamp(2.25rem,12vw,3rem)] md:text-7xl break-words lg:text-8xl text-foreground leading-[0.9]">
-            {title.toUpperCase()}
-          </h2>
-          {subtitle && (
-            <p
-              className="mt-4 font-handwritten text-2xl md:text-3xl text-primary inline-block"
-              style={{ transform: "rotate(-2deg)" }}
-            >
-              {subtitle}
-            </p>
-          )}
-        </div>
-      </div>
-    </ScrollReveal>
-  );
-};
+/** Video-style divider: small plain line + a tilted yellow tag, like the "I help ___" scene. */
+const ChapterDivider = ({ chapter, title, subtitle }: ChapterDividerProps) => (
+  <ScrollReveal direction="scale">
+    <div className="flex min-h-[60svh] flex-col items-center justify-center gap-5 px-5 py-20 text-center">
+      <span className="text-sm text-muted-foreground md:text-base">
+        {String(chapter).padStart(2, "0")} — {subtitle ? <>{subtitle.replace(/\.+$/, "")}<span className="text-primary">.</span></> : null}
+      </span>
+      <h2 className="inline-block -rotate-3 rounded-lg bg-accent px-5 py-2 font-display text-[clamp(2rem,10vw,5.5rem)] leading-none text-accent-foreground shadow-[0_10px_24px_-10px_hsl(var(--foreground)/0.4)] transition-transform duration-500 hover:rotate-0">
+        {title}
+      </h2>
+    </div>
+  </ScrollReveal>
+);
 
 export default ChapterDivider;
