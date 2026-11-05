@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from "react";
 
 export const TICKER = ["C++", "AI", "WEB DEV", "ROBOTICS", "UNITY GAMES", "VIDEO", "DESIGN", "MOTION"];
 const HELP = ["Students", "SAT Learners", "Schools", "Robotics Teams", "Startups", "Brands", "Game Developers", "AI Builders", "Video Editors"];
-const WORDS = ["code", "AI", "design", "video", "robotics", "C++", "web", "games", "motion", "SAT", "brand", "edit", "unity", "python"];
+const WORDS = ["hola", "bonjour", "привет", "hello", "ciao", "こんにちは", "olá", "أهلا", "hallo", "merhaba", "namaste", "salut"];
 
 export const Ticker = () => (
   <div className="w-full overflow-hidden border-y-2 border-reel-ink bg-reel-ink py-2.5">
@@ -45,7 +45,7 @@ const SiteHero = () => {
   const conv = ease(seg(p, 0, 0.1));          // words converge
   const hello = seg(p, 0.08, 0.13);           // hello appears
   const grow = ease(seg(p, 0.13, 0.24));      // hello grows
-  const red = ease(seg(p, 0.25, 0.33));       // red wipes up
+  const red = Math.pow(seg(p, 0.24, 0.34), 2);       // red wipes up
   const intro = ease(seg(p, 0.3, 0.4));       // I'm Mohamed rises
   const egypt = back(seg(p, 0.38, 0.44));     // Egypt pops
   const tick = ease(seg(p, 0.4, 0.46));       // ticker slides in
@@ -56,28 +56,31 @@ const SiteHero = () => {
   const help = ease(seg(p, 0.8, 0.85));       // I help
 
   return (
-    <section id="top" ref={ref} className="relative font-reel" style={{ height: "700vh" }} aria-label="Intro">
+    <section id="top" ref={ref} className="relative font-reel" style={{ height: "600vh" }} aria-label="Intro">
       <div className="sticky top-0 h-[100svh] overflow-hidden bg-reel-paper">
 
-        {/* 1: scattered words converge to centre */}
+        {/* 1: "hello" in many languages drift as a loose cluster, then collapse into one word */}
         <div className="absolute inset-0 flex items-center justify-center" style={{ opacity: 1 - hello }}>
           {WORDS.map((w, i) => {
-            const x = ((i * 37) % 80) - 40, y = ((i * 53) % 70) - 35, r = (i % 5) * 9 - 18;
+            const ang = (i / WORDS.length) * Math.PI * 2;
+            const rad = 14 + (i % 3) * 6;
+            const drift = 1 - conv;
+            const x = (Math.cos(ang) * rad - 18) * drift, y = (Math.sin(ang) * rad * 0.7 - 22) * drift;
             return (
-              <span key={w} className="absolute text-xs text-reel-ink/50 will-change-transform md:text-sm"
-                style={{ transform: `translate(${x * (1 - conv)}vw, ${y * (1 - conv)}vh) rotate(${r * (1 - conv)}deg)` }}>{w}</span>
+              <span key={w} className="absolute text-[11px] text-reel-ink/45 will-change-transform md:text-sm"
+                style={{ transform: `translate(${x}vw, ${y}vh) rotate(${(i % 2 ? 6 : -6) * drift}deg) scale(${1 - conv * 0.3})`, filter: `blur(${conv > 0.8 ? (conv - 0.8) * 10 : 0}px)` }}>{w}</span>
             );
           })}
         </div>
 
         {/* 2: hello */}
-        <div className="absolute inset-0 flex items-center justify-center" style={{ opacity: hello * (1 - red) }}>
+        <div className="absolute inset-0 flex items-center justify-center" style={{ opacity: hello * (1 - c((red - 0.5) * 2)) }}>
           <h1 className="font-black leading-none tracking-tighter will-change-transform"
-            style={{ fontSize: "clamp(2rem,9vw,4rem)", transform: `scale(${1 + grow * 3.2})`, color: `hsl(var(--reel-ink) / ${1 - grow * 0.3})` }}>hello</h1>
+            style={{ fontSize: "clamp(1.6rem,7vw,3.5rem)", transform: `scale(${1 + grow * 2.6})`, color: `hsl(var(--reel-ink) / ${1 - seg(p, 0.2, 0.26) * 0.65})` }}>hello</h1>
         </div>
 
         {/* 3: red stage */}
-        <div className="absolute inset-0 bg-reel-red will-change-transform" style={{ transform: `translateY(${(1 - red) * 100 - out * 100}%)` }}>
+        <div className="absolute inset-0 bg-reel-red" style={{ clipPath: `circle(${red * 150}vmax at 50% 50%)`, transform: `translateY(${-out * 100}%)` }}>
           <div className="absolute inset-0 flex flex-col items-center justify-center gap-8" style={{ transform: `translateY(${-lift * 38}vh)`, opacity: 1 - seg(p, 0.52, 0.58) }}>
             <p className="max-w-[20ch] px-4 text-center text-2xl font-black leading-tight text-reel-paper md:text-5xl"
               style={{ transform: `translateY(${(1 - intro) * 60}px)`, opacity: intro }}>
