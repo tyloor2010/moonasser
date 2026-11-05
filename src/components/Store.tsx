@@ -7,8 +7,8 @@ import essayCover from "@/assets/designs/design-462.webp.asset.json";
 export const STORE_URL = "https://moonasser.gumroad.com/";
 
 const products = [
-  { title: "How to Get 1300+ on the SAT", blurb: "Worked examples, Desmos tricks and an eight-week plan.", tag: "SAT Guide", image: satCover.url },
-  { title: "How to Write a Perfect Essay", blurb: "A fully annotated essay, templates, worksheets and a one-page checklist.", tag: "Writing Guide", image: essayCover.url },
+  { title: "How to Get 1300+ on the SAT", blurb: "Worked examples, Desmos tricks and an eight-week plan.", tag: "SAT Guide", url: "https://moonasser.gumroad.com/l/upechg", image: satCover.url },
+  { title: "How to Write a Perfect Essay", blurb: "A fully annotated essay, templates, worksheets and a one-page checklist.", tag: "Writing Guide", url: "https://moonasser.gumroad.com/l/ztinid", image: essayCover.url },
 ];
 
 const Store = () => (
@@ -30,7 +30,7 @@ const Store = () => (
       <div className="mt-10 grid gap-6 md:grid-cols-2">
         {products.map((p, i) => (
           <ScrollReveal key={p.title}>
-            <a href={STORE_URL} target="_blank" rel="noopener noreferrer" className="group block border border-border bg-card transition-colors hover:border-primary">
+            <a href={p.url} target="_blank" rel="noopener noreferrer" className="group block border border-border bg-card transition-colors hover:border-primary">
               <div className="aspect-video overflow-hidden bg-muted/30">
                 <img src={p.image} alt={p.title} loading="lazy" decoding="async" className="h-full w-full object-cover transition-transform duration-500 motion-safe:group-hover:scale-[1.03]" />
               </div>
@@ -51,7 +51,7 @@ const Store = () => (
         <Button size="lg" asChild>
           <a href={STORE_URL} target="_blank" rel="noopener noreferrer"><ShoppingBag />Visit my Gumroad store</a>
         </Button>
-        <span className="font-handwritten text-xl text-muted-foreground" dir="rtl">حاجات عملتها بإيدي</span>
+        <span className="font-handwritten text-xl text-muted-foreground">Handmade by me</span>
       </div>
     </div>
   </section>
