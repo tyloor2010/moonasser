@@ -1,0 +1,103 @@
+import siderEduLogo from "@/assets/projects/sideredu-logo.webp";
+import mousasatLogo from "@/assets/projects/mousasat-logo.webp";
+import realsatprepLogoAsset from "@/assets/projects/realsatprep-logo-yellow.webp.asset.json";
+import siderIgcseLogo from "@/assets/projects/siderigcse-logo.webp";
+import stemEduLogoAsset from "@/assets/projects/stem-edu-logo.webp.asset.json";
+import fireharmonizeAsset from "@/assets/projects/fireharmonize-square.webp.asset.json";
+import stemEgyptHubAsset from "@/assets/projects/stem-egypt-hub.webp.asset.json";
+import visiontrackAsset from "@/assets/projects/visiontrack-ai-logo.jpg.asset.json";
+import visiontrackV2Asset from "@/assets/projects/visiontrack-ai-v2-logo.png.asset.json";
+
+export type Project = { title: string; category: string; description: string; detailedDescription: string; image: string; imageBg: string; tools: string[]; link?: string };
+
+export const PROJECTS: Project[] = [
+    {
+      title: "VisionTrack AI",
+      category: "AI / Computer Vision",
+      description: "Finding missing persons faster, smarter, safer — built for ITC-Egypt 2026.",
+      detailedDescription: "VisionTrack AI is my project for the International Telecommunication Conference (ITC-Egypt 2026), hosted by the Air Defence College. It uses AI and computer vision to help find missing persons faster, smarter, and safer — turning camera feeds and data into real leads when every minute matters.",
+      image: visiontrackAsset.url,
+      imageBg: "bg-black",
+      tools: ["AI", "Computer Vision", "Python", "ITC 2026"],
+    },
+    {
+      title: "VisionTrack AI v2",
+      category: "AI / Computer Vision",
+      description: "Search & Match — the next step for VisionTrack.",
+      detailedDescription: "VisionTrack AI v2 is the second generation of my missing-persons search system, upgraded with a Search & Match engine that matches faces and identities across camera feeds in real time — faster results when every second counts.",
+      image: visiontrackV2Asset.url,
+      imageBg: "bg-black",
+      tools: ["AI", "Computer Vision", "Search & Match", "ITC 2026"],
+      link: "https://visiontrack2027.lovable.app/",
+    },
+
+    {
+      title: "SiderEdu",
+      category: "EdTech Platform",
+      description: "An online learning platform — your next step in learning.",
+      detailedDescription: "SiderEdu is an education platform that helps students take their next step in learning. I designed and built the full experience — clean pages, clear navigation, and a look that makes studying feel simple.",
+      image: siderEduLogo,
+      imageBg: "bg-white",
+      link: "https://sideredu.com",
+      tools: ["React", "TypeScript", "Web Platform"],
+    },
+    {
+      title: "MouSaSAT",
+      category: "EdTech Platform",
+      description: "A dedicated SAT preparation website for students aiming high.",
+      detailedDescription: "MouSaSAT is a focused SAT prep site — organized content, practice resources, and a straightforward interface so students can find what they need fast and get to studying.",
+      image: mousasatLogo,
+      imageBg: "bg-black",
+      link: "https://mousasat.com",
+      tools: ["React", "TypeScript", "Web Platform"],
+    },
+    {
+      title: "Real SAT Prep",
+      category: "EdTech Platform",
+      description: "Real practice, real prep — a hub for serious SAT preparation.",
+      detailedDescription: "Real SAT Prep brings practice and preparation together in one place. Built from scratch with a bold, energetic identity that matches how it feels to actually improve your score.",
+      image: realsatprepLogoAsset.url,
+      imageBg: "bg-white",
+      link: "https://realsatprep.com",
+      tools: ["React", "TypeScript", "Web Platform"],
+    },
+    {
+      title: "Sider IGCSE",
+      category: "EdTech Platform",
+      description: "An IGCSE learning companion — your next step in learning.",
+      detailedDescription: "Sider IGCSE is a friendly learning companion for IGCSE students, with a playful mascot-led design that makes revision feel less like a chore and more like a game.",
+      image: siderIgcseLogo,
+      imageBg: "bg-white",
+      link: "https://siderigcse.lovable.app/",
+      tools: ["React", "TypeScript", "Web Platform"],
+    },
+    {
+      title: "STEM Egypt Hub",
+      category: "EdTech Platform",
+      description: "A STEM learning hub for Egyptian secondary students — lessons, question banks, and e-exams.",
+      detailedDescription: "STEM Egypt Hub is an online learning platform for secondary students in Egypt — curriculum-aligned content, video lessons, live classes, a question bank, e-exams, and progress reports for parents.",
+      image: stemEgyptHubAsset.url,
+      imageBg: "bg-white",
+      link: "https://stem-egypt-hub.lovable.app/",
+      tools: ["React", "TypeScript", "Web Platform"],
+    },
+    {
+      title: "Step Education",
+      category: "EdTech Platform",
+      description: "Step by step to your future — an education platform for guided learning.",
+      detailedDescription: "Step Education is an education platform built around one idea: move forward step by step. I designed and built the experience so learners can follow a clear, simple path — step by step to their future.",
+      image: stemEduLogoAsset.url,
+      imageBg: "bg-white",
+      tools: ["React", "TypeScript", "Web Platform"],
+    },
+    {
+      title: "FireHarmonize",
+      category: "Space / Data",
+      description: "NASA Space Apps Challenge 2026 — two satellites, one harmonized fire record.",
+      detailedDescription: "FireHarmonize is my NASA Space Apps Challenge 2026 project. It transforms authentic MODIS and VIIRS active-fire observations into a transparent, harmonized fire map — two satellites, one common view of fire activity around the planet.",
+      image: fireharmonizeAsset.url,
+      imageBg: "bg-white",
+      link: "https://nasacompetition.lovable.app/",
+      tools: ["NASA Space Apps", "MODIS × VIIRS", "Data"],
+    },
+  ];

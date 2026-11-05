@@ -401,3 +401,17 @@
 .designs-work { break-inside: avoid; margin-bottom: 32px; content-visibility: auto; contain-intrinsic-size: auto 840px; }
 @media (max-width: 639px) { .designs-grid { columns: 1; } }
 @media (prefers-reduced-motion: reduce) { .design-folder *, .designs-work img { transition: none; } }
+
+/* Entrance animations (Intro) */
+@keyframes intro-converge { from { transform: translate(var(--x), var(--y)) rotate(var(--r)); opacity: 0; } 30% { opacity: 1; } to { transform: translate(0,0) rotate(0); opacity: 0; } }
+.intro-converge { animation: intro-converge .75s cubic-bezier(.6,0,.4,1) forwards; }
+@keyframes intro-rise { from { transform: translateY(40px); opacity: 0; } to { transform: none; opacity: 1; } }
+.intro-rise { animation: intro-rise .6s cubic-bezier(.2,1,.3,1) both; }
+@keyframes intro-pop { 0%,40% { transform: scale(0) rotate(-12deg); } 75% { transform: scale(1.2) rotate(-3deg); } to { transform: scale(1) rotate(-3deg); } }
+.intro-pop { animation: intro-pop .8s cubic-bezier(.2,1.4,.4,1) both; }
+@keyframes intro-slam { from { transform: scale(.3) rotate(-14deg); opacity: 0; } 60% { transform: scale(1.12) rotate(2deg); opacity: 1; } to { transform: scale(1) rotate(-2deg); } }
+.intro-slam { animation: intro-slam .7s cubic-bezier(.2,1.3,.4,1) .25s both; }
+@keyframes intro-drop { from { transform: translateY(-60vh) rotate(25deg); opacity: 0; } 70% { transform: translateY(6px) rotate(var(--r)); opacity: 1; } to { transform: rotate(var(--r)); opacity: 1; } }
+.intro-drop { animation: intro-drop .55s cubic-bezier(.3,1.2,.5,1) both; }
+@keyframes intro-ticker { to { transform: translateX(-33.333%); } }
+.intro-ticker { animation: intro-ticker 6s linear infinite; }
