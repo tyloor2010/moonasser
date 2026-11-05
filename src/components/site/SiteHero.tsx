@@ -84,8 +84,8 @@ const SiteHero = () => {
 
         {/* 2: hello */}
         <div className="absolute inset-0 flex items-center justify-center" style={{ opacity: hello * (1 - c((red - 0.5) * 2)) }}>
-          <h1 className="font-black leading-none tracking-tighter will-change-transform"
-            style={{ fontSize: "clamp(1.6rem,7vw,3.5rem)", transform: `scale(${1 + grow * 3.4})`, color: `hsl(var(--reel-ink) / ${0.55 + seg(p, 0.1, 0.15) * 0.45 - seg(p, 0.23, 0.27) * 0.65})` }}>hello</h1>
+          <h1 className="font-black leading-none tracking-tighter"
+            style={{ fontSize: "clamp(7rem,30vw,15.4rem)", transform: `scale(${(1 + grow * 3.4) / 4.4})`, color: `hsl(var(--reel-ink) / ${0.55 + seg(p, 0.1, 0.15) * 0.45 - seg(p, 0.23, 0.27) * 0.65})` }}>hello</h1>
         </div>
 
         {/* 3: red stage */}
