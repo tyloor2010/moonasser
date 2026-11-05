@@ -95,7 +95,7 @@ const SiteHero = () => {
               style={{ transform: `translateY(${(1 - intro) * 60}px)`, opacity: intro }}>
               I'm Mohamed — a creative developer, video editor &amp; graphic designer
               <span className="mt-2 block">based in <span className="ml-1 inline-block rounded-md border-2 border-reel-ink bg-reel-yellow px-2 py-0.5 text-reel-ink shadow-[3px_3px_0_hsl(var(--reel-ink))]"
-                style={{ transform: `scale(${egypt}) rotate(-3deg)` }}>Cairo</span></span>
+                style={{ transform: `scale(${egypt}) rotate(-3deg)` }}>Alex</span></span>
             </p>
             <div className="w-full" style={{ transform: `translateX(${(1 - tick) * 100}%)` }}><Ticker /></div>
           </div>
