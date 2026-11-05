@@ -4,8 +4,9 @@ import "./index.css";
 import Lenis from "lenis";
 
 // Buttery wheel/trackpad scrolling on laptops; phones keep native touch scrolling.
-if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-  const lenis = new Lenis({ lerp: 0.1, wheelMultiplier: 1, syncTouch: false });
+let lenis: Lenis | null = null;
+if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches && window.matchMedia("(pointer: fine)").matches) {
+  lenis = new Lenis({ lerp: 0.12, wheelMultiplier: 0.9, touchMultiplier: 1, syncTouch: false });
   const raf = (t: number) => { lenis.raf(t); requestAnimationFrame(raf); };
   requestAnimationFrame(raf);
   (window as unknown as { __lenis?: Lenis }).__lenis = lenis;
@@ -25,12 +26,13 @@ document.addEventListener("click", (e) => {
   const top = el.getBoundingClientRect().top + window.scrollY;
   const far = Math.abs(top - window.scrollY) > window.innerHeight * 1.5;
   history.replaceState(null, "", `#${id}`);
-  if (!far) return window.scrollTo({ top, behavior: "smooth" });
+  if (!far) return lenis ? lenis.scrollTo(top) : window.scrollTo({ top, behavior: "smooth" });
   const root = document.getElementById("root")!;
   root.style.transition = "opacity 140ms ease";
   root.style.opacity = "0";
   setTimeout(() => {
-    window.scrollTo({ top, behavior: "instant" as ScrollBehavior });
+    if (lenis) lenis.scrollTo(top, { immediate: true });
+    else window.scrollTo({ top, behavior: "instant" as ScrollBehavior });
     requestAnimationFrame(() => { root.style.opacity = "1"; });
   }, 140);
 });

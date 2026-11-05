@@ -33,23 +33,26 @@ const SiteHero = () => {
   useEffect(() => {
     // Smoothed scrubbing: the animation eases toward the scroll position
     // instead of jumping with every flick, so phone swipes feel calm.
-    let raf = 0, target = 0, cur = 0;
+    // Laptops already glide via the page smoother, so only touch screens get extra easing.
+    const k = (window as unknown as { __lenis?: unknown }).__lenis ? 1 : 0.3;
+    let raf = 0, target = 0, cur = 0, shown = -1, total = 1;
+    const measure = () => { const el = ref.current; if (el) total = Math.max(1, el.offsetHeight - window.innerHeight); };
     const read = () => {
       const el = ref.current; if (!el) return;
-      const total = el.offsetHeight - window.innerHeight;
       target = c(-el.getBoundingClientRect().top / total);
     };
     const loop = () => {
-      cur += (target - cur) * 0.22; if (Math.abs(target - cur) < 0.0005) cur = target;
-      if (Math.abs(target - cur) < 0.0005) cur = target;
-      setP(cur);
+      cur += (target - cur) * k;
+      if (Math.abs(target - cur) < 0.0004) cur = target;
+      if (Math.abs(cur - shown) > 0.0003 || cur === target) { shown = cur; setP(cur); }
       raf = cur === target ? 0 : requestAnimationFrame(loop);
     };
     const on = () => { read(); if (!raf) raf = requestAnimationFrame(loop); };
-    read(); cur = target; setP(cur);
+    const onResize = () => { measure(); on(); };
+    measure(); read(); cur = target; setP(cur);
     window.addEventListener("scroll", on, { passive: true });
-    window.addEventListener("resize", on);
-    return () => { window.removeEventListener("scroll", on); window.removeEventListener("resize", on); cancelAnimationFrame(raf); };
+    window.addEventListener("resize", onResize);
+    return () => { window.removeEventListener("scroll", on); window.removeEventListener("resize", onResize); cancelAnimationFrame(raf); };
   }, []);
 
   // timeline
