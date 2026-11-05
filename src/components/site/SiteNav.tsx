@@ -13,6 +13,10 @@ const SiteNav = () => {
     window.addEventListener("scroll", on, { passive: true });
     return () => window.removeEventListener("scroll", on);
   }, []);
+  useEffect(() => {
+    document.body.style.overflow = open ? "hidden" : "";
+    return () => { document.body.style.overflow = ""; };
+  }, [open]);
   return (
     <header className={`fixed inset-x-0 top-0 z-50 border-b-2 border-reel-ink bg-reel-paper font-reel transition-[transform,opacity] duration-300 ${shown || open ? "translate-y-0 opacity-100" : "-translate-y-full opacity-0"}`}>
       <div className="mx-auto flex h-14 max-w-6xl items-center justify-between px-4">
@@ -26,7 +30,7 @@ const SiteNav = () => {
         <button onClick={() => setOpen(!open)} className="text-sm font-black text-reel-ink md:hidden" aria-label="Menu">{open ? "close" : "menu"}</button>
       </div>
       {open && (
-        <nav className="flex flex-col border-t-2 border-reel-ink bg-reel-red px-4 py-6 md:hidden">
+        <nav className="flex h-[calc(100svh-3.5rem)] flex-col justify-center overflow-y-auto border-t-2 border-reel-ink bg-reel-red px-6 py-6 md:hidden">
           {[...links, ["Contact", "#contact"] as const].map(([l, h], i) => {
             const cls = "intro-rise py-2 text-4xl font-black text-reel-paper";
             const st = { animationDelay: `${i * 50}ms` };
