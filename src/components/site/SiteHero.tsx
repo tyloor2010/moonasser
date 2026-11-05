@@ -2,7 +2,11 @@ import { useEffect, useRef, useState } from "react";
 
 export const TICKER = ["C++", "AI", "WEB DEV", "ROBOTICS", "UNITY GAMES", "VIDEO", "DESIGN", "MOTION"];
 const HELP = ["Students", "SAT Learners", "Schools", "Robotics Teams", "Startups", "Brands", "Game Developers", "AI Builders", "Video Editors"];
-const WORDS = ["hola", "bonjour", "привет", "hello", "ciao", "こんにちは", "olá", "أهلا", "hallo", "merhaba", "namaste", "salut"];
+// [word, x, y] offsets in vmin around the centre, traced from the reference video
+const CLUSTER: [string, number, number][] = [
+  ["أهلا", -9, -14], ["hola", -24, -8], ["bonjour", 22, -10], ["hallo", -34, 2],
+  ["привет", 34, -2], ["ciao", -20, 7], ["こんにちは", 20, 9], ["olá", 12, 14], ["hello", -2, 0],
+];
 
 export const Ticker = () => (
   <div className="w-full overflow-hidden border-y-2 border-reel-ink bg-reel-ink py-2.5">
@@ -49,10 +53,10 @@ const SiteHero = () => {
   }, []);
 
   // timeline
-  const conv = ease(seg(p, 0, 0.1));          // words converge
-  const hello = seg(p, 0.08, 0.13);           // hello appears
-  const grow = ease(seg(p, 0.13, 0.24));      // hello grows
-  const red = Math.pow(seg(p, 0.24, 0.34), 2);       // red wipes up
+  const conv = ease(seg(p, 0.01, 0.12));          // words converge
+  const hello = seg(p, 0.1, 0.13);           // hello appears
+  const grow = ease(seg(p, 0.17, 0.25));      // hello grows
+  const red = Math.pow(seg(p, 0.26, 0.34), 1.6);       // red wipes up
   const intro = ease(seg(p, 0.3, 0.4));       // I'm Mohamed rises
   const egypt = back(seg(p, 0.38, 0.44));     // Egypt pops
   const tick = ease(seg(p, 0.4, 0.46));       // ticker slides in
@@ -66,24 +70,22 @@ const SiteHero = () => {
     <section id="top" ref={ref} className="relative h-[1100vh] font-reel md:h-[650vh]" aria-label="Intro">
       <div className="sticky top-0 h-[100svh] overflow-hidden bg-reel-paper">
 
-        {/* 1: "hello" in many languages drift as a loose cluster, then collapse into one word */}
-        <div className="absolute inset-0 flex items-center justify-center" style={{ opacity: seg(p, 0.005, 0.03) * (1 - hello) }}>
-          {WORDS.map((w, i) => {
-            const ang = (i / WORDS.length) * Math.PI * 2;
-            const rad = 14 + (i % 3) * 6;
-            const drift = 1 - conv;
-            const x = (Math.cos(ang) * rad - 18) * drift, y = (Math.sin(ang) * rad * 0.7 - 22) * drift;
-            return (
-              <span key={w} className="absolute text-[11px] text-reel-ink/45 will-change-transform md:text-sm"
-                style={{ transform: `translate(${x}vw, ${y}vh) rotate(${(i % 2 ? 6 : -6) * drift}deg) scale(${1 - conv * 0.3})`, filter: `blur(${conv > 0.8 ? (conv - 0.8) * 10 : 0}px)` }}>{w}</span>
-            );
-          })}
+        {/* 1: a fixed cluster of "hello" in many languages fades in wide,
+               then shrinks into the centre and becomes one "hello" (as in the video) */}
+        <div className="absolute inset-0 flex items-center justify-center" style={{ opacity: seg(p, 0.005, 0.035) * (1 - hello) }}>
+          <div className="relative h-0 w-0 will-change-transform"
+            style={{ transform: `translateY(${(1 - conv) * -12}vh) scale(${1.7 - conv * 1.55}) rotate(${(1 - conv) * -4}deg)` }}>
+            {CLUSTER.map(([w, x, y]) => (
+              <span key={w} className="absolute -translate-x-1/2 -translate-y-1/2 whitespace-nowrap text-[11px] text-reel-ink/55"
+                style={{ left: `${x}vmin`, top: `${y}vmin` }}>{w}</span>
+            ))}
+          </div>
         </div>
 
         {/* 2: hello */}
         <div className="absolute inset-0 flex items-center justify-center" style={{ opacity: hello * (1 - c((red - 0.5) * 2)) }}>
           <h1 className="font-black leading-none tracking-tighter will-change-transform"
-            style={{ fontSize: "clamp(1.6rem,7vw,3.5rem)", transform: `scale(${1 + grow * 2.6})`, color: `hsl(var(--reel-ink) / ${1 - seg(p, 0.2, 0.26) * 0.65})` }}>hello</h1>
+            style={{ fontSize: "clamp(1.6rem,7vw,3.5rem)", transform: `scale(${1 + grow * 3.4})`, color: `hsl(var(--reel-ink) / ${0.55 + seg(p, 0.1, 0.15) * 0.45 - seg(p, 0.23, 0.27) * 0.65})` }}>hello</h1>
         </div>
 
         {/* 3: red stage */}
