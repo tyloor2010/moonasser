@@ -18,8 +18,10 @@ const Index = () => {
       <Suspense fallback={<div className="min-h-screen" />}>
         <SiteWork />
         <SiteSkills />
-        <DesignsEntrance />
-        <BookEntrance />
+        <div className="side-by-side grid lg:grid-cols-2">
+          <DesignsEntrance />
+          <BookEntrance />
+        </div>
         <Store />
         <div id="videos" className="scroll-mt-14"><Videos /></div>
         <SiteContact />

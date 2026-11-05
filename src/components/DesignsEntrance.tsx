@@ -28,7 +28,7 @@ const DesignsEntrance = () => {
         <ScrollReveal>
           <div className="flex flex-col items-center gap-6 text-center">
             <span className="font-handwritten text-2xl text-primary md:text-3xl">a different side of me</span>
-            <h2 className="font-display text-5xl leading-none tracking-normal text-foreground sm:text-7xl">MY DESIGNS</h2>
+            <h2 className="font-display text-5xl leading-none tracking-normal text-foreground sm:text-7xl lg:text-6xl xl:text-7xl">MY DESIGNS</h2>
             <Button
               variant="ghost"
               aria-label="Open My Designs"

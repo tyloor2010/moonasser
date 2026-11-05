@@ -23,12 +23,12 @@ const BookEntrance = () => {
   };
 
   return (
-    <section id="book" className="relative scroll-mt-20 border-b border-border py-16 md:py-24">
+    <section id="book" className="relative scroll-mt-20 border-b border-border lg:border-l lg:border-t py-16 md:py-24">
       <div className="container mx-auto px-5">
         <ScrollReveal>
           <div className="flex flex-col items-center gap-6 text-center">
             <span className="font-handwritten text-2xl text-primary md:text-3xl">everything I learned, in one place</span>
-            <h2 className="font-display text-5xl leading-none tracking-normal text-foreground sm:text-7xl">MY BOOK</h2>
+            <h2 className="font-display text-5xl leading-none tracking-normal text-foreground sm:text-7xl lg:text-6xl xl:text-7xl">MY BOOK</h2>
             <Button
               variant="ghost"
               aria-label="Open The Dev Field Book"
