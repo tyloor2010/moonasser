@@ -6,6 +6,16 @@
 /* Bold editorial dark theme — inspired by hand-drawn typographic portfolios */
 
 @layer base {
+  :root {
+    --reel-paper: 60 9% 98%;
+    --reel-ink: 0 0% 7%;
+    --reel-red: 0 92% 47%;
+    --reel-yellow: 43 96% 52%;
+    --reel-green: 130 50% 50%;
+    --reel-chrome: 240 5% 88%;
+    --reel-dark: 90 3% 15%;
+  }
+
   /* DARK (default) */
   :root,
   .dark {

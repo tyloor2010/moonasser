@@ -9,7 +9,7 @@ const Videos = lazy(() => import("@/components/Videos"));
 const Contact = lazy(() => import("@/components/Contact"));
 const Footer = lazy(() => import("@/components/Footer"));
 import Navigation from "@/components/Navigation";
-import Hero from "@/components/Hero";
+import Showreel from "@/components/Showreel";
 import Intro from "@/components/Intro";
 import About from "@/components/About";
 import ChapterDivider from "@/components/ChapterDivider";
@@ -44,7 +44,7 @@ const Index = () => {
       <Navigation />
 
       {/* Prologue */}
-      <Hero />
+      <Showreel />
 
       {/* Chapter 1: The Origin */}
       <ChapterDivider chapter={1} title="The Origin" subtitle="Where curiosity began..." />
