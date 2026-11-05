@@ -5,8 +5,18 @@ import Lenis from "lenis";
 
 // Buttery wheel/trackpad scrolling on laptops; phones keep native touch scrolling.
 let lenis: Lenis | null = null;
-if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches && window.matchMedia("(pointer: fine)").matches) {
-  lenis = new Lenis({ lerp: 0.08, wheelMultiplier: 0.7, touchMultiplier: 1, syncTouch: false });
+// Calm, slower scrolling on laptops (wheel/trackpad) and phones (finger swipes).
+if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+  lenis = new Lenis({
+    lerp: 0.07,
+    wheelMultiplier: 0.5,
+    touchMultiplier: 0.6,
+    syncTouch: true,
+    syncTouchLerp: 0.07,
+    autoToggle: true,
+    // Let menus, pop-ups and the photo viewer scroll on their own.
+    prevent: (node) => !!node.closest?.('[role="dialog"], .fixed, [data-lenis-prevent]'),
+  });
   const raf = (t: number) => { lenis.raf(t); requestAnimationFrame(raf); };
   requestAnimationFrame(raf);
   (window as unknown as { __lenis?: Lenis }).__lenis = lenis;
