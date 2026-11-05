@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 
 const links = [
@@ -7,8 +7,14 @@ const links = [
 
 const SiteNav = () => {
   const [open, setOpen] = useState(false);
+  const [shown, setShown] = useState(() => window.scrollY > 10);
+  useEffect(() => {
+    const on = () => setShown(window.scrollY > 10);
+    window.addEventListener("scroll", on, { passive: true });
+    return () => window.removeEventListener("scroll", on);
+  }, []);
   return (
-    <header className="fixed inset-x-0 top-0 z-50 border-b-2 border-reel-ink bg-reel-paper font-reel">
+    <header className={`fixed inset-x-0 top-0 z-50 border-b-2 border-reel-ink bg-reel-paper font-reel transition-[transform,opacity] duration-300 ${shown || open ? "translate-y-0 opacity-100" : "-translate-y-full opacity-0"}`}>
       <div className="mx-auto flex h-14 max-w-6xl items-center justify-between px-4">
         <a href="#top" className="text-base font-black tracking-tight text-reel-ink">Mohamed<span className="text-reel-red">.</span></a>
         <nav className="hidden items-center gap-6 text-sm font-bold text-reel-ink md:flex">

@@ -60,7 +60,7 @@ const SiteHero = () => {
       <div className="sticky top-0 h-[100svh] overflow-hidden bg-reel-paper">
 
         {/* 1: "hello" in many languages drift as a loose cluster, then collapse into one word */}
-        <div className="absolute inset-0 flex items-center justify-center" style={{ opacity: 1 - hello }}>
+        <div className="absolute inset-0 flex items-center justify-center" style={{ opacity: seg(p, 0.005, 0.03) * (1 - hello) }}>
           {WORDS.map((w, i) => {
             const ang = (i / WORDS.length) * Math.PI * 2;
             const rad = 14 + (i % 3) * 6;
@@ -120,7 +120,6 @@ const SiteHero = () => {
           </div>
         </div>
 
-        <span className="absolute bottom-6 left-1/2 -translate-x-1/2 text-xs text-reel-ink/50" style={{ opacity: 1 - seg(p, 0, 0.04) }}>scroll ↓</span>
       </div>
     </section>
   );
