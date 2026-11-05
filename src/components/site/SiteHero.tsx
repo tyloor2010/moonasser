@@ -40,7 +40,7 @@ const SiteHero = () => {
       target = c(-el.getBoundingClientRect().top / total);
     };
     const loop = () => {
-      cur += (target - cur) * 0.09;
+      cur += (target - cur) * 0.14; if (Math.abs(target - cur) < 0.0005) cur = target;
       if (Math.abs(target - cur) < 0.0005) cur = target;
       setP(cur);
       raf = cur === target ? 0 : requestAnimationFrame(loop);
@@ -67,7 +67,7 @@ const SiteHero = () => {
   const help = ease(seg(p, 0.8, 0.85));       // I help
 
   return (
-    <section id="top" ref={ref} className="relative h-[1100vh] font-reel md:h-[650vh]" aria-label="Intro">
+    <section id="top" ref={ref} className="relative h-[650svh] font-reel md:h-[450vh]" aria-label="Intro">
       <div className="sticky top-0 h-[100svh] overflow-hidden bg-reel-paper">
 
         {/* 1: a fixed cluster of "hello" in many languages fades in wide,
