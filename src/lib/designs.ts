@@ -5,6 +5,11 @@ import d455 from "@/assets/designs/design-455.webp.asset.json";
 import d456 from "@/assets/designs/design-456.webp.asset.json";
 import d457 from "@/assets/designs/design-457.webp.asset.json";
 import d458 from "@/assets/designs/design-458.webp.asset.json";
+import d459 from "@/assets/designs/design-459.webp.asset.json";
+import d460 from "@/assets/designs/design-460.webp.asset.json";
+import d461 from "@/assets/designs/design-461.webp.asset.json";
+import d462 from "@/assets/designs/design-462.webp.asset.json";
+import d463 from "@/assets/designs/design-463.webp.asset.json";
 import d451 from "@/assets/designs/design-451.webp.asset.json";
 import d446 from "@/assets/designs/design-446.webp.asset.json";
 import d447 from "@/assets/designs/design-447.webp.asset.json";
@@ -921,4 +926,9 @@ export const designs: Design[] = [
   { id: "design-456", title: "MouSaSAT — Check Your Work — Story", category: "MouSaSAT Showcase", image: d456.url },
   { id: "design-457", title: "MouSaSAT — Mock Bluebook-Style — Story", category: "MouSaSAT Showcase", image: d457.url },
   { id: "design-458", title: "MouSaSAT — Teacher Code: Pick Your Look — Story", category: "MouSaSAT Showcase", image: d458.url },
+  { id: "design-459", title: "MouSaSAT — October 2026: All 3 Forms", category: "MouSaSAT Showcase", image: d459.url },
+  { id: "design-460", title: "How to Get 1300+ on the SAT — Cover", category: "Creative Posters", image: d460.url },
+  { id: "design-461", title: "How to Get 1300+ on the SAT — Thumbnail", category: "Creative Posters", image: d461.url },
+  { id: "design-462", title: "How to Write a Perfect Essay — Cover", category: "Creative Posters", image: d462.url },
+  { id: "design-463", title: "How to Write a Perfect Essay — Thumbnail", category: "Creative Posters", image: d463.url },
 ];
