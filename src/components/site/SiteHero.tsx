@@ -93,7 +93,7 @@ const SiteHero = () => {
           <div className="absolute inset-0 flex flex-col items-center justify-center gap-8" style={{ transform: `translateY(${-lift * 38}vh)`, opacity: 1 - seg(p, 0.52, 0.58) }}>
             <p className="max-w-[20ch] px-4 text-center text-2xl font-black leading-tight text-reel-paper md:text-5xl"
               style={{ transform: `translateY(${(1 - intro) * 60}px)`, opacity: intro }}>
-              I'm Mohamed — a creative developer, motion graphics editor &amp; creative designer
+              I'm Mohamed — a creative developer, motion graphics creator &amp; creative designer
               <span className="mt-2 block">based in <span className="ml-1 inline-block rounded-md border-2 border-reel-ink bg-reel-yellow px-2 py-0.5 text-reel-ink shadow-[3px_3px_0_hsl(var(--reel-ink))]"
                 style={{ transform: `scale(${egypt}) rotate(-3deg)` }}>Alex</span></span>
             </p>
