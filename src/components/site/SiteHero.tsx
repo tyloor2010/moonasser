@@ -9,9 +9,9 @@ const CLUSTER: [string, number, number][] = [
 ];
 
 export const Ticker = () => (
-  <div className="w-full overflow-hidden border-y-4 border-reel-yellow bg-reel-ink py-3 shadow-[0_6px_0_hsl(var(--reel-ink)/0.35)]">
-    <div className="intro-ticker flex w-max gap-8 whitespace-nowrap font-reel-display text-base uppercase tracking-wide text-reel-paper md:text-xl">
-      {[...TICKER, ...TICKER, ...TICKER].map((t, i) => <span key={i}>{t} <span className="text-reel-yellow">✦</span></span>)}
+  <div className="w-full overflow-hidden border-y-2 border-reel-ink bg-reel-ink py-2.5">
+    <div className="intro-ticker flex w-max gap-8 whitespace-nowrap text-sm font-black text-reel-paper md:text-base">
+      {[...TICKER, ...TICKER, ...TICKER].map((t, i) => <span key={i}>{t} <span className="text-reel-red">✦</span></span>)}
     </div>
   </div>
 );
@@ -97,8 +97,8 @@ const SiteHero = () => {
               <span className="mt-2 block">based in <span className="ml-1 inline-block rounded-md border-2 border-reel-ink bg-reel-yellow px-2 py-0.5 text-reel-ink shadow-[3px_3px_0_hsl(var(--reel-ink))]"
                 style={{ transform: `scale(${egypt}) rotate(-3deg)` }}>Alex</span></span>
             </p>
-            <div className="w-[110%] -rotate-2" style={{ clipPath: `inset(0 ${(1 - tick) * 100}% 0 0)` }}><Ticker /></div>
           </div>
+          <div className="absolute inset-x-0 bottom-0" style={{ opacity: tick * (1 - seg(p, 0.52, 0.58)) }}><Ticker /></div>
 
           <div className="absolute inset-0 flex flex-col items-center justify-center gap-2" style={{ opacity: nja }}>
             <p className="text-2xl font-bold text-reel-paper md:text-4xl" style={{ transform: `translateY(${(1 - nja) * 40}px)` }}>not just another</p>
