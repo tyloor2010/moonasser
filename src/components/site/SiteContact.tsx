@@ -24,7 +24,7 @@ const SiteContact = () => (
         ))}
         <a href={resumeAsset.url} download="Mohamed_Nasser_Resume.pdf" className="rounded-md border-2 border-reel-yellow bg-reel-yellow px-3 py-1.5 text-sm font-black text-reel-ink">Résumé ↓</a>
       </Reveal>
-      <p className="mt-16 text-xs text-reel-paper/40">© {new Date().getFullYear()} Mohamed Nasser — Cairo, Egypt</p>
+      <p className="mt-16 text-xs text-reel-paper/40">© {new Date().getFullYear()} Mohamed Nasser — Alex, Egypt</p>
     </section>
   </>
 );
