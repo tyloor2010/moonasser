@@ -16,7 +16,7 @@ const SiteWork = () => {
             <Reveal key={p.title} anim="intro-drop" delay={(i % 3) * 120} style={{ "--r": "0deg" } as React.CSSProperties}>
               <button onClick={() => setOpen(p)} className="group block w-full overflow-hidden rounded-xl border-2 border-reel-ink bg-reel-paper text-left shadow-[5px_5px_0_hsl(var(--reel-ink))] transition-transform hover:-translate-y-1 hover:shadow-[8px_8px_0_hsl(var(--reel-red))]">
                 <div className={`aspect-square overflow-hidden border-b-2 border-reel-ink ${p.imageBg}`}>
-                  <img src={p.image} alt={p.title} loading="lazy" className="h-full w-full object-contain transition-transform duration-500 group-hover:scale-105" />
+                  <img src={p.image} alt={p.title} loading="lazy" className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105" />
                 </div>
                 <div className="p-4">
                   <span className="text-xs font-black text-reel-red">{String(i + 1).padStart(2, "0")} · {p.category}</span>
