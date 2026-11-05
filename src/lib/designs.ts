@@ -1,6 +1,10 @@
 import d452 from "@/assets/designs/design-452.webp.asset.json";
 import d453 from "@/assets/designs/design-453.webp.asset.json";
 import d454 from "@/assets/designs/design-454.webp.asset.json";
+import d455 from "@/assets/designs/design-455.webp.asset.json";
+import d456 from "@/assets/designs/design-456.webp.asset.json";
+import d457 from "@/assets/designs/design-457.webp.asset.json";
+import d458 from "@/assets/designs/design-458.webp.asset.json";
 import d451 from "@/assets/designs/design-451.webp.asset.json";
 import d446 from "@/assets/designs/design-446.webp.asset.json";
 import d447 from "@/assets/designs/design-447.webp.asset.json";
@@ -913,4 +917,8 @@ export const designs: Design[] = [
   { id: "design-452", title: "MouSaSAT — Share & Earn: 01 — Share, Save, Earn", category: "MouSaSAT Showcase", image: d452.url },
   { id: "design-453", title: "MouSaSAT — Share & Earn: 02 — Twenty for Them, Twenty for You", category: "MouSaSAT Showcase", image: d453.url },
   { id: "design-454", title: "MouSaSAT — Share & Earn: 03 — Your Code, Your Side Hustle", category: "MouSaSAT Showcase", image: d454.url },
+  { id: "design-455", title: "MouSaSAT — Share & Earn: Get Your Code — Story", category: "MouSaSAT Showcase", image: d455.url },
+  { id: "design-456", title: "MouSaSAT — Check Your Work — Story", category: "MouSaSAT Showcase", image: d456.url },
+  { id: "design-457", title: "MouSaSAT — Mock Bluebook-Style — Story", category: "MouSaSAT Showcase", image: d457.url },
+  { id: "design-458", title: "MouSaSAT — Teacher Code: Pick Your Look — Story", category: "MouSaSAT Showcase", image: d458.url },
 ];
