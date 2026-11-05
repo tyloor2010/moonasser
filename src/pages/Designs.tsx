@@ -4,7 +4,6 @@ import { ArrowLeft, ArrowUpRight, ChevronLeft, ChevronRight, FolderOpen } from "
 import { Button } from "@/components/ui/button";
 import { Dialog, DialogContent, DialogTitle } from "@/components/ui/dialog";
 import { designs } from "@/lib/designs";
-import ThemeToggle from "@/components/ThemeToggle";
 
 const Designs = () => {
   const [category, setCategory] = useState("All");
@@ -40,7 +39,7 @@ const Designs = () => {
       <header className="border-b border-border">
         <div className="container mx-auto flex min-h-16 items-center justify-between gap-4 px-5">
           <Button variant="ghost" asChild><Link to="/#designs"><ArrowLeft />Back to portfolio</Link></Button>
-          <div className="flex items-center gap-4"><span className="font-mono-tech text-xs text-muted-foreground">MN</span><ThemeToggle /></div>
+          <div className="flex items-center gap-4"><span className="font-mono-tech text-xs text-muted-foreground">MN</span></div>
         </div>
       </header>
       <main className="container mx-auto px-5 pb-16 pt-12 md:pt-20">

@@ -11,11 +11,8 @@ interface ThemeContextValue {
 const ThemeContext = createContext<ThemeContextValue | undefined>(undefined);
 
 export const ThemeProvider = ({ children }: { children: ReactNode }) => {
-  const [theme, setThemeState] = useState<Theme>(() => {
-    if (typeof window === "undefined") return "dark";
-    const stored = localStorage.getItem("ys-theme") as Theme | null;
-    return stored ?? "dark";
-  });
+  // Dark mode removed: the site is always light.
+  const [theme] = useState<Theme>("light");
 
   useEffect(() => {
     const root = document.documentElement;
@@ -23,13 +20,12 @@ export const ThemeProvider = ({ children }: { children: ReactNode }) => {
     root.classList.add("theme-switching");
     root.classList.remove("light", "dark");
     root.classList.add(theme);
-    localStorage.setItem("ys-theme", theme);
     const t = window.setTimeout(() => root.classList.remove("theme-switching"), 120);
     return () => window.clearTimeout(t);
   }, [theme]);
 
-  const setTheme = (t: Theme) => setThemeState(t);
-  const toggle = () => setThemeState((prev) => (prev === "dark" ? "light" : "dark"));
+  const setTheme = (_t: Theme) => {};
+  const toggle = () => {};
 
   return (
     <ThemeContext.Provider value={{ theme, toggle, setTheme }}>
