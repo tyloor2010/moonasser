@@ -40,7 +40,7 @@ const SiteHero = () => {
       target = c(-el.getBoundingClientRect().top / total);
     };
     const loop = () => {
-      cur += (target - cur) * 0.14; if (Math.abs(target - cur) < 0.0005) cur = target;
+      cur += (target - cur) * 0.22; if (Math.abs(target - cur) < 0.0005) cur = target;
       if (Math.abs(target - cur) < 0.0005) cur = target;
       setP(cur);
       raf = cur === target ? 0 : requestAnimationFrame(loop);

@@ -1,6 +1,15 @@
 import { createRoot } from "react-dom/client";
 import App from "./App.tsx";
 import "./index.css";
+import Lenis from "lenis";
+
+// Buttery wheel/trackpad scrolling on laptops; phones keep native touch scrolling.
+if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+  const lenis = new Lenis({ lerp: 0.1, wheelMultiplier: 1, syncTouch: false });
+  const raf = (t: number) => { lenis.raf(t); requestAnimationFrame(raf); };
+  requestAnimationFrame(raf);
+  (window as unknown as { __lenis?: Lenis }).__lenis = lenis;
+}
 
 createRoot(document.getElementById("root")!).render(<App />);
 
