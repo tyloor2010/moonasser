@@ -27,15 +27,22 @@ const SiteHero = () => {
   const [p, setP] = useState(0);
 
   useEffect(() => {
-    let raf = 0;
-    const tick = () => {
-      raf = 0;
+    // Smoothed scrubbing: the animation eases toward the scroll position
+    // instead of jumping with every flick, so phone swipes feel calm.
+    let raf = 0, target = 0, cur = 0;
+    const read = () => {
       const el = ref.current; if (!el) return;
       const total = el.offsetHeight - window.innerHeight;
-      setP(c(-el.getBoundingClientRect().top / total));
+      target = c(-el.getBoundingClientRect().top / total);
     };
-    const on = () => { if (!raf) raf = requestAnimationFrame(tick); };
-    tick();
+    const loop = () => {
+      cur += (target - cur) * 0.09;
+      if (Math.abs(target - cur) < 0.0005) cur = target;
+      setP(cur);
+      raf = cur === target ? 0 : requestAnimationFrame(loop);
+    };
+    const on = () => { read(); if (!raf) raf = requestAnimationFrame(loop); };
+    read(); cur = target; setP(cur);
     window.addEventListener("scroll", on, { passive: true });
     window.addEventListener("resize", on);
     return () => { window.removeEventListener("scroll", on); window.removeEventListener("resize", on); cancelAnimationFrame(raf); };
@@ -56,7 +63,7 @@ const SiteHero = () => {
   const help = ease(seg(p, 0.8, 0.85));       // I help
 
   return (
-    <section id="top" ref={ref} className="relative font-reel" style={{ height: "600vh" }} aria-label="Intro">
+    <section id="top" ref={ref} className="relative h-[1100vh] font-reel md:h-[650vh]" aria-label="Intro">
       <div className="sticky top-0 h-[100svh] overflow-hidden bg-reel-paper">
 
         {/* 1: "hello" in many languages drift as a loose cluster, then collapse into one word */}
