@@ -6,7 +6,7 @@ import Lenis from "lenis";
 // Buttery wheel/trackpad scrolling on laptops; phones keep native touch scrolling.
 let lenis: Lenis | null = null;
 if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches && window.matchMedia("(pointer: fine)").matches) {
-  lenis = new Lenis({ lerp: 0.12, wheelMultiplier: 0.9, touchMultiplier: 1, syncTouch: false });
+  lenis = new Lenis({ lerp: 0.08, wheelMultiplier: 0.7, touchMultiplier: 1, syncTouch: false });
   const raf = (t: number) => { lenis.raf(t); requestAnimationFrame(raf); };
   requestAnimationFrame(raf);
   (window as unknown as { __lenis?: Lenis }).__lenis = lenis;

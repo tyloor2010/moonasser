@@ -34,7 +34,7 @@ const SiteHero = () => {
     // Smoothed scrubbing: the animation eases toward the scroll position
     // instead of jumping with every flick, so phone swipes feel calm.
     // Laptops already glide via the page smoother, so only touch screens get extra easing.
-    const k = (window as unknown as { __lenis?: unknown }).__lenis ? 1 : 0.3;
+    const k = (window as unknown as { __lenis?: unknown }).__lenis ? 0.2 : 0.14;
     let raf = 0, target = 0, cur = 0, shown = -1, total = 1;
     const measure = () => { const el = ref.current; if (el) total = Math.max(1, el.offsetHeight - window.innerHeight); };
     const read = () => {
@@ -70,7 +70,7 @@ const SiteHero = () => {
   const help = ease(seg(p, 0.8, 0.85));       // I help
 
   return (
-    <section id="top" ref={ref} className="relative h-[650svh] font-reel md:h-[450vh]" aria-label="Intro">
+    <section id="top" ref={ref} className="relative h-[950svh] font-reel md:h-[650vh]" aria-label="Intro">
       <div className="sticky top-0 h-[100svh] overflow-hidden bg-reel-paper">
 
         {/* 1: a fixed cluster of "hello" in many languages fades in wide,
