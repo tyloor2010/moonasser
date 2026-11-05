@@ -1,6 +1,5 @@
-import { useState, Suspense } from "react";
+import { Suspense } from "react";
 import { lazyWithRetry as lazy } from "@/lib/lazyWithRetry";
-import Intro from "@/components/Intro";
 import SiteNav from "@/components/site/SiteNav";
 import SiteHero from "@/components/site/SiteHero";
 const SiteWork = lazy(() => import("@/components/site/SiteWork"));
@@ -12,10 +11,8 @@ const Videos = lazy(() => import("@/components/Videos"));
 const SiteContact = lazy(() => import("@/components/site/SiteContact"));
 
 const Index = () => {
-  const [introDone, setIntroDone] = useState(() => window.location.hash !== "");
   return (
     <div className="relative bg-reel-paper">
-      {!introDone && <Intro onComplete={() => setIntroDone(true)} />}
       <SiteNav />
       <SiteHero />
       <Suspense fallback={<div className="min-h-screen" />}>

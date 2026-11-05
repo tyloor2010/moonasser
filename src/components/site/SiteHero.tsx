@@ -1,7 +1,8 @@
-import Reveal from "./Reveal";
+import { useEffect, useRef, useState } from "react";
 
 export const TICKER = ["C++", "AI", "WEB DEV", "ROBOTICS", "UNITY GAMES", "VIDEO", "DESIGN", "MOTION"];
 const HELP = ["Students", "SAT Learners", "Schools", "Robotics Teams", "Startups", "Brands", "Game Developers", "AI Builders", "Video Editors"];
+const WORDS = ["code", "AI", "design", "video", "robotics", "C++", "web", "games", "motion", "SAT", "brand", "edit", "unity", "python"];
 
 export const Ticker = () => (
   <div className="w-full overflow-hidden border-y-2 border-reel-ink bg-reel-ink py-2.5">
@@ -11,47 +12,115 @@ export const Ticker = () => (
   </div>
 );
 
-const SiteHero = () => (
-  <>
-    {/* hello */}
-    <section id="top" className="flex min-h-[100svh] flex-col items-center justify-center bg-reel-paper px-4 pt-14 text-center font-reel">
-      <h1 className="intro-rise text-[26vw] font-black leading-none tracking-tighter text-reel-ink md:text-[16vw]">hello</h1>
-      <p className="intro-rise mt-4 text-sm text-reel-ink/60" style={{ animationDelay: "400ms" }}>scroll ↓</p>
-    </section>
+const c = (v: number) => Math.min(1, Math.max(0, v));
+/** map progress p from [a,b] to 0..1 */
+const seg = (p: number, a: number, b: number) => c((p - a) / (b - a));
+const ease = (t: number) => 1 - Math.pow(1 - t, 3);
+const back = (t: number) => { const s = 1.7; t = t - 1; return t * t * ((s + 1) * t + s) + 1; };
 
-    {/* red: I'm Mohamed + ticker + partner */}
-    <section className="flex min-h-[100svh] flex-col items-center justify-center gap-10 bg-reel-red py-20 font-reel">
-      <Reveal className="max-w-[20ch] px-4 text-center text-3xl font-black leading-tight text-reel-paper md:text-6xl">
-        I'm Mohamed — a creative developer, video editor &amp; graphic designer
-        <span className="mt-3 block">based in <Reveal anim="intro-pop" delay={500} className="inline-block -rotate-3 rounded-md border-2 border-reel-ink bg-reel-yellow px-3 py-0.5 text-reel-ink shadow-[3px_3px_0_hsl(var(--reel-ink))]">Egypt</Reveal></span>
-      </Reveal>
-      <Ticker />
-      <div className="flex flex-col items-center gap-2">
-        <Reveal className="text-2xl font-bold text-reel-paper md:text-4xl">not just another</Reveal>
-        <Reveal anim="intro-slam" className="relative rounded-md border-2 border-reel-ink bg-reel-paper px-6 py-2 shadow-[5px_5px_0_hsl(var(--reel-ink))]">
-          <span className="absolute -top-5 left-0 text-xs font-bold text-reel-paper">YOUR</span>
-          <span className="font-reel-display text-3xl text-[hsl(220_80%_45%)] md:text-6xl">PARTNER</span>
-        </Reveal>
-        <Reveal delay={300} className="mt-6 max-w-md px-6 text-center text-sm text-reel-paper/85 md:text-base">
-          I sell digital products — websites, videos, motion graphics and creative designs. Good enough is never enough.
-        </Reveal>
-      </div>
-    </section>
+/**
+ * Scroll-scrubbed entrance (from Mohamed's preview video). Nothing auto-plays:
+ * every step advances only as the visitor scrolls.
+ */
+const SiteHero = () => {
+  const ref = useRef<HTMLElement>(null);
+  const [p, setP] = useState(0);
 
-    {/* I help */}
-    <section className="flex min-h-[80svh] items-center justify-center bg-reel-paper px-4 py-20 font-reel">
-      <div className="flex flex-col items-start gap-5 md:flex-row">
-        <Reveal className="text-4xl font-black text-reel-ink md:text-6xl">I help</Reveal>
-        <div className="grid grid-cols-2 gap-2.5 sm:grid-cols-3 md:gap-3">
-          {HELP.map((t, i) => (
-            <Reveal key={t} anim="intro-drop" delay={i * 120}
-              className="rounded-md border-2 border-reel-ink bg-reel-yellow px-3 py-2 text-center text-sm font-black text-reel-ink shadow-[3px_3px_0_hsl(var(--reel-ink))] md:text-lg"
-              style={{ "--r": `${(i % 3) * 3 - 3}deg` } as React.CSSProperties}>{t}</Reveal>
-          ))}
+  useEffect(() => {
+    let raf = 0;
+    const tick = () => {
+      raf = 0;
+      const el = ref.current; if (!el) return;
+      const total = el.offsetHeight - window.innerHeight;
+      setP(c(-el.getBoundingClientRect().top / total));
+    };
+    const on = () => { if (!raf) raf = requestAnimationFrame(tick); };
+    tick();
+    window.addEventListener("scroll", on, { passive: true });
+    window.addEventListener("resize", on);
+    return () => { window.removeEventListener("scroll", on); window.removeEventListener("resize", on); cancelAnimationFrame(raf); };
+  }, []);
+
+  // timeline
+  const conv = ease(seg(p, 0, 0.1));          // words converge
+  const hello = seg(p, 0.08, 0.13);           // hello appears
+  const grow = ease(seg(p, 0.13, 0.24));      // hello grows
+  const red = ease(seg(p, 0.25, 0.33));       // red wipes up
+  const intro = ease(seg(p, 0.3, 0.4));       // I'm Mohamed rises
+  const egypt = back(seg(p, 0.38, 0.44));     // Egypt pops
+  const tick = ease(seg(p, 0.4, 0.46));       // ticker slides in
+  const lift = ease(seg(p, 0.5, 0.6));        // intro + ticker move up and out
+  const nja = ease(seg(p, 0.55, 0.62));       // "not just another"
+  const partner = back(seg(p, 0.6, 0.67));    // PARTNER slams
+  const out = ease(seg(p, 0.74, 0.82));       // red slides away
+  const help = ease(seg(p, 0.8, 0.85));       // I help
+
+  return (
+    <section id="top" ref={ref} className="relative font-reel" style={{ height: "700vh" }} aria-label="Intro">
+      <div className="sticky top-0 h-[100svh] overflow-hidden bg-reel-paper">
+
+        {/* 1: scattered words converge to centre */}
+        <div className="absolute inset-0 flex items-center justify-center" style={{ opacity: 1 - hello }}>
+          {WORDS.map((w, i) => {
+            const x = ((i * 37) % 80) - 40, y = ((i * 53) % 70) - 35, r = (i % 5) * 9 - 18;
+            return (
+              <span key={w} className="absolute text-xs text-reel-ink/50 will-change-transform md:text-sm"
+                style={{ transform: `translate(${x * (1 - conv)}vw, ${y * (1 - conv)}vh) rotate(${r * (1 - conv)}deg)` }}>{w}</span>
+            );
+          })}
         </div>
+
+        {/* 2: hello */}
+        <div className="absolute inset-0 flex items-center justify-center" style={{ opacity: hello * (1 - red) }}>
+          <h1 className="font-black leading-none tracking-tighter will-change-transform"
+            style={{ fontSize: "clamp(2rem,9vw,4rem)", transform: `scale(${1 + grow * 3.2})`, color: `hsl(var(--reel-ink) / ${1 - grow * 0.3})` }}>hello</h1>
+        </div>
+
+        {/* 3: red stage */}
+        <div className="absolute inset-0 bg-reel-red will-change-transform" style={{ transform: `translateY(${(1 - red) * 100 - out * 100}%)` }}>
+          <div className="absolute inset-0 flex flex-col items-center justify-center gap-8" style={{ transform: `translateY(${-lift * 38}vh)`, opacity: 1 - seg(p, 0.52, 0.58) }}>
+            <p className="max-w-[20ch] px-4 text-center text-2xl font-black leading-tight text-reel-paper md:text-5xl"
+              style={{ transform: `translateY(${(1 - intro) * 60}px)`, opacity: intro }}>
+              I'm Mohamed — a creative developer, video editor &amp; graphic designer
+              <span className="mt-2 block">based in <span className="ml-1 inline-block rounded-md border-2 border-reel-ink bg-reel-yellow px-2 py-0.5 text-reel-ink shadow-[3px_3px_0_hsl(var(--reel-ink))]"
+                style={{ transform: `scale(${egypt}) rotate(-3deg)` }}>Egypt</span></span>
+            </p>
+            <div className="w-full" style={{ transform: `translateX(${(1 - tick) * 100}%)` }}><Ticker /></div>
+          </div>
+
+          <div className="absolute inset-0 flex flex-col items-center justify-center gap-2" style={{ opacity: nja }}>
+            <p className="text-2xl font-bold text-reel-paper md:text-4xl" style={{ transform: `translateY(${(1 - nja) * 40}px)` }}>not just another</p>
+            <div className="relative rounded-md border-2 border-reel-ink bg-reel-paper px-6 py-2 shadow-[5px_5px_0_hsl(var(--reel-ink))]"
+              style={{ transform: `scale(${partner}) rotate(${-14 + partner * 12}deg)` }}>
+              <span className="absolute -top-5 left-0 text-xs font-bold text-reel-paper">YOUR</span>
+              <span className="font-reel-display text-3xl text-[hsl(220_80%_45%)] md:text-6xl">PARTNER</span>
+            </div>
+            <p className="mt-6 max-w-md px-6 text-center text-sm text-reel-paper/85 md:text-base" style={{ opacity: seg(p, 0.66, 0.72) }}>
+              I sell digital products — websites, videos, motion graphics and creative designs.
+            </p>
+          </div>
+        </div>
+
+        {/* 4: I help + tags drop with scroll */}
+        <div className="absolute inset-0 flex items-center justify-center px-4" style={{ opacity: help }}>
+          <div className="flex flex-col items-start gap-4 md:flex-row">
+            <span className="text-4xl font-black text-reel-ink md:text-6xl">I help</span>
+            <div className="grid grid-cols-2 gap-2.5 sm:grid-cols-3 md:gap-3">
+              {HELP.map((t, i) => {
+                const d = back(seg(p, 0.84 + i * 0.014, 0.88 + i * 0.014));
+                return (
+                  <span key={t} className="rounded-md border-2 border-reel-ink bg-reel-yellow px-3 py-2 text-center text-sm font-black text-reel-ink shadow-[3px_3px_0_hsl(var(--reel-ink))] md:text-lg"
+                    style={{ transform: `translateY(${(1 - d) * -70}vh) rotate(${(1 - d) * 25 + ((i % 3) * 3 - 3)}deg)`, opacity: d > 0 ? 1 : 0 }}>{t}</span>
+                );
+              })}
+            </div>
+          </div>
+        </div>
+
+        <span className="absolute bottom-6 left-1/2 -translate-x-1/2 text-xs text-reel-ink/50" style={{ opacity: 1 - seg(p, 0, 0.04) }}>scroll ↓</span>
       </div>
     </section>
-  </>
-);
+  );
+};
 
 export default SiteHero;
