@@ -11,6 +11,10 @@ import d461 from "@/assets/designs/design-461.webp.asset.json";
 import d462 from "@/assets/designs/design-462.webp.asset.json";
 import d463 from "@/assets/designs/design-463.webp.asset.json";
 import d464 from "@/assets/designs/design-464.webp.asset.json";
+import d465 from "@/assets/designs/design-465.webp.asset.json";
+import d466 from "@/assets/designs/design-466.webp.asset.json";
+import d467 from "@/assets/designs/design-467.webp.asset.json";
+import d468 from "@/assets/designs/design-468.webp.asset.json";
 import d451 from "@/assets/designs/design-451.webp.asset.json";
 import d446 from "@/assets/designs/design-446.webp.asset.json";
 import d447 from "@/assets/designs/design-447.webp.asset.json";
@@ -933,4 +937,8 @@ export const designs: Design[] = [
   { id: "design-462", title: "How to Write a Perfect Essay — Cover", category: "Creative Posters", image: d462.url },
   { id: "design-463", title: "How to Write a Perfect Essay — Thumbnail", category: "Creative Posters", image: d463.url },
   { id: "design-464", title: "MouSaSAT — Give Your Prep a Plan", category: "MouSaSAT Showcase", image: d464.url },
+  { id: "design-465", title: "MouSaSAT — Check. Review. Continue.", category: "MouSaSAT Showcase", image: d465.url },
+  { id: "design-466", title: "MouSaSAT — Your Test. Your Look.", category: "MouSaSAT Showcase", image: d466.url },
+  { id: "design-467", title: "MouSaSAT — Read It. Get It. Use It.", category: "MouSaSAT Showcase", image: d467.url },
+  { id: "design-468", title: "MouSaSAT — Your Prep. Connected.", category: "MouSaSAT Showcase", image: d468.url },
 ];
