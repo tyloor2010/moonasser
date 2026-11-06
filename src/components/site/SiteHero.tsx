@@ -55,6 +55,13 @@ const SiteHero = () => {
     return () => { window.removeEventListener("scroll", on); window.removeEventListener("resize", onResize); cancelAnimationFrame(raf); };
   }, []);
 
+  // tapping the hint nudges the page down a little
+  const nudge = () => {
+    const top = window.scrollY + Math.round(window.innerHeight * 0.55);
+    const l = (window as unknown as { __lenis?: { scrollTo: (t: number) => void } }).__lenis;
+    if (l) l.scrollTo(top); else window.scrollTo({ top, behavior: "smooth" });
+  };
+
   // timeline
   const conv = ease(seg(p, 0.01, 0.12));          // words converge
   const hello = seg(p, 0.1, 0.13);           // hello appears
@@ -130,6 +137,18 @@ const SiteHero = () => {
               })}
             </div>
           </div>
+        </div>
+
+        {/* 0: "scroll down" hint on the blank opening; fades away as soon as you scroll */}
+        <div className="pointer-events-none absolute inset-x-0 bottom-0 flex justify-center pb-[max(1.25rem,env(safe-area-inset-bottom))]"
+          style={{ opacity: 1 - seg(p, 0.008, 0.03) }}>
+          <button type="button" onClick={nudge} className="intro-bob pointer-events-auto flex flex-col items-center gap-1.5 px-4 py-2">
+            <span className="text-[10px] font-black uppercase tracking-[0.32em] text-reel-ink/65 md:text-[11px]">scroll down</span>
+            <svg viewBox="0 0 24 24" className="h-4 w-4 text-reel-red" fill="none" stroke="currentColor" strokeWidth={3}
+              strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+              <path d="M12 4v15" /><path d="M5 13l7 7 7-7" />
+            </svg>
+          </button>
         </div>
 
       </div>

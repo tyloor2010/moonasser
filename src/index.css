@@ -415,3 +415,7 @@
 .intro-drop { animation: intro-drop .55s cubic-bezier(.3,1.2,.5,1) both; }
 @keyframes intro-ticker { to { transform: translateX(-33.333%); } }
 .intro-ticker { animation: intro-ticker 6s linear infinite; }
+/* gentle bob for the "scroll down" hint on the blank opening */
+@keyframes intro-bob { 0%,100% { transform: translateY(0); } 50% { transform: translateY(5px); } }
+.intro-bob { animation: intro-bob 1.7s ease-in-out infinite; }
+@media (prefers-reduced-motion: reduce) { .intro-bob { animation: none; } }
