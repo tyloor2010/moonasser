@@ -34,7 +34,8 @@ const SiteHero = () => {
     // Smoothed scrubbing: the animation eases toward the scroll position
     // instead of jumping with every flick, so phone swipes feel calm.
     // Laptops already glide via the page smoother, so only touch screens get extra easing.
-    const k = (window as unknown as { __lenis?: unknown }).__lenis ? 0.2 : 0.14;
+    // With the laptop smoother active the scroll is already eased, so follow it directly.
+    const k = (window as unknown as { __lenis?: unknown }).__lenis ? 1 : 0.22;
     let raf = 0, target = 0, cur = 0, shown = -1, total = 1;
     const measure = () => { const el = ref.current; if (el) total = Math.max(1, el.offsetHeight - window.innerHeight); };
     const read = () => {

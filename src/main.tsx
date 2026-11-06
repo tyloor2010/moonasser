@@ -5,14 +5,15 @@ import Lenis from "lenis";
 
 // Buttery wheel/trackpad scrolling on laptops; phones keep native touch scrolling.
 let lenis: Lenis | null = null;
-// Calm, slower scrolling on laptops (wheel/trackpad) and phones (finger swipes).
-if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+// Smooth, calm wheel/trackpad gliding on laptops only. Phones keep the native
+// finger scroll (hijacking touch made it feel sticky and laggy).
+const finePointer = window.matchMedia("(pointer: fine)").matches;
+if (finePointer && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
   lenis = new Lenis({
-    lerp: 0.07,
-    wheelMultiplier: 0.5,
-    touchMultiplier: 0.6,
-    syncTouch: true,
-    syncTouchLerp: 0.07,
+    lerp: 0.1,
+    wheelMultiplier: 0.75,
+    smoothWheel: true,
+    syncTouch: false,
     autoToggle: true,
     // Let menus, pop-ups and the photo viewer scroll on their own.
     prevent: (node) => !!node.closest?.('[role="dialog"], .fixed, [data-lenis-prevent]'),
