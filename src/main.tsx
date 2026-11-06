@@ -10,8 +10,8 @@ let lenis: Lenis | null = null;
 const finePointer = window.matchMedia("(pointer: fine)").matches;
 if (finePointer && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
   lenis = new Lenis({
-    lerp: 0.1,
-    wheelMultiplier: 0.75,
+    lerp: 0.09,
+    wheelMultiplier: 0.45,
     smoothWheel: true,
     syncTouch: false,
     autoToggle: true,
