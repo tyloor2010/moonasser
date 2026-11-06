@@ -10,6 +10,7 @@ import d460 from "@/assets/designs/design-460.webp.asset.json";
 import d461 from "@/assets/designs/design-461.webp.asset.json";
 import d462 from "@/assets/designs/design-462.webp.asset.json";
 import d463 from "@/assets/designs/design-463.webp.asset.json";
+import d464 from "@/assets/designs/design-464.webp.asset.json";
 import d451 from "@/assets/designs/design-451.webp.asset.json";
 import d446 from "@/assets/designs/design-446.webp.asset.json";
 import d447 from "@/assets/designs/design-447.webp.asset.json";
@@ -931,4 +932,5 @@ export const designs: Design[] = [
   { id: "design-461", title: "How to Get 1300+ on the SAT — Thumbnail", category: "Creative Posters", image: d461.url },
   { id: "design-462", title: "How to Write a Perfect Essay — Cover", category: "Creative Posters", image: d462.url },
   { id: "design-463", title: "How to Write a Perfect Essay — Thumbnail", category: "Creative Posters", image: d463.url },
+  { id: "design-464", title: "MouSaSAT — Give Your Prep a Plan", category: "MouSaSAT Showcase", image: d464.url },
 ];
