@@ -4,6 +4,12 @@ import { Button } from "@/components/ui/button";
 import ScrollReveal from "./ScrollReveal";
 import siderLaunch from "@/assets/videos/sider-launch-reel_v2.mp4.asset.json";
 import mousasatLaunch from "@/assets/videos/WhatsApp_Video_2026-10-29_at_4.33.48_PM.mp4.asset.json";
+import synexisPres from "@/assets/videos/synexis-presentation-v2.mp4.asset.json";
+import synexisPresPoster from "@/assets/videos/posters/synexis-presentation-v2.jpg.asset.json";
+import synexisEg from "@/assets/videos/synexis-egyptian-presentation-v2.mp4.asset.json";
+import synexisEgPoster from "@/assets/videos/posters/synexis-egyptian-presentation-v2.jpg.asset.json";
+import synexisFilm from "@/assets/videos/synexis-cinematic-film.mp4.asset.json";
+import synexisFilmPoster from "@/assets/videos/posters/synexis-cinematic-film.jpg.asset.json";
 import fireLaunch from "@/assets/videos/fireharmonize-instagram-launch-clean.mp4.asset.json";
 import visionLaunch from "@/assets/videos/visiontrack-ai-instagram-launch.mp4.asset.json";
 import personalLaunch from "@/assets/videos/mohamed-nasser-launch-reel-v3.mp4.asset.json";
@@ -96,6 +102,9 @@ const posters: Record<string, string> = {
   "sider-launch-reel_v2": siderLaunchPoster.url,
   "WhatsApp_Video_2026-10-29_at_4.33.48_PM": mousasatLaunchPoster.url,
   "fireharmonize-instagram-launch-clean": fireLaunchPoster.url,
+  "synexis-presentation-v2": synexisPresPoster.url,
+  "synexis-egyptian-presentation-v2": synexisEgPoster.url,
+  "synexis-cinematic-film": synexisFilmPoster.url,
   "visiontrack-ai-instagram-launch": visionLaunchPoster.url,
   "mohamed-nasser-launch-reel-v3": personalLaunchPoster.url,
 
@@ -217,6 +226,27 @@ const videos: VideoItem[] = [
     description: "An architectural walkthrough — a full exterior tour of a modern house, rendered and animated.",
     src: exteriorWalkthrough.url,
     duration: "0:28",
+  },
+  {
+    title: "Synexis — Cinematic Film",
+    category: "Cinematic",
+    description: "The Synexis cinematic film for NASA Space Apps 2026 — the Moon, the mission, the landing site.",
+    src: synexisFilm.url,
+    duration: "2:20",
+  },
+  {
+    title: "Synexis — Presentation",
+    category: "Presentation",
+    description: "The Synexis Lunar Landing Site Navigator, presented in one minute.",
+    src: synexisPres.url,
+    duration: "1:00",
+  },
+  {
+    title: "Synexis — Egyptian Presentation",
+    category: "Presentation",
+    description: "The Synexis presentation, told in Egyptian Arabic.",
+    src: synexisEg.url,
+    duration: "2:01",
   },
   {
     title: "Quick Cut",
@@ -441,7 +471,7 @@ const Videos = () => {
           select(active + (end < start ? 1 : -1));
         }}>
           <div key={active} className="motion-cut h-full w-full">
-            <video ref={videoRef} src={current.src} poster={posterFor(current)} muted={muted} loop playsInline preload="none"
+            <video ref={videoRef} src={current.src} poster={posterFor(current)} muted={muted} loop playsInline preload="none" controlsList="nodownload noplaybackrate" disablePictureInPicture disableRemotePlayback onContextMenu={(event) => event.preventDefault()} draggable={false}
               className="h-full w-full object-contain" aria-label={current.title}
               onTimeUpdate={(event) => setElapsed(event.currentTarget.currentTime)}
               onLoadedMetadata={(event) => setDuration(event.currentTarget.duration)}
