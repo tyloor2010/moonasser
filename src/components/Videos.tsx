@@ -154,6 +154,34 @@ const videos: VideoItem[] = [
     duration: "2:01",
   },
   {
+    title: "Vision Track — Stop Motion",
+    category: "Stop Motion",
+    description: "The VisionTrack AI story told in stop motion — cut paper, real texture, animated one frame at a time.",
+    src: visionTrackStopMotion.url,
+    duration: "1:55",
+  },
+  {
+    title: "Vision Track — Farewell",
+    category: "Stop Motion",
+    description: "The VisionTrack AI farewell — a paper-and-frame goodbye, told one frame at a time.",
+    src: visionTrackFarewell.url,
+    duration: "1:28",
+  },
+  {
+    title: "Desert Jump — Reel",
+    category: "Creative Reel",
+    description: "A five-second desert jump cut.",
+    src: desertJumpReel.url,
+    duration: "0:05",
+  },
+  {
+    title: "Exterior Walkthrough",
+    category: "3D Showcase",
+    description: "An architectural walkthrough — a full exterior tour of a modern house, rendered and animated.",
+    src: exteriorWalkthrough.url,
+    duration: "0:28",
+  },
+  {
     title: "Website Preview",
     category: "Showcase",
     description: "A cinematic preview of this very portfolio — the story, the chapters, the craft.",
@@ -210,20 +238,6 @@ const videos: VideoItem[] = [
     duration: "1:56",
   },
   {
-    title: "Vision Track — Stop Motion",
-    category: "Stop Motion",
-    description: "The VisionTrack AI story told in stop motion — cut paper, real texture, animated one frame at a time.",
-    src: visionTrackStopMotion.url,
-    duration: "1:55",
-  },
-  {
-    title: "Vision Track — Farewell",
-    category: "Stop Motion",
-    description: "The VisionTrack AI farewell — a paper-and-frame goodbye, told one frame at a time.",
-    src: visionTrackFarewell.url,
-    duration: "1:28",
-  },
-  {
     title: "POV Reel",
     category: "Personal Reel",
     description: "A point-of-view reel — a day in the life of a student who builds.",
@@ -252,13 +266,6 @@ const videos: VideoItem[] = [
     duration: "0:05",
   },
   {
-    title: "Exterior Walkthrough",
-    category: "3D Showcase",
-    description: "An architectural walkthrough — a full exterior tour of a modern house, rendered and animated.",
-    src: exteriorWalkthrough.url,
-    duration: "0:28",
-  },
-  {
     title: "Quick Cut",
     category: "Personal Reel",
 
@@ -266,13 +273,6 @@ const videos: VideoItem[] = [
     src: whatsappVideo.url,
     duration: "0:03",
     portrait: true,
-  },
-  {
-    title: "Desert Jump — Reel",
-    category: "Creative Reel",
-    description: "A five-second desert jump cut.",
-    src: desertJumpReel.url,
-    duration: "0:05",
   },
   {
     title: "MouSaSAT — Story",
