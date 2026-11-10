@@ -10,6 +10,8 @@ import synexisEg from "@/assets/videos/synexis-egyptian-presentation-v2.mp4.asse
 import synexisEgPoster from "@/assets/videos/posters/synexis-egyptian-presentation-v2.jpg.asset.json";
 import synexisFilm from "@/assets/videos/synexis-cinematic-film.mp4.asset.json";
 import synexisFilmPoster from "@/assets/videos/posters/synexis-cinematic-film.jpg.asset.json";
+import vtFilm from "@/assets/videos/visiontrack-itc2027-film.mp4.asset.json";
+import vtFilmPoster from "@/assets/videos/posters/visiontrack-itc2027-film.jpg.asset.json";
 import fireLaunch from "@/assets/videos/fireharmonize-instagram-launch-clean.mp4.asset.json";
 import visionLaunch from "@/assets/videos/visiontrack-ai-instagram-launch.mp4.asset.json";
 import personalLaunch from "@/assets/videos/mohamed-nasser-launch-reel-v3.mp4.asset.json";
@@ -105,6 +107,7 @@ const posters: Record<string, string> = {
   "synexis-presentation-v2": synexisPresPoster.url,
   "synexis-egyptian-presentation-v2": synexisEgPoster.url,
   "synexis-cinematic-film": synexisFilmPoster.url,
+  "visiontrack-itc2027-film": vtFilmPoster.url,
   "visiontrack-ai-instagram-launch": visionLaunchPoster.url,
   "mohamed-nasser-launch-reel-v3": personalLaunchPoster.url,
 
@@ -247,6 +250,13 @@ const videos: VideoItem[] = [
     description: "The Synexis presentation, told in Egyptian Arabic.",
     src: synexisEg.url,
     duration: "2:01",
+  },
+  {
+    title: "VisionTrack — ITC 2027 Film",
+    category: "Cinematic",
+    description: "The VisionTrack AI film for ITC 2027 — the full story in just over three minutes.",
+    src: vtFilm.url,
+    duration: "3:10",
   },
   {
     title: "Quick Cut",
