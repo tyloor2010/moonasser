@@ -484,7 +484,7 @@ export type Design = {
 };
 
 // Add only Mohamed's approved artwork, using imported asset pointers.
-export const designs: Design[] = [
+const allDesigns: Design[] = [
   { id: "sat-free-story", title: "Free SAT Resources — Story", category: "SAT", image: d1.url },
   { id: "sat-free-poster", title: "Free Official SAT Practice", category: "SAT", image: d2.url },
   { id: "mousasat-exams", title: "MouSaSAT — Exams & Question Bank", category: "MouSaSAT", image: d3.url },
@@ -960,4 +960,10 @@ export const designs: Design[] = [
   { id: "design-475", title: "30 CV Templates — Store Cover", category: "Creative Posters", image: d475.url },
   { id: "design-476", title: "30 CV Templates — Store Thumbnail", category: "Creative Posters", image: d476.url },
   { id: "design-477", title: "MouSaSAT — Real SAT: Vocabulary in Context", category: "MouSaSAT Showcase", image: d477.url },
+];
+
+// Show Mohamed's apparel work first so it is easy to find in the gallery.
+export const designs: Design[] = [
+  ...allDesigns.filter((d) => d.category === "Apparel & Merch"),
+  ...allDesigns.filter((d) => d.category !== "Apparel & Merch"),
 ];
