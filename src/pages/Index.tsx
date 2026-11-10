@@ -3,6 +3,7 @@ import { lazyWithRetry as lazy } from "@/lib/lazyWithRetry";
 import SiteHero from "@/components/site/SiteHero";
 const SiteWork = lazy(() => import("@/components/site/SiteWork"));
 const SiteSkills = lazy(() => import("@/components/site/SiteSkills"));
+const SiteApparel = lazy(() => import("@/components/site/SiteApparel"));
 const DesignsEntrance = lazy(() => import("@/components/DesignsEntrance"));
 const BookEntrance = lazy(() => import("@/components/BookEntrance"));
 const Store = lazy(() => import("@/components/Store"));
@@ -16,6 +17,7 @@ const Index = () => {
       <Suspense fallback={<div className="min-h-screen" />}>
         <SiteWork />
         <SiteSkills />
+        <SiteApparel />
         <div className="side-by-side grid lg:grid-cols-2">
           <DesignsEntrance />
           <BookEntrance />
