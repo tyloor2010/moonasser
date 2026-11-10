@@ -15,7 +15,7 @@ export default {
     extend: {
       fontFamily: { reel: ["Helvetica Neue", "Arial", "sans-serif"], "reel-display": ["\"Archivo Black\"", "Impact", "sans-serif"] },
       colors: {
-        reel: { paper: "hsl(var(--reel-paper))", ink: "hsl(var(--reel-ink))", red: "hsl(var(--reel-red))", yellow: "hsl(var(--reel-yellow))", green: "hsl(var(--reel-green))", chrome: "hsl(var(--reel-chrome))", dark: "hsl(var(--reel-dark))" },
+        reel: { paper: "hsl(var(--reel-paper))", ink: "hsl(var(--reel-ink))", red: "hsl(var(--reel-red))", yellow: "hsl(var(--reel-yellow))", pink: "hsl(var(--reel-pink))", green: "hsl(var(--reel-green))", chrome: "hsl(var(--reel-chrome))", dark: "hsl(var(--reel-dark))" },
         border: "hsl(var(--border))",
         input: "hsl(var(--input))",
         ring: "hsl(var(--ring))",

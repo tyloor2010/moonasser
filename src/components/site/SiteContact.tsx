@@ -22,6 +22,7 @@ const SiteContact = () => (
         {SOCIALS.map(({ label, href }) => (
           <a key={label} href={href} target="_blank" rel="noopener noreferrer" className="rounded-md border-2 border-reel-paper/30 px-3 py-1.5 text-sm font-bold text-reel-paper transition-colors hover:border-reel-yellow hover:bg-reel-yellow hover:text-reel-ink">{label}</a>
         ))}
+        <a href="https://moonasser.gumroad.com/" target="_blank" rel="noopener noreferrer" className="rounded-md border-2 border-reel-pink bg-reel-pink px-3 py-1.5 text-sm font-black text-reel-ink">Gumroad Store</a>
         <a href={resumeAsset.url} download="Mohamed_Nasser_Resume.pdf" className="rounded-md border-2 border-reel-yellow bg-reel-yellow px-3 py-1.5 text-sm font-black text-reel-ink">Résumé ↓</a>
       </Reveal>
       <p className="mt-16 text-xs text-reel-paper/40">© {new Date().getFullYear()} Mohamed Nasser — Alex, Egypt</p>
