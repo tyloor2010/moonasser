@@ -18,7 +18,7 @@ const SiteApparel = () => {
   const kit = open === null ? undefined : KITS[open];
   return (
     <section id="apparel" className="scroll-mt-14 bg-reel-paper font-reel">
-      <div className="mx-auto max-w-6xl px-4 py-24">
+      <div className="mx-auto w-full max-w-[1800px] px-4 py-24 md:px-8">
         <Reveal className="mb-12 flex flex-wrap items-end justify-between gap-6 border-b-2 border-reel-ink pb-8">
           <div>
             <p className="text-xl font-bold text-reel-red md:text-2xl">apparel design</p>
@@ -34,7 +34,7 @@ const SiteApparel = () => {
             <Reveal key={k.no} anim="intro-drop" delay={i * 90}>
               <button type="button" onClick={() => setOpen(i)} aria-label={`View sweatshirt ${k.no} — ${k.name}`}
                 className="group block w-full overflow-hidden rounded-lg border-2 border-reel-ink bg-reel-paper text-left shadow-[4px_4px_0_hsl(var(--reel-ink))] transition-transform motion-safe:hover:-translate-y-1">
-                <div className="aspect-[4/3] w-full bg-reel-paper"><img src={k.img} alt={`Synexis sweatshirt ${k.no} — ${k.name}`} loading="lazy" decoding="async" className="h-full w-full object-contain" /></div>
+                <div className="aspect-[16/10] w-full bg-reel-paper"><img src={k.img} alt={`Synexis sweatshirt ${k.no} — ${k.name}`} loading="lazy" decoding="async" className="h-full w-full object-contain" /></div>
                 <div className="flex items-center justify-between border-t-2 border-reel-ink px-4 py-3">
                   <span className="text-lg font-black text-reel-ink">{k.name}</span>
                   <span className="rounded bg-reel-red px-2 text-sm font-black text-reel-paper">{k.no}</span>
