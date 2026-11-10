@@ -61,7 +61,7 @@ const Designs = () => {
                   <Button variant="ghost" className="group block h-auto w-full overflow-hidden rounded-none p-0 hover:bg-transparent" aria-label={`View ${design.title}`} onClick={() => setSelected(index)}>
                     <div className="aspect-[4/5] w-full bg-muted/30"><img src={design.image} alt={design.title} loading="lazy" decoding="async" className="h-full w-full object-contain transition-transform duration-500 motion-safe:group-hover:scale-[1.025]" /></div>
                   </Button>
-                  <div className="flex items-start justify-between gap-3 py-4"><div><h2 className="text-lg font-semibold">{design.title}</h2><p className="mt-1 text-xs text-muted-foreground">{design.category}</p></div><ArrowUpRight className="h-5 w-5 text-primary" /></div>
+                  <div className="flex items-start justify-between gap-3 py-4"><div><h2 className="text-lg font-semibold">{design.title}</h2><p className="mt-1 text-xs text-muted-foreground">{design.category}</p>{design.note && <p className="mt-2 text-sm font-handwritten text-primary">{design.note}</p>}</div><ArrowUpRight className="h-5 w-5 text-primary" /></div>
                 </article>
               ))}
             </div>
@@ -71,7 +71,7 @@ const Designs = () => {
       </main>
       <Dialog open={current !== undefined} onOpenChange={(open) => { if (!open) setSelected(null); }}>
         <DialogContent aria-describedby={undefined} className="max-w-6xl border-border bg-background p-4 pt-12 sm:p-8">
-          {current && <><DialogTitle className="text-lg">{current.title}</DialogTitle><img src={current.image} alt={current.title} className="max-h-[65svh] w-full object-contain" /><div className="flex items-center justify-between gap-3"><span className="text-sm text-muted-foreground">{current.category}</span><div className="flex items-center gap-3"><Button variant="ghost" size="icon" aria-label="Previous design" onClick={() => move(-1)} disabled={visible.length < 2}><ChevronLeft /></Button><span className="font-mono-tech text-xs">{(selected ?? 0) + 1} / {visible.length}</span><Button variant="ghost" size="icon" aria-label="Next design" onClick={() => move(1)} disabled={visible.length < 2}><ChevronRight /></Button></div></div></>}
+          {current && <><DialogTitle className="text-lg">{current.title}</DialogTitle><img src={current.image} alt={current.title} className="max-h-[65svh] w-full object-contain" />{current.note && <p className="text-sm font-handwritten text-primary">{current.note}</p>}<div className="flex items-center justify-between gap-3"><span className="text-sm text-muted-foreground">{current.category}</span><div className="flex items-center gap-3"><Button variant="ghost" size="icon" aria-label="Previous design" onClick={() => move(-1)} disabled={visible.length < 2}><ChevronLeft /></Button><span className="font-mono-tech text-xs">{(selected ?? 0) + 1} / {visible.length}</span><Button variant="ghost" size="icon" aria-label="Next design" onClick={() => move(1)} disabled={visible.length < 2}><ChevronRight /></Button></div></div></>}
         </DialogContent>
       </Dialog>
     </div>

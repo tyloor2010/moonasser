@@ -3,3 +3,5 @@
 - [x] Rebuild whole site as new site in preview-video style, same data
 - [x] Rebuild entrance to match new reference video (_1)
 - [x] Match entrance exactly to video _1-2
+- [x] Add Synexis Aerospace team sweatshirt designs to My Designs, credited as designed by Mohamed
+- [x] Add new design batch (Synexis landing cover, Hamouula logo, CV templates covers, Real SAT vocab cover) to My Designs

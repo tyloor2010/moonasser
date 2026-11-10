@@ -1,3 +1,12 @@
+import d473 from "@/assets/designs/design-473.webp.asset.json";
+import d474 from "@/assets/designs/design-474.webp.asset.json";
+import d475 from "@/assets/designs/design-475.webp.asset.json";
+import d476 from "@/assets/designs/design-476.webp.asset.json";
+import d477 from "@/assets/designs/design-477.webp.asset.json";
+import d469 from "@/assets/designs/design-469.webp.asset.json";
+import d470 from "@/assets/designs/design-470.webp.asset.json";
+import d471 from "@/assets/designs/design-471.webp.asset.json";
+import d472 from "@/assets/designs/design-472.webp.asset.json";
 import d452 from "@/assets/designs/design-452.webp.asset.json";
 import d453 from "@/assets/designs/design-453.webp.asset.json";
 import d454 from "@/assets/designs/design-454.webp.asset.json";
@@ -471,6 +480,7 @@ export type Design = {
   title: string;
   category: string;
   image: string;
+  note?: string;
 };
 
 // Add only Mohamed's approved artwork, using imported asset pointers.
@@ -941,4 +951,13 @@ export const designs: Design[] = [
   { id: "design-466", title: "MouSaSAT — Your Test. Your Look.", category: "MouSaSAT Showcase", image: d466.url },
   { id: "design-467", title: "MouSaSAT — Read It. Get It. Use It.", category: "MouSaSAT Showcase", image: d467.url },
   { id: "design-468", title: "MouSaSAT — Your Prep. Connected.", category: "MouSaSAT Showcase", image: d468.url },
+  { id: "design-469", title: "Synexis Aerospace — Team Sweatshirt · Moonasser 01", category: "Apparel & Merch", image: d469.url, note: "Designed by me — front & back artwork for the Synexis Aerospace team." },
+  { id: "design-470", title: "Synexis Aerospace — Team Sweatshirt · Eng. Ahmed El-Monayer 02", category: "Apparel & Merch", image: d470.url, note: "Designed by me — front & back artwork for the Synexis Aerospace team." },
+  { id: "design-471", title: "Synexis Aerospace — Team Sweatshirt · Mohammed Sayyadn 03", category: "Apparel & Merch", image: d471.url, note: "Designed by me — front & back artwork for the Synexis Aerospace team." },
+  { id: "design-472", title: "Synexis Aerospace — Team Sweatshirt · Ahmed Ibrahim 04", category: "Apparel & Merch", image: d472.url, note: "Designed by me — front & back artwork for the Synexis Aerospace team." },
+  { id: "design-473", title: "Synexis — Explore Landing Sites Cover", category: "Branding", image: d473.url },
+  { id: "design-474", title: "Hamouula — Shipping Brand Mark", category: "Branding", image: d474.url },
+  { id: "design-475", title: "30 CV Templates — Store Cover", category: "Creative Posters", image: d475.url },
+  { id: "design-476", title: "30 CV Templates — Store Thumbnail", category: "Creative Posters", image: d476.url },
+  { id: "design-477", title: "MouSaSAT — Real SAT: Vocabulary in Context", category: "MouSaSAT Showcase", image: d477.url },
 ];
