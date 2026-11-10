@@ -10,6 +10,8 @@ import synexisEg from "@/assets/videos/synexis-egyptian-presentation-v2.mp4.asse
 import synexisEgPoster from "@/assets/videos/posters/synexis-egyptian-presentation-v2.jpg.asset.json";
 import synexisFilm from "@/assets/videos/synexis-cinematic-film.mp4.asset.json";
 import synexisFilmPoster from "@/assets/videos/posters/synexis-cinematic-film.jpg.asset.json";
+import wbiVid from "@/assets/videos/website-builds-itself.mp4.asset.json";
+import wbiPoster from "@/assets/videos/posters/website-builds-itself.jpg.asset.json";
 import vtFilm from "@/assets/videos/visiontrack-itc2027-film.mp4.asset.json";
 import vtFilmPoster from "@/assets/videos/posters/visiontrack-itc2027-film.jpg.asset.json";
 import fireLaunch from "@/assets/videos/fireharmonize-instagram-launch-clean.mp4.asset.json";
@@ -110,6 +112,7 @@ const posters: Record<string, string> = {
   "visiontrack-itc2027-film": vtFilmPoster.url,
   "visiontrack-ai-instagram-launch": visionLaunchPoster.url,
   "mohamed-nasser-launch-reel-v3": personalLaunchPoster.url,
+  "website-builds-itself": wbiPoster.url,
 
 
 };
@@ -187,6 +190,13 @@ const videos: VideoItem[] = [
     description: "A cinematic preview of this very portfolio — the story, the chapters, the craft.",
     src: websitePreview.url,
     duration: "0:19",
+  },
+  {
+    title: "A Website That Builds Itself",
+    category: "Motion Showcase",
+    description: "A luxury motion piece — a website assembling itself piece by piece, from blank canvas to finished page.",
+    src: wbiVid.url,
+    duration: "0:30",
   },
   {
     title: "Moo Team — Site Overview",
