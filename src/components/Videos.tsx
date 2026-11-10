@@ -126,6 +126,34 @@ type VideoItem = {
 
 const videos: VideoItem[] = [
   {
+    title: "VisionTrack — ITC 2027 Film",
+    category: "Cinematic",
+    description: "The VisionTrack AI film for ITC 2027 — the full story in just over three minutes.",
+    src: vtFilm.url,
+    duration: "3:10",
+  },
+  {
+    title: "Synexis — Cinematic Film",
+    category: "Cinematic",
+    description: "The Synexis cinematic film for NASA Space Apps 2026 — the Moon, the mission, the landing site.",
+    src: synexisFilm.url,
+    duration: "2:20",
+  },
+  {
+    title: "Synexis — Presentation",
+    category: "Presentation",
+    description: "The Synexis Lunar Landing Site Navigator, presented in one minute.",
+    src: synexisPres.url,
+    duration: "1:00",
+  },
+  {
+    title: "Synexis — Egyptian Presentation",
+    category: "Presentation",
+    description: "The Synexis presentation, told in Egyptian Arabic.",
+    src: synexisEg.url,
+    duration: "2:01",
+  },
+  {
     title: "Website Preview",
     category: "Showcase",
     description: "A cinematic preview of this very portfolio — the story, the chapters, the craft.",
@@ -229,34 +257,6 @@ const videos: VideoItem[] = [
     description: "An architectural walkthrough — a full exterior tour of a modern house, rendered and animated.",
     src: exteriorWalkthrough.url,
     duration: "0:28",
-  },
-  {
-    title: "Synexis — Cinematic Film",
-    category: "Cinematic",
-    description: "The Synexis cinematic film for NASA Space Apps 2026 — the Moon, the mission, the landing site.",
-    src: synexisFilm.url,
-    duration: "2:20",
-  },
-  {
-    title: "Synexis — Presentation",
-    category: "Presentation",
-    description: "The Synexis Lunar Landing Site Navigator, presented in one minute.",
-    src: synexisPres.url,
-    duration: "1:00",
-  },
-  {
-    title: "Synexis — Egyptian Presentation",
-    category: "Presentation",
-    description: "The Synexis presentation, told in Egyptian Arabic.",
-    src: synexisEg.url,
-    duration: "2:01",
-  },
-  {
-    title: "VisionTrack — ITC 2027 Film",
-    category: "Cinematic",
-    description: "The VisionTrack AI film for ITC 2027 — the full story in just over three minutes.",
-    src: vtFilm.url,
-    duration: "3:10",
   },
   {
     title: "Quick Cut",
