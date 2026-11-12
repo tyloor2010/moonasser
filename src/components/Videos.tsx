@@ -14,6 +14,8 @@ import wbiVid from "@/assets/videos/website-builds-itself.mp4.asset.json";
 import wbiPoster from "@/assets/videos/posters/website-builds-itself.jpg.asset.json";
 import vtFilm from "@/assets/videos/visiontrack-itc2027-film.mp4.asset.json";
 import vtFilmPoster from "@/assets/videos/posters/visiontrack-itc2027-film.jpg.asset.json";
+import vtSwarm from "@/assets/videos/visiontrack-swarm-v3.mp4.asset.json";
+import vtSwarmPoster from "@/assets/videos/posters/visiontrack-swarm-v3.jpg.asset.json";
 import fireLaunch from "@/assets/videos/fireharmonize-instagram-launch-clean.mp4.asset.json";
 import visionLaunch from "@/assets/videos/visiontrack-ai-instagram-launch.mp4.asset.json";
 import personalLaunch from "@/assets/videos/mohamed-nasser-launch-reel-v3.mp4.asset.json";
@@ -110,6 +112,7 @@ const posters: Record<string, string> = {
   "synexis-egyptian-presentation-v2": synexisEgPoster.url,
   "synexis-cinematic-film": synexisFilmPoster.url,
   "visiontrack-itc2027-film": vtFilmPoster.url,
+  "visiontrack-swarm-v3": vtSwarmPoster.url,
   "visiontrack-ai-instagram-launch": visionLaunchPoster.url,
   "mohamed-nasser-launch-reel-v3": personalLaunchPoster.url,
   "website-builds-itself": wbiPoster.url,
@@ -134,6 +137,13 @@ const videos: VideoItem[] = [
     description: "The VisionTrack AI film for ITC 2027 — the full story in just over three minutes.",
     src: vtFilm.url,
     duration: "3:10",
+  },
+  {
+    title: "VisionTrack — Product Walkthrough",
+    category: "Showcase",
+    description: "A full walkthrough of VisionTrack AI — intake, evidence, matching, review and reporting, start to finish.",
+    src: vtSwarm.url,
+    duration: "0:37",
   },
   {
     title: "Synexis — Cinematic Film",
