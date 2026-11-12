@@ -2,6 +2,7 @@ import d473 from "@/assets/designs/design-473.webp.asset.json";
 import d474 from "@/assets/designs/design-474.webp.asset.json";
 import d475 from "@/assets/designs/design-475.webp.asset.json";
 import d476 from "@/assets/designs/design-476.webp.asset.json";
+import d478 from "@/assets/designs/design-478.webp.asset.json";
 import d477 from "@/assets/designs/design-477.webp.asset.json";
 import d469 from "@/assets/designs/design-469.webp.asset.json";
 import d470 from "@/assets/designs/design-470.webp.asset.json";
@@ -960,6 +961,7 @@ const allDesigns: Design[] = [
   { id: "design-475", title: "30 CV Templates — Store Cover", category: "Creative Posters", image: d475.url },
   { id: "design-476", title: "30 CV Templates — Store Thumbnail", category: "Creative Posters", image: d476.url },
   { id: "design-477", title: "MouSaSAT — Real SAT: Vocabulary in Context", category: "MouSaSAT Showcase", image: d477.url },
+  { id: "design-478", title: "NASA Space Apps Shebeen El-Kom — Synexis Team Card", category: "Creative Posters", image: d478.url },
 ];
 
 // Show Mohamed's apparel work first so it is easy to find in the gallery.
