@@ -16,6 +16,10 @@ import vtFilm from "@/assets/videos/visiontrack-itc2027-film.mp4.asset.json";
 import vtFilmPoster from "@/assets/videos/posters/visiontrack-itc2027-film.jpg.asset.json";
 import vtSwarm from "@/assets/videos/visiontrack-swarm-v3.mp4.asset.json";
 import vtSwarmPoster from "@/assets/videos/posters/visiontrack-swarm-v3.jpg.asset.json";
+import fieldwiseEn from "@/assets/videos/fieldwise-nasa-english.mp4.asset.json";
+import fieldwiseEnPoster from "@/assets/videos/posters/fieldwise-nasa-english.jpg.asset.json";
+import fieldwiseEg from "@/assets/videos/fieldwise-nasa-egyptian.mp4.asset.json";
+import fieldwiseEgPoster from "@/assets/videos/posters/fieldwise-nasa-egyptian.jpg.asset.json";
 import fireLaunch from "@/assets/videos/fireharmonize-instagram-launch-clean.mp4.asset.json";
 import visionLaunch from "@/assets/videos/visiontrack-ai-instagram-launch.mp4.asset.json";
 import personalLaunch from "@/assets/videos/mohamed-nasser-launch-reel-v3.mp4.asset.json";
@@ -113,6 +117,8 @@ const posters: Record<string, string> = {
   "synexis-cinematic-film": synexisFilmPoster.url,
   "visiontrack-itc2027-film": vtFilmPoster.url,
   "visiontrack-swarm-v3": vtSwarmPoster.url,
+  "fieldwise-nasa-english": fieldwiseEnPoster.url,
+  "fieldwise-nasa-egyptian": fieldwiseEgPoster.url,
   "visiontrack-ai-instagram-launch": visionLaunchPoster.url,
   "mohamed-nasser-launch-reel-v3": personalLaunchPoster.url,
   "website-builds-itself": wbiPoster.url,
@@ -165,6 +171,20 @@ const videos: VideoItem[] = [
     description: "The Synexis presentation, told in Egyptian Arabic.",
     src: synexisEg.url,
     duration: "2:01",
+  },
+  {
+    title: "FieldWise — NASA Film (English)",
+    category: "Cinematic",
+    description: "FieldWise in thirty seconds — NASA climate data, weather and soil, in the farmer's hands. English voiceover with Arabic captions.",
+    src: fieldwiseEn.url,
+    duration: "0:30",
+  },
+  {
+    title: "FieldWise — NASA Film (Egyptian)",
+    category: "Cinematic",
+    description: "The same FieldWise film, told in Egyptian Arabic.",
+    src: fieldwiseEg.url,
+    duration: "0:30",
   },
   {
     title: "Vision Track — Stop Motion",
