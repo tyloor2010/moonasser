@@ -8,4 +8,4 @@
 - [x] Add FieldWise project card
 - [x] Reconnect Google Drive in new workspace
 
-- Re-link Google Drive in the new workspace (view-only)
+- [x] Re-link Google Drive in the new workspace (view-only)
