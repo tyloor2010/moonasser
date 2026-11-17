@@ -10,4 +10,4 @@
 
 - [x] Re-link Google Drive in the new workspace (view-only)
 - [x] Remove Portfolio button from contact links
-- [ ] Re-link Google Drive after latest workspace move
+- [x] Re-link Google Drive after latest workspace move
