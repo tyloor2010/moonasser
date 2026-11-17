@@ -1,4 +1,4 @@
-import { Facebook, Github, Globe, Music2, Instagram, Linkedin, Rocket, type LucideIcon } from "lucide-react";
+import { Facebook, Github, Music2, Instagram, Linkedin, Rocket, type LucideIcon } from "lucide-react";
 
 export const EMAIL = "moonasser.official@gmail.com";
 
@@ -21,12 +21,6 @@ export const SOCIALS: Social[] = [
     handle: "nohamednasser",
     href: "https://github.com/nohamednasser",
     icon: Github,
-  },
-  {
-    label: "Portfolio",
-    handle: "moonasser.site",
-    href: "https://moonasser.site",
-    icon: Globe,
   },
   {
     label: "Instagram",
