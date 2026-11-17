@@ -2,6 +2,8 @@ import { useState } from "react";
 import Reveal from "./Reveal";
 import synexisCert from "@/assets/certs/synexis-nasa-cert.webp.asset.json";
 import itcCert from "@/assets/certs/itc-2026-visiontrack-cert.webp.asset.json";
+import nasaPersonalCert from "@/assets/certs/nasa-cert-mohamed-nasser.webp.asset.json";
+import nasaSedikCert from "@/assets/certs/nasa-cert-mohamed-nasser-sedik.webp.asset.json";
 
 type Cert = {
   title: string;
@@ -23,6 +25,18 @@ const certs: Cert[] = [
     detail: "Outstanding performance in the ITC-Egypt 2026 competition with the Vision Track AI project.",
     src: itcCert.url,
   },
+  {
+    title: "Galactic Problem Solver",
+    tag: "NASA Space Apps 2026 — Synexis",
+    detail: "Personal certificate awarded to Mohamed Nasser for the 2026 NASA Space Apps Challenge with team Synexis.",
+    src: nasaPersonalCert.url,
+  },
+  {
+    title: "Galactic Problem Solver",
+    tag: "NASA Space Apps 2026 — Quartella Apex",
+    detail: "Awarded to Mohamed Nasser Sedik for the 2026 NASA Space Apps Challenge (Giza, online) with team Quartella Apex and the FieldWise project.",
+    src: nasaSedikCert.url,
+  },
 ];
 
 const SiteCertificates = () => {
@@ -42,7 +56,7 @@ const SiteCertificates = () => {
 
         <div className="mt-10 grid gap-6 md:grid-cols-2">
           {certs.map((cert) => (
-            <Reveal key={cert.title}>
+            <Reveal key={cert.src}>
               <button
                 type="button"
                 onClick={() => setOpen(cert)}

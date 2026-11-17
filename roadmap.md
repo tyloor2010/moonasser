@@ -7,3 +7,5 @@
 - [x] Add new design batch (Synexis landing cover, Hamouula logo, CV templates covers, Real SAT vocab cover) to My Designs
 - [x] Add FieldWise project card
 - [x] Reconnect Google Drive in new workspace
+
+- Re-link Google Drive in the new workspace (view-only)
