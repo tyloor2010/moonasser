@@ -136,7 +136,7 @@ type VideoItem = {
   portrait?: boolean;
 };
 
-const videos: VideoItem[] = [
+const allVideos: VideoItem[] = [
   {
     title: "VisionTrack — ITC 2027 Film",
     category: "Cinematic",
@@ -412,6 +412,12 @@ const videos: VideoItem[] = [
   },
 
 
+];
+
+// Motion graphics (Motion Design) always play last; everything else keeps its order.
+const videos: VideoItem[] = [
+  ...allVideos.filter((v) => v.category !== "Motion Design"),
+  ...allVideos.filter((v) => v.category === "Motion Design"),
 ];
 
 const formatTime = (seconds: number) => {
