@@ -3,7 +3,7 @@ import mousasatLogo from "@/assets/projects/mousasat-logo.webp";
 import realsatprepLogoAsset from "@/assets/projects/realsatprep-logo-yellow.webp.asset.json";
 import siderIgcseLogo from "@/assets/projects/siderigcse-logo.webp";
 import stemEduLogoAsset from "@/assets/projects/stem-edu-logo.webp.asset.json";
-import synexisAsset from "@/assets/synexis-lunar-navigator.webp.asset.json";
+import synexisAsset from "@/assets/projects/synexis-logo-black.webp.asset.json";
 import stemEgyptHubAsset from "@/assets/projects/stem-egypt-hub.webp.asset.json";
 import visiontrackAsset from "@/assets/projects/visiontrack-ai-logo.jpg.asset.json";
 import visiontrackV2Asset from "@/assets/projects/visiontrack-ai-v2-logo.png.asset.json";
@@ -97,7 +97,7 @@ export const PROJECTS: Project[] = [
       description: "NASA Space Apps Challenge 2026 — Lunar Landing Site Navigator.",
       detailedDescription: "Synexis is my NASA Space Apps Challenge 2026 project: a Lunar Landing Site Navigator. Pick a different site and a different date, and see a different window to the Sun and Earth — built on JPL Horizons data, lunar coordinates and source-traceable results.",
       image: synexisAsset.url,
-      imageBg: "bg-white",
+      imageBg: "bg-black",
       imageFit: "contain",
       link: "https://synexiss.site/",
       tools: ["NASA Space Apps", "JPL Horizons", "Lunar Data"],
