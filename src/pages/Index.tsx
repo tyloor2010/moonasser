@@ -7,7 +7,6 @@ const SiteApparel = lazy(() => import("@/components/site/SiteApparel"));
 const SiteCertificates = lazy(() => import("@/components/site/SiteCertificates"));
 const DesignsEntrance = lazy(() => import("@/components/DesignsEntrance"));
 const BookEntrance = lazy(() => import("@/components/BookEntrance"));
-const Store = lazy(() => import("@/components/Store"));
 const Videos = lazy(() => import("@/components/Videos"));
 const SiteContact = lazy(() => import("@/components/site/SiteContact"));
 
@@ -24,7 +23,6 @@ const Index = () => {
           <DesignsEntrance />
           <BookEntrance />
         </div>
-        <Store />
         <div id="videos" className="scroll-mt-14"><Videos /></div>
         <SiteContact />
       </Suspense>

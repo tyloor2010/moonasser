@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 
 const links = [
-  ["Work", "#work"], ["Skills", "#skills"], ["Videos", "#videos"], ["Designs", "/designs"], ["Store", "#store"],
+  ["Work", "#work"], ["Skills", "#skills"], ["Videos", "#videos"], ["Designs", "/designs"],
 ] as const;
 
 const SiteNav = () => {
