@@ -7,6 +7,7 @@ import synexisAsset from "@/assets/synexis-lunar-navigator.webp.asset.json";
 import stemEgyptHubAsset from "@/assets/projects/stem-egypt-hub.webp.asset.json";
 import visiontrackAsset from "@/assets/projects/visiontrack-ai-logo.jpg.asset.json";
 import visiontrackV2Asset from "@/assets/projects/visiontrack-ai-v2-logo.png.asset.json";
+import fieldwiseAsset from "@/assets/projects/fieldwise-logo.webp.asset.json";
 
 export type Project = { title: string; category: string; description: string; detailedDescription: string; image: string; imageBg: string; tools: string[]; link?: string };
 
@@ -99,5 +100,15 @@ export const PROJECTS: Project[] = [
       imageBg: "bg-white",
       link: "https://synexiss.site/",
       tools: ["NASA Space Apps", "JPL Horizons", "Lunar Data"],
+    },
+    {
+      title: "FieldWise",
+      category: "Space / AgriTech",
+      description: "Scientific data, in the farmer's hands.",
+      detailedDescription: "FieldWise is my NASA project for farmers. It combines NASA climate data, weather, soil and crop needs with each farmer's own priorities — so they can choose the right crop for the right field, and not lose a season to bad timing.",
+      image: fieldwiseAsset.url,
+      imageBg: "bg-white",
+      link: "https://fieldwise-project.vercel.app/",
+      tools: ["NASA Data", "Climate & Soil", "AgriTech"],
     },
   ];

@@ -5,3 +5,5 @@
 - [x] Match entrance exactly to video _1-2
 - [x] Add Synexis Aerospace team sweatshirt designs to My Designs, credited as designed by Mohamed
 - [x] Add new design batch (Synexis landing cover, Hamouula logo, CV templates covers, Real SAT vocab cover) to My Designs
+- [ ] Add FieldWise project card
+- [ ] Reconnect Google Drive in new workspace
