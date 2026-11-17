@@ -146,7 +146,7 @@ const allVideos: VideoItem[] = [
   },
   {
     title: "VisionTrack — Product Walkthrough",
-    category: "Showcase",
+    category: "Screen Recording",
     description: "A full walkthrough of VisionTrack AI — intake, evidence, matching, review and reporting, start to finish.",
     src: vtSwarm.url,
     duration: "0:37",
@@ -414,10 +414,11 @@ const allVideos: VideoItem[] = [
 
 ];
 
-// Motion graphics (Motion Design) always play last; everything else keeps its order.
+// Motion graphics and screen recordings always play last; everything else keeps its order.
+const LATE_CATEGORIES = new Set(["Motion Design", "Screen Recording"]);
 const videos: VideoItem[] = [
-  ...allVideos.filter((v) => v.category !== "Motion Design"),
-  ...allVideos.filter((v) => v.category === "Motion Design"),
+  ...allVideos.filter((v) => !LATE_CATEGORIES.has(v.category)),
+  ...allVideos.filter((v) => LATE_CATEGORIES.has(v.category)),
 ];
 
 const formatTime = (seconds: number) => {
