@@ -9,7 +9,7 @@ import visiontrackAsset from "@/assets/projects/visiontrack-ai-logo.jpg.asset.js
 import visiontrackV2Asset from "@/assets/projects/visiontrack-ai-v2-logo.png.asset.json";
 import fieldwiseAsset from "@/assets/projects/fieldwise-logo.webp.asset.json";
 
-export type Project = { title: string; category: string; description: string; detailedDescription: string; image: string; imageBg: string; tools: string[]; link?: string };
+export type Project = { title: string; category: string; description: string; detailedDescription: string; image: string; imageBg: string; imageFit?: "cover" | "contain"; tools: string[]; link?: string };
 
 export const PROJECTS: Project[] = [
     {
@@ -98,6 +98,7 @@ export const PROJECTS: Project[] = [
       detailedDescription: "Synexis is my NASA Space Apps Challenge 2026 project: a Lunar Landing Site Navigator. Pick a different site and a different date, and see a different window to the Sun and Earth — built on JPL Horizons data, lunar coordinates and source-traceable results.",
       image: synexisAsset.url,
       imageBg: "bg-white",
+      imageFit: "contain",
       link: "https://synexiss.site/",
       tools: ["NASA Space Apps", "JPL Horizons", "Lunar Data"],
     },
