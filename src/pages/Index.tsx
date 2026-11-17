@@ -4,6 +4,7 @@ import SiteHero from "@/components/site/SiteHero";
 const SiteWork = lazy(() => import("@/components/site/SiteWork"));
 const SiteSkills = lazy(() => import("@/components/site/SiteSkills"));
 const SiteApparel = lazy(() => import("@/components/site/SiteApparel"));
+const SiteCertificates = lazy(() => import("@/components/site/SiteCertificates"));
 const DesignsEntrance = lazy(() => import("@/components/DesignsEntrance"));
 const BookEntrance = lazy(() => import("@/components/BookEntrance"));
 const Store = lazy(() => import("@/components/Store"));
@@ -18,6 +19,7 @@ const Index = () => {
         <SiteWork />
         <SiteSkills />
         <SiteApparel />
+        <SiteCertificates />
         <div className="side-by-side grid lg:grid-cols-2">
           <DesignsEntrance />
           <BookEntrance />
