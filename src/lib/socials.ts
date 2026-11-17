@@ -18,8 +18,8 @@ export const SOCIALS: Social[] = [
   },
   {
     label: "GitHub",
-    handle: "nohamednasser",
-    href: "https://github.com/nohamednasser",
+    handle: "tyloor2010",
+    href: "https://github.com/tyloor2010",
     icon: Github,
   },
   {
