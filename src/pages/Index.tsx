@@ -16,10 +16,10 @@ const Index = () => {
     <div className="relative bg-reel-paper">
       <SiteHero />
       <Suspense fallback={<div className="min-h-screen" />}>
-        <SiteVisionTrack />
         <SiteWork />
         <SiteSkills />
         <SiteApparel />
+        <SiteVisionTrack />
         <SiteCertificates />
         <div className="side-by-side grid lg:grid-cols-2">
           <DesignsEntrance />
