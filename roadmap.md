@@ -1,6 +1,7 @@
 # Roadmap
-- [ ] Add a featured Vision Track AI / ISEF 2026 section with the five supplied Vision Box images
-- [ ] Connect Google Drive after the current workspace move
+- [x] Redesign Vision Track AI as a distinctive engineering showcase instead of a conventional dark gallery
+- [x] Add a featured Vision Track AI / ISEF 2026 section with the five supplied Vision Box images
+- [x] Connect Google Drive after the current workspace move
 - [x] Entrance animation like preview video
 - [x] Rebuild whole site as new site in preview-video style, same data
 - [x] Rebuild entrance to match new reference video (_1)
