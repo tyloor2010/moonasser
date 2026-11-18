@@ -29,7 +29,7 @@ export const PROJECTS: Project[] = [
       image: visiontrackV2Asset.url,
       imageBg: "bg-black",
       tools: ["AI", "Computer Vision", "Search & Match", "ITC 2026"],
-      link: "https://visiontrack2027.lovable.app/",
+      link: "https://visiontrackai.site/",
     },
 
     {
