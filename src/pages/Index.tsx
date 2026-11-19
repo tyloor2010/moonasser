@@ -1,6 +1,7 @@
 import { Suspense } from "react";
 import { lazyWithRetry as lazy } from "@/lib/lazyWithRetry";
 import SiteHero from "@/components/site/SiteHero";
+const SiteMAStudio = lazy(() => import("@/components/site/SiteMAStudio"));
 const SiteVisionTrack = lazy(() => import("@/components/site/SiteVisionTrack"));
 const SiteWork = lazy(() => import("@/components/site/SiteWork"));
 const SiteSkills = lazy(() => import("@/components/site/SiteSkills"));
@@ -16,6 +17,7 @@ const Index = () => {
     <div className="relative bg-reel-paper">
       <SiteHero />
       <Suspense fallback={<div className="min-h-screen" />}>
+        <SiteMAStudio />
         <SiteWork />
         <SiteSkills />
         <SiteApparel />
