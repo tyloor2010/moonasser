@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from "react";
+import maStudioCover from "@/assets/ma-studio/cover.png.asset.json";
 
 export const TICKER = ["C++", "AI", "WEB DEV", "ROBOTICS", "UNITY GAMES", "VIDEO", "DESIGN", "MOTION"];
 const HELP = ["Students", "SAT Learners", "Schools", "Robotics Teams", "Startups", "Brands", "Game Developers", "AI Builders", "Video Editors"];
@@ -101,13 +102,17 @@ const SiteHero = () => {
 
         {/* 3: red stage */}
         <div className="absolute inset-0 bg-reel-red" style={{ clipPath: `circle(${red * 150}vmax at 50% 50%)`, transform: `translateY(${-out * 100}%)` }}>
-          <div className="absolute inset-0 flex flex-col items-center justify-center gap-8" style={{ transform: `translateY(${-lift * 38}vh)`, opacity: 1 - seg(p, 0.52, 0.58) }}>
+          <div className="absolute inset-0 flex flex-col items-center justify-center gap-4 px-4" style={{ transform: `translateY(${-lift * 38}vh)`, opacity: 1 - seg(p, 0.52, 0.58) }}>
             <p className="max-w-[20ch] px-4 text-center text-2xl font-black leading-tight text-reel-paper md:text-5xl"
               style={{ transform: `translateY(${(1 - intro) * 60}px)`, opacity: intro }}>
               I'm Mohamed — a creative developer, motion graphics creator &amp; creative designer
+              <span className="mt-3 block text-base md:text-2xl">Founder Of MA Studio</span>
               <span className="mt-2 block">based in <span className="ml-1 inline-block rounded-md border-2 border-reel-ink bg-reel-yellow px-2 py-0.5 text-reel-ink shadow-[3px_3px_0_hsl(var(--reel-ink))]"
                 style={{ transform: `scale(${egypt}) rotate(-3deg)` }}>Alex</span></span>
             </p>
+            <img src={maStudioCover.url} alt="MA Studio" width={1648} height={624}
+              className="aspect-[1648/624] w-full max-w-xs object-contain md:max-w-sm" loading="lazy" decoding="async"
+              style={{ opacity: intro }} />
           </div>
           <div className="absolute inset-x-0 bottom-0" style={{ opacity: tick * (1 - seg(p, 0.52, 0.58)) }}><Ticker /></div>
 
