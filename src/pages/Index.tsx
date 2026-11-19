@@ -17,8 +17,8 @@ const Index = () => {
     <div className="relative bg-reel-paper">
       <SiteHero />
       <Suspense fallback={<div className="min-h-screen" />}>
-        <SiteMAStudio />
         <SiteWork />
+        <SiteMAStudio />
         <SiteSkills />
         <SiteApparel />
         <SiteVisionTrack />
