@@ -12,8 +12,10 @@ import synexisFilm from "@/assets/videos/synexis-cinematic-film.mp4.asset.json";
 import synexisFilmPoster from "@/assets/videos/posters/synexis-cinematic-film.jpg.asset.json";
 import wbiVid from "@/assets/videos/website-builds-itself.mp4.asset.json";
 import wbiPoster from "@/assets/videos/posters/website-builds-itself.jpg.asset.json";
-import vtFilm from "@/assets/videos/visiontrack-itc2027-film.mp4.asset.json";
-import vtFilmPoster from "@/assets/videos/posters/visiontrack-itc2027-film.jpg.asset.json";
+import vtFilm from "@/assets/videos/visiontrack-itc2027-new-film.mp4.asset.json";
+import vtFilmPoster from "@/assets/videos/posters/visiontrack-itc2027-new-film.jpg.asset.json";
+import vtIsef from "@/assets/videos/visiontrack-isef2026-ecosystem-film.mp4.asset.json";
+import vtIsefPoster from "@/assets/videos/posters/visiontrack-isef2026-ecosystem-film.jpg.asset.json";
 import vtSwarm from "@/assets/videos/visiontrack-swarm-v3.mp4.asset.json";
 import vtSwarmPoster from "@/assets/videos/posters/visiontrack-swarm-v3.jpg.asset.json";
 import fieldwiseEn from "@/assets/videos/fieldwise-nasa-english.mp4.asset.json";
@@ -115,7 +117,8 @@ const posters: Record<string, string> = {
   "synexis-presentation-v2": synexisPresPoster.url,
   "synexis-egyptian-presentation-v2": synexisEgPoster.url,
   "synexis-cinematic-film": synexisFilmPoster.url,
-  "visiontrack-itc2027-film": vtFilmPoster.url,
+  "visiontrack-itc2027-new-film": vtFilmPoster.url,
+  "visiontrack-isef2026-ecosystem-film": vtIsefPoster.url,
   "visiontrack-swarm-v3": vtSwarmPoster.url,
   "fieldwise-nasa-english": fieldwiseEnPoster.url,
   "fieldwise-nasa-egyptian": fieldwiseEgPoster.url,
@@ -140,9 +143,16 @@ const allVideos: VideoItem[] = [
   {
     title: "VisionTrack — ITC 2027 Film",
     category: "Cinematic",
-    description: "The VisionTrack AI film for ITC 2027 — the full story in just over three minutes.",
+    description: "The VisionTrack AI film for ITC 2027 — the full story in three minutes.",
     src: vtFilm.url,
-    duration: "3:10",
+    duration: "3:00",
+  },
+  {
+    title: "VisionTrack — ISEF 2026 Ecosystem Film",
+    category: "Cinematic",
+    description: "The VisionTrack AI ecosystem film for ISEF 2026 — the whole vision, in 4K.",
+    src: vtIsef.url,
+    duration: "3:30",
   },
   {
     title: "VisionTrack — Product Walkthrough",
