@@ -14,3 +14,5 @@
 - [x] Re-link Google Drive in the new workspace (view-only)
 - [x] Remove Portfolio button from contact links
 - [x] Re-link Google Drive after latest workspace move
+- [ ] Deliver the portfolio overview with project images and gallery links
+- [ ] Connect and verify Google Drive after the November 27 workspace move
