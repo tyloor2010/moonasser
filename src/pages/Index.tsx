@@ -27,7 +27,7 @@ const Index = () => {
           <DesignsEntrance />
           <BookEntrance />
         </div>
-        <div id="videos" className="scroll-mt-14"><Videos /></div>
+        <div className="scroll-mt-14"><Videos /></div>
         <SiteContact />
       </Suspense>
     </div>

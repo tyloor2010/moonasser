@@ -4,6 +4,7 @@ import synexisCert from "@/assets/certs/synexis-nasa-cert.webp.asset.json";
 import itcCert from "@/assets/certs/itc-2026-visiontrack-cert.webp.asset.json";
 import nasaPersonalCert from "@/assets/certs/nasa-cert-mohamed-nasser.webp.asset.json";
 import nasaSedikCert from "@/assets/certs/nasa-cert-mohamed-nasser-sedik.webp.asset.json";
+import { Dialog, DialogContent, DialogDescription, DialogTitle } from "@/components/ui/dialog";
 
 type Cert = {
   title: string;
@@ -67,6 +68,7 @@ const SiteCertificates = () => {
                     src={cert.src}
                     alt={cert.title}
                     loading="lazy"
+                    decoding="async"
                     className="h-full w-full object-cover object-top transition-transform duration-300 group-hover:scale-[1.03]"
                   />
                 </div>
@@ -83,32 +85,19 @@ const SiteCertificates = () => {
         </div>
       </div>
 
-      {open && (
-        <div
-          className="fixed inset-0 z-50 flex items-center justify-center bg-black/80 p-4"
-          onClick={() => setOpen(null)}
-          role="dialog"
-          aria-modal="true"
-          aria-label={open.title}
-        >
-          <div
-            className="max-h-[90vh] w-full max-w-4xl overflow-auto border-2 border-black bg-white shadow-[10px_10px_0_hsl(var(--reel-red))]"
-            onClick={(e) => e.stopPropagation()}
-          >
-            <div className="flex items-center justify-between border-b-2 border-black px-4 py-3">
-              <span className="font-display text-sm uppercase text-black">{open.title}</span>
-              <button
-                type="button"
-                onClick={() => setOpen(null)}
-                className="border-2 border-black bg-reel-red px-3 py-1 text-xs font-bold uppercase text-white"
-              >
-                Close
-              </button>
+      <Dialog open={open !== null} onOpenChange={(isOpen) => { if (!isOpen) setOpen(null); }}>
+        <DialogContent className="max-h-[90svh] max-w-4xl overflow-auto border-2 border-black bg-white p-0 shadow-[10px_10px_0_hsl(var(--reel-red))]">
+          {open && <>
+            <div className="border-b-2 border-black px-4 py-3">
+              <DialogTitle className="font-display text-sm uppercase text-black">{open.title}</DialogTitle>
+              <DialogDescription className="sr-only">{open.detail}</DialogDescription>
             </div>
-            <img src={open.src} alt={open.title} className="w-full" />
-          </div>
-        </div>
-      )}
+            <div className="aspect-[4/3] w-full bg-black">
+              <img src={open.src} alt={open.title} decoding="async" className="h-full w-full object-contain" />
+            </div>
+          </>}
+        </DialogContent>
+      </Dialog>
     </section>
   );
 };

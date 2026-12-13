@@ -41,7 +41,7 @@ const SiteApparel = () => {
           onTouchEnd={(e) => { if (startX.current === null) return; const dx = e.changedTouches[0].clientX - startX.current; if (Math.abs(dx) > 40) go(dx < 0 ? 1 : -1); startX.current = null; }}>
           <div className="relative w-full max-w-4xl transition-transform duration-300 ease-out"
             style={{ transform: `rotateX(${tilt.x}deg) rotateY(${tilt.y}deg)` }}>
-            <img key={look.img} src={look.img} alt={`Synexis team sweatshirt ${look.no} — ${look.name}`} decoding="async"
+            <img key={look.img} src={look.img} alt={`Synexis team sweatshirt ${look.no} — ${look.name}`} loading="lazy" decoding="async"
               className="relative aspect-[16/10] w-full rounded-xl border-2 border-reel-ink object-contain shadow-[10px_10px_0_hsl(var(--reel-red))] animate-in fade-in zoom-in-90 duration-500" />
           </div>
           <div aria-hidden className="absolute bottom-0 left-1/2 h-6 w-2/3 -translate-x-1/2 rounded-[50%] bg-reel-ink/15 blur-xl" />

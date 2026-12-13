@@ -5,13 +5,13 @@ import MuteToggle from "./MuteToggle";
 import logoImg from "@/assets/mohamed-avatar.webp";
 
 const navLinks = [
-  { href: "#home", label: "Prologue" },
-  { href: "#chapter-1", label: "Origin" },
+  { href: "#top", label: "Prologue" },
+  { href: "#ma-studio", label: "Origin" },
   { href: "#skills", label: "Arsenal" },
-  { href: "#projects", label: "Lab" },
+  { href: "#work", label: "Lab" },
   { href: "#designs", label: "Designs" },
   { href: "#book", label: "Book" },
-  { href: "#store", label: "Store" },
+  { href: "#apparel", label: "Team Kits" },
   { href: "#videos", label: "Screenings" },
   { href: "#contact", label: "Connect" },
 ];
@@ -64,10 +64,12 @@ const Navigation = () => {
         <div className="container mx-auto px-4">
           <div className="flex items-center justify-between h-14">
             <div className="flex items-center gap-3">
-              <a href="#home" aria-label="Home" className="block">
+              <a href="#top" aria-label="Home" className="block">
                 <img
                   src={logoImg}
                   alt="Mohamed Nasser"
+                  width={32}
+                  height={32}
                   className="h-8 w-8 rounded-lg border border-border/50 object-cover"
                 />
               </a>

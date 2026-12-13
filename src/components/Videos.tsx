@@ -591,7 +591,7 @@ const Videos = () => {
             aria-label={`Watch ${video.title}`} aria-pressed={index === active} onClick={() => select(index)}
             className={`group h-auto w-36 md:w-44 shrink-0 flex-col items-stretch gap-0 rounded-none p-0 whitespace-normal text-left hover:bg-transparent ${index === active ? "text-foreground" : "text-muted-foreground"}`}>
             <div className={`relative aspect-video w-full overflow-hidden border-2 transition-colors ${index === active ? "border-primary" : "border-transparent"}`}>
-              <img src={posterFor(video)} alt="" loading="lazy" className="w-full h-full object-cover transition-transform duration-300 motion-reduce:transition-none group-hover:scale-105" />
+              <img src={posterFor(video)} alt="" loading="lazy" decoding="async" className="w-full h-full object-cover transition-transform duration-300 motion-reduce:transition-none group-hover:scale-105" />
               <span className="motion-thumb-number absolute top-1 left-1 font-mono-tech text-[10px] px-1.5 py-0.5">{String(index + 1).padStart(2, "0")}</span>
               {index === active && <span className="absolute bottom-2 right-2 flex items-end gap-0.5 h-3" aria-hidden="true">{[0, 1, 2].map(i => <span key={i} className={`w-1 h-full bg-primary ${playing ? "animate-eq motion-reduce:animate-none" : ""}`} style={{ animationDelay: `${i * 0.18}s` }} />)}</span>}
             </div>

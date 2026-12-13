@@ -50,7 +50,7 @@ const ScrollReveal = ({ children, className = "", delay = 0, direction = "up" }:
   return (
     <div
       ref={ref}
-      className={`transition-all duration-700 ease-out ${isVisible ? styles.visible : styles.hidden} ${className}`}
+      className={`transition-[opacity,transform] duration-700 ease-out ${isVisible ? styles.visible : styles.hidden} ${className}`}
       style={{ transitionDelay: `${delay}ms` }}
     >
       {children}

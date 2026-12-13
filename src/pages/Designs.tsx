@@ -5,11 +5,15 @@ import { Button } from "@/components/ui/button";
 import { Dialog, DialogContent, DialogTitle } from "@/components/ui/dialog";
 import { designs } from "@/lib/designs";
 
+const PAGE_SIZE = 48;
+
 const Designs = () => {
   const [category, setCategory] = useState("All");
   const [selected, setSelected] = useState<number | null>(null);
+  const [shownCount, setShownCount] = useState(PAGE_SIZE);
   const categories = ["All", ...new Set(designs.map((design) => design.category))];
   const visible = category === "All" ? designs : designs.filter((design) => design.category === category);
+  const shown = visible.slice(0, shownCount);
   const current = selected === null ? undefined : visible[selected];
 
   useEffect(() => {
@@ -54,9 +58,9 @@ const Designs = () => {
           </div>
         ) : (
           <>
-            {categories.length > 2 && <div className="flex flex-wrap gap-2 py-6" aria-label="Design categories">{categories.map((item) => <Button key={item} variant={item === category ? "default" : "ghost"} aria-pressed={item === category} onClick={() => setCategory(item)}>{item}</Button>)}</div>}
+            {categories.length > 2 && <div className="flex flex-wrap gap-2 py-6" aria-label="Design categories">{categories.map((item) => <Button key={item} variant={item === category ? "default" : "ghost"} aria-pressed={item === category} onClick={() => { setCategory(item); setSelected(null); setShownCount(PAGE_SIZE); }}>{item}</Button>)}</div>}
             <div className="designs-grid mt-8">
-              {visible.map((design, index) => (
+              {shown.map((design, index) => (
                 <article key={design.id} className="designs-work">
                   <Button variant="ghost" className="group block h-auto w-full overflow-hidden rounded-none p-0 hover:bg-transparent" aria-label={`View ${design.title}`} onClick={() => setSelected(index)}>
                     <div className="aspect-[4/5] w-full bg-muted/30"><img src={design.image} alt={design.title} loading="lazy" decoding="async" className="h-full w-full object-contain transition-transform duration-500 motion-safe:group-hover:scale-[1.025]" /></div>
@@ -65,13 +69,23 @@ const Designs = () => {
                 </article>
               ))}
             </div>
+            <div className="mt-8 flex flex-col items-center gap-3">
+              <p className="font-mono-tech text-xs text-muted-foreground" aria-live="polite">
+                Showing {Math.min(shownCount, visible.length)} of {visible.length} designs
+              </p>
+              {shownCount < visible.length && (
+                <Button variant="outline" onClick={() => setShownCount((count) => count + PAGE_SIZE)}>
+                  Load more designs
+                </Button>
+              )}
+            </div>
           </>
         )}
         <footer className="flex flex-wrap justify-between gap-3 border-t border-border pt-6 font-mono-tech text-xs text-muted-foreground"><span>MOHAMED NASSER</span><span>MY DESIGNS / {new Date().getFullYear()}</span></footer>
       </main>
       <Dialog open={current !== undefined} onOpenChange={(open) => { if (!open) setSelected(null); }}>
         <DialogContent aria-describedby={undefined} className="max-w-6xl border-border bg-background p-4 pt-12 sm:p-8">
-          {current && <><DialogTitle className="text-lg">{current.title}</DialogTitle><img src={current.image} alt={current.title} className="max-h-[65svh] w-full object-contain" />{current.note && <p className="text-sm font-handwritten text-primary">{current.note}</p>}<div className="flex items-center justify-between gap-3"><span className="text-sm text-muted-foreground">{current.category}</span><div className="flex items-center gap-3"><Button variant="ghost" size="icon" aria-label="Previous design" onClick={() => move(-1)} disabled={visible.length < 2}><ChevronLeft /></Button><span className="font-mono-tech text-xs">{(selected ?? 0) + 1} / {visible.length}</span><Button variant="ghost" size="icon" aria-label="Next design" onClick={() => move(1)} disabled={visible.length < 2}><ChevronRight /></Button></div></div></>}
+          {current && <><DialogTitle className="text-lg">{current.title}</DialogTitle><div className="flex aspect-[4/5] max-h-[65svh] justify-center bg-muted/20"><img src={current.image} alt={current.title} decoding="async" className="h-full w-full object-contain" /></div>{current.note && <p className="text-sm font-handwritten text-primary">{current.note}</p>}<div className="flex items-center justify-between gap-3"><span className="text-sm text-muted-foreground">{current.category}</span><div className="flex items-center gap-3"><Button variant="ghost" size="icon" aria-label="Previous design" onClick={() => move(-1)} disabled={visible.length < 2}><ChevronLeft /></Button><span className="font-mono-tech text-xs">{(selected ?? 0) + 1} / {visible.length}</span><Button variant="ghost" size="icon" aria-label="Next design" onClick={() => move(1)} disabled={visible.length < 2}><ChevronRight /></Button></div></div></>}
         </DialogContent>
       </Dialog>
     </div>

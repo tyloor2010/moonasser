@@ -14,7 +14,7 @@ const reloadOnce = () => {
 
 // After a redeploy, an open tab may request old chunk files that no longer
 // exist. Reload once (guarded for 10s) to pick up the fresh build.
-export const lazyWithRetry = <T extends ComponentType<any>>(factory: () => Promise<{ default: T }>) =>
+export const lazyWithRetry = <T extends ComponentType>(factory: () => Promise<{ default: T }>) =>
   lazy(async () => {
     try {
       const mod = await factory();

@@ -1,7 +1,14 @@
+import { useEffect } from "react";
 import { Link, useLocation } from "react-router-dom";
 
 const NotFound = () => {
   const { pathname } = useLocation();
+
+  useEffect(() => {
+    const previousTitle = document.title;
+    document.title = "Page Not Found — Mohamed Nasser";
+    return () => { document.title = previousTitle; };
+  }, []);
 
   return (
     <main className="flex min-h-screen items-center justify-center bg-background px-6 text-foreground">

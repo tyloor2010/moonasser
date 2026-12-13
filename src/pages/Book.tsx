@@ -1,3 +1,4 @@
+import { useEffect } from "react";
 import { ArrowLeft, BookOpen, Moon, Sun, Download } from "lucide-react";
 import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
@@ -22,6 +23,13 @@ const editions = [
 ];
 
 const Book = () => {
+  useEffect(() => {
+    const previousTitle = document.title;
+    document.title = "The Dev Field Book — Mohamed Nasser";
+    window.scrollTo({ top: 0, behavior: "instant" });
+    return () => { document.title = previousTitle; };
+  }, []);
+
   return (
     <main className="min-h-svh bg-background">
       <div className="container mx-auto px-5 py-10 md:py-16">

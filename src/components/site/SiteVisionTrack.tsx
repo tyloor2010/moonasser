@@ -72,7 +72,9 @@ export default function SiteVisionTrack() {
         <DialogContent className="max-h-[94svh] w-[calc(100%-2rem)] max-w-6xl overflow-auto rounded-lg p-4 pt-10">
           <DialogTitle>{drawing.title}</DialogTitle>
           <DialogDescription>{drawing.detail} · Vision Track AI / ISEF 2026</DialogDescription>
-          <img src={drawing.src} alt={drawing.alt} className="max-h-[72svh] w-full object-contain" />
+          <div className="aspect-[16/10] w-full">
+            <img src={drawing.src} alt={drawing.alt} decoding="async" className="h-full w-full object-contain" />
+          </div>
         </DialogContent>
       </Dialog>
     </section>
