@@ -1,4 +1,12 @@
-import { Facebook, Github, Music2, Instagram, Linkedin, Rocket, type LucideIcon } from "lucide-react";
+import {
+  Facebook,
+  Github,
+  Music2,
+  Instagram,
+  Linkedin,
+  Rocket,
+  type LucideIcon,
+} from "lucide-react";
 
 export const EMAIL = "moonasser.official@gmail.com";
 

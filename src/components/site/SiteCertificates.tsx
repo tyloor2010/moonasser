@@ -4,7 +4,12 @@ import synexisCert from "@/assets/certs/synexis-nasa-cert.webp.asset.json";
 import itcCert from "@/assets/certs/itc-2026-visiontrack-cert.webp.asset.json";
 import nasaPersonalCert from "@/assets/certs/nasa-cert-mohamed-nasser.webp.asset.json";
 import nasaSedikCert from "@/assets/certs/nasa-cert-mohamed-nasser-sedik.webp.asset.json";
-import { Dialog, DialogContent, DialogDescription, DialogTitle } from "@/components/ui/dialog";
+import {
+  Dialog,
+  DialogContent,
+  DialogDescription,
+  DialogTitle,
+} from "@/components/ui/dialog";
 
 type Cert = {
   title: string;
@@ -17,25 +22,29 @@ const certs: Cert[] = [
   {
     title: "Galactic Problem Solver",
     tag: "NASA Space Apps 2026",
-    detail: "Awarded to team Synexis for outstanding participation in the 2026 NASA Space Apps Challenge.",
+    detail:
+      "Awarded to team Synexis for outstanding participation in the 2026 NASA Space Apps Challenge.",
     src: synexisCert.url,
   },
   {
     title: "Certificate of Appreciation",
     tag: "ITC-Egypt 2026",
-    detail: "Outstanding performance in the ITC-Egypt 2026 competition with the Vision Track AI project.",
+    detail:
+      "Outstanding performance in the ITC-Egypt 2026 competition with the Vision Track AI project.",
     src: itcCert.url,
   },
   {
     title: "Galactic Problem Solver",
     tag: "NASA Space Apps 2026 — Synexis",
-    detail: "Personal certificate awarded to Mohamed Nasser for the 2026 NASA Space Apps Challenge with team Synexis.",
+    detail:
+      "Personal certificate awarded to Mohamed Nasser for the 2026 NASA Space Apps Challenge with team Synexis.",
     src: nasaPersonalCert.url,
   },
   {
     title: "Galactic Problem Solver",
     tag: "NASA Space Apps 2026 — Quartella Apex",
-    detail: "Awarded to Mohamed Nasser Sedik for the 2026 NASA Space Apps Challenge (Giza, online) with team Quartella Apex and the FieldWise project.",
+    detail:
+      "Awarded to Mohamed Nasser Sedik for the 2026 NASA Space Apps Challenge (Giza, online) with team Quartella Apex and the FieldWise project.",
     src: nasaSedikCert.url,
   },
 ];
@@ -76,8 +85,12 @@ const SiteCertificates = () => {
                   <span className="inline-block border border-black bg-reel-yellow px-2 py-0.5 text-[11px] font-bold uppercase tracking-wider text-black">
                     {cert.tag}
                   </span>
-                  <h3 className="mt-3 font-display text-xl uppercase text-black">{cert.title}</h3>
-                  <p className="mt-2 text-sm leading-relaxed text-black/70">{cert.detail}</p>
+                  <h3 className="mt-3 font-display text-xl uppercase text-black">
+                    {cert.title}
+                  </h3>
+                  <p className="mt-2 text-sm leading-relaxed text-black/70">
+                    {cert.detail}
+                  </p>
                 </div>
               </button>
             </Reveal>
@@ -85,17 +98,33 @@ const SiteCertificates = () => {
         </div>
       </div>
 
-      <Dialog open={open !== null} onOpenChange={(isOpen) => { if (!isOpen) setOpen(null); }}>
+      <Dialog
+        open={open !== null}
+        onOpenChange={(isOpen) => {
+          if (!isOpen) setOpen(null);
+        }}
+      >
         <DialogContent className="max-h-[90svh] max-w-4xl overflow-auto border-2 border-black bg-white p-0 shadow-[10px_10px_0_hsl(var(--reel-red))]">
-          {open && <>
-            <div className="border-b-2 border-black px-4 py-3">
-              <DialogTitle className="font-display text-sm uppercase text-black">{open.title}</DialogTitle>
-              <DialogDescription className="sr-only">{open.detail}</DialogDescription>
-            </div>
-            <div className="aspect-[4/3] w-full bg-black">
-              <img src={open.src} alt={open.title} decoding="async" className="h-full w-full object-contain" />
-            </div>
-          </>}
+          {open && (
+            <>
+              <div className="border-b-2 border-black px-4 py-3">
+                <DialogTitle className="font-display text-sm uppercase text-black">
+                  {open.title}
+                </DialogTitle>
+                <DialogDescription className="sr-only">
+                  {open.detail}
+                </DialogDescription>
+              </div>
+              <div className="aspect-[4/3] w-full bg-black">
+                <img
+                  src={open.src}
+                  alt={open.title}
+                  decoding="async"
+                  className="h-full w-full object-contain"
+                />
+              </div>
+            </>
+          )}
         </DialogContent>
       </Dialog>
     </section>

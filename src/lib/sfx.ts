@@ -1,9 +1,3 @@
-/**
- * Lightweight cinematic SFX engine using the Web Audio API.
- * No external assets — all sounds synthesized on-the-fly.
- * Respects a global "muted" state persisted in localStorage.
- */
-
 const MUTE_KEY = "sfx-muted-v1";
 
 let ctx: AudioContext | null = null;
@@ -24,7 +18,10 @@ export const setMuted = (muted: boolean) => {
   localStorage.setItem(MUTE_KEY, muted ? "1" : "0");
   if (masterGain && ctx) {
     masterGain.gain.cancelScheduledValues(ctx.currentTime);
-    masterGain.gain.linearRampToValueAtTime(muted ? 0 : 0.5, ctx.currentTime + 0.15);
+    masterGain.gain.linearRampToValueAtTime(
+      muted ? 0 : 0.5,
+      ctx.currentTime + 0.15,
+    );
   }
   listeners.forEach((l) => l(muted));
 };
@@ -40,7 +37,10 @@ const ensureCtx = (): { ctx: AudioContext; gain: GainNode } | null => {
   if (typeof window === "undefined" || !hasGesture) return null;
   try {
     if (!ctx) {
-      const AC = window.AudioContext || (window as Window & { webkitAudioContext?: typeof AudioContext }).webkitAudioContext;
+      const AC =
+        window.AudioContext ||
+        (window as Window & { webkitAudioContext?: typeof AudioContext })
+          .webkitAudioContext;
       if (!AC) return null;
       ctx = new AC({ latencyHint: "interactive" });
       masterGain = ctx.createGain();
@@ -56,7 +56,6 @@ const ensureCtx = (): { ctx: AudioContext; gain: GainNode } | null => {
   }
 };
 
-/** Call once on first user interaction to unlock audio on iOS/Safari. */
 export const unlockAudio = () => {
   if (unlocked || typeof window === "undefined") return;
   const out = ensureCtx();
@@ -65,7 +64,6 @@ export const unlockAudio = () => {
   unlocked = true;
 };
 
-// Audio is only created after the first real user gesture (avoids browser autoplay warnings).
 if (typeof window !== "undefined") {
   const resumeOnGesture = () => {
     hasGesture = true;
@@ -76,7 +74,11 @@ if (typeof window !== "undefined") {
     unlocked = true;
   };
   ["pointerdown", "touchstart", "keydown"].forEach((evt) => {
-    window.addEventListener(evt, resumeOnGesture, { once: false, passive: true, capture: true });
+    window.addEventListener(evt, resumeOnGesture, {
+      once: false,
+      passive: true,
+      capture: true,
+    });
   });
 }
 
@@ -94,7 +96,6 @@ const getNoise = (c: AudioContext, duration: number) => {
   return b;
 };
 
-/** Soft cinematic whoosh — used for intro reveals */
 export const playWhoosh = (duration = 1.2) => {
   if (isMuted()) return;
   const out = ensureCtx();
@@ -102,7 +103,6 @@ export const playWhoosh = (duration = 1.2) => {
   const { ctx, gain } = out;
   const now = ctx.currentTime;
 
-  // Filtered noise
   const buffer = getNoise(ctx, duration);
 
   const noise = ctx.createBufferSource();
@@ -125,7 +125,6 @@ export const playWhoosh = (duration = 1.2) => {
   noise.stop(now + duration);
 };
 
-/** Subtle UI click — short, soft */
 export const playClick = () => {
   if (isMuted()) return;
   const out = ensureCtx();
@@ -148,7 +147,6 @@ export const playClick = () => {
   osc.stop(now + 0.15);
 };
 
-/** Cinematic deep boom — used for big reveals */
 export const playBoom = () => {
   if (isMuted()) return;
   const out = ensureCtx();
@@ -171,7 +169,6 @@ export const playBoom = () => {
   osc.stop(now + 1.5);
 };
 
-/** Soft typewriter blip for chat/typing */
 export const playBlip = () => {
   if (isMuted()) return;
   const out = ensureCtx();
@@ -193,8 +190,6 @@ export const playBlip = () => {
   osc.stop(now + 0.06);
 };
 
-/** Continuous low ambient hum — returns a stop fn.
- *  Note: we always create the nodes; the master gain handles muting so unmuting mid-play works. */
 export const playAmbient = (): (() => void) => {
   const out = ensureCtx();
   if (!out) return () => {};

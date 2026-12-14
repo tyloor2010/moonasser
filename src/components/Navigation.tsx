@@ -28,7 +28,6 @@ const Navigation = () => {
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
-  // Live Cairo clock for the menu footer — only ticks while the menu is open
   useEffect(() => {
     if (!isMobileMenuOpen) return;
     const fmt = new Intl.DateTimeFormat("en-GB", {
@@ -44,7 +43,6 @@ const Navigation = () => {
     return () => clearInterval(id);
   }, [isMobileMenuOpen]);
 
-  // Lock body scroll while the menu is open
   useEffect(() => {
     document.body.style.overflow = isMobileMenuOpen ? "hidden" : "";
     return () => {
@@ -106,12 +104,12 @@ const Navigation = () => {
         </div>
       </nav>
 
-      {/* Full-screen cinematic mobile menu */}
       {isMobileMenuOpen && (
         <div className="fixed inset-0 z-40 md:hidden flex flex-col bg-background overflow-hidden">
-
-          {/* Links */}
-          <nav aria-label="Mobile navigation" className="mobile-menu-links mt-14 min-h-0 flex-1 flex flex-col justify-start px-8 pt-4 pb-4 space-y-1 overflow-y-auto overscroll-contain">
+          <nav
+            aria-label="Mobile navigation"
+            className="mobile-menu-links mt-14 min-h-0 flex-1 flex flex-col justify-start px-8 pt-4 pb-4 space-y-1 overflow-y-auto overscroll-contain"
+          >
             {navLinks.map((link, i) => (
               <a
                 key={link.href}
@@ -131,7 +129,6 @@ const Navigation = () => {
             ))}
           </nav>
 
-          {/* Footer */}
           <footer className="shrink-0 px-8 pb-8 pt-5 flex flex-col gap-4 border-t border-border/30">
             <div className="flex items-center gap-3">
               <span className="relative flex h-2 w-2">

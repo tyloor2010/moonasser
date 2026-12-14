@@ -1,6 +1,12 @@
 import { useEffect, useState } from "react";
 import { Volume2, VolumeX } from "lucide-react";
-import { isMuted, setMuted, subscribeMute, unlockAudio, playClick } from "@/lib/sfx";
+import {
+  isMuted,
+  setMuted,
+  subscribeMute,
+  unlockAudio,
+  playClick,
+} from "@/lib/sfx";
 
 const MuteToggle = () => {
   const [muted, setMutedState] = useState<boolean>(true);
@@ -29,7 +35,6 @@ const MuteToggle = () => {
         muted ? "border-border/70" : "border-primary/45"
       }`}
     >
-      {/* Icon disc */}
       <span
         className={`flex h-6 w-6 items-center justify-center rounded-full transition-all duration-500 ${
           muted
@@ -37,10 +42,13 @@ const MuteToggle = () => {
             : "bg-primary text-primary-foreground animate-play-pulse"
         }`}
       >
-        {muted ? <VolumeX className="h-3.5 w-3.5" /> : <Volume2 className="h-3.5 w-3.5" />}
+        {muted ? (
+          <VolumeX className="h-3.5 w-3.5" />
+        ) : (
+          <Volume2 className="h-3.5 w-3.5" />
+        )}
       </span>
 
-      {/* Equalizer — moves only while sound is on */}
       <span className="hidden h-3 items-end gap-[2.5px] sm:flex">
         {[0, 1, 2].map((i) => (
           <span
@@ -53,7 +61,6 @@ const MuteToggle = () => {
         ))}
       </span>
 
-      {/* State label */}
       <span className="hidden font-mono-tech text-[9px] tracking-[0.22em] text-muted-foreground transition-colors duration-500 group-hover:text-primary lg:block">
         {muted ? "SOUND OFF" : "SOUND ON"}
       </span>

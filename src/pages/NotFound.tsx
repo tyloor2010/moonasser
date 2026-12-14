@@ -7,16 +7,26 @@ const NotFound = () => {
   useEffect(() => {
     const previousTitle = document.title;
     document.title = "Page Not Found — Mohamed Nasser";
-    return () => { document.title = previousTitle; };
+    return () => {
+      document.title = previousTitle;
+    };
   }, []);
 
   return (
     <main className="flex min-h-screen items-center justify-center bg-background px-6 text-foreground">
       <div className="max-w-md text-center">
-        <p className="font-mono-tech text-xs tracking-[0.3em] text-primary">ERROR / 404</p>
-        <h1 className="font-display mt-4 text-7xl leading-none sm:text-8xl">Lost chapter</h1>
+        <p className="font-mono-tech text-xs tracking-[0.3em] text-primary">
+          ERROR / 404
+        </p>
+        <h1 className="font-display mt-4 text-7xl leading-none sm:text-8xl">
+          Lost chapter
+        </h1>
         <p className="mt-6 text-muted-foreground">
-          الصفحة <span className="font-mono-tech text-foreground break-all">{pathname}</span> مش موجودة.
+          الصفحة{" "}
+          <span className="font-mono-tech text-foreground break-all">
+            {pathname}
+          </span>{" "}
+          مش موجودة.
         </p>
         <Link
           to="/"
