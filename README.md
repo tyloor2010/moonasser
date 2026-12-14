@@ -18,7 +18,7 @@ Mohamed Nasser
 
 <p align="center">
   <a href="https://moonasser.site">
-    <img src="./public/media/c35d9f8d-f5c8-4e32-b5f2-5e5b08d03c2c/og-cover-face-v2.webp" alt="Mohamed Nasser — moonasser.site" width="100%">
+    <img src="./public/avatar.jpg" alt="Monochrome ASCII portrait of Mohamed Nasser" width="260">
   </a>
 </p>
 
