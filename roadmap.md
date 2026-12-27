@@ -16,3 +16,4 @@
 - [x] Re-link Google Drive after latest workspace move
 - [x] Deliver the portfolio overview with project images and gallery links
 - [x] Connect and verify Google Drive after the November 27 workspace move
+- [x] Add a clean Upwork portfolio thumbnail previewing the site
