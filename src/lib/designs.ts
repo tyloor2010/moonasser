@@ -1,480 +1,4 @@
-import d473 from "@/assets/designs/design-473.webp.asset.json";
-import d474 from "@/assets/designs/design-474.webp.asset.json";
-import d475 from "@/assets/designs/design-475.webp.asset.json";
-import d476 from "@/assets/designs/design-476.webp.asset.json";
-import d478 from "@/assets/designs/design-478.webp.asset.json";
-import d477 from "@/assets/designs/design-477.webp.asset.json";
-import d469 from "@/assets/designs/design-469.webp.asset.json";
-import d470 from "@/assets/designs/design-470.webp.asset.json";
-import d471 from "@/assets/designs/design-471.webp.asset.json";
-import d472 from "@/assets/designs/design-472.webp.asset.json";
-import d452 from "@/assets/designs/design-452.webp.asset.json";
-import d453 from "@/assets/designs/design-453.webp.asset.json";
-import d454 from "@/assets/designs/design-454.webp.asset.json";
-import d455 from "@/assets/designs/design-455.webp.asset.json";
-import d456 from "@/assets/designs/design-456.webp.asset.json";
-import d457 from "@/assets/designs/design-457.webp.asset.json";
-import d458 from "@/assets/designs/design-458.webp.asset.json";
-import d459 from "@/assets/designs/design-459.webp.asset.json";
-import d460 from "@/assets/designs/design-460.webp.asset.json";
-import d461 from "@/assets/designs/design-461.webp.asset.json";
-import d462 from "@/assets/designs/design-462.webp.asset.json";
-import d463 from "@/assets/designs/design-463.webp.asset.json";
-import d464 from "@/assets/designs/design-464.webp.asset.json";
-import d465 from "@/assets/designs/design-465.webp.asset.json";
-import d466 from "@/assets/designs/design-466.webp.asset.json";
-import d467 from "@/assets/designs/design-467.webp.asset.json";
-import d468 from "@/assets/designs/design-468.webp.asset.json";
-import d451 from "@/assets/designs/design-451.webp.asset.json";
-import d446 from "@/assets/designs/design-446.webp.asset.json";
-import d447 from "@/assets/designs/design-447.webp.asset.json";
-import d448 from "@/assets/designs/design-448.webp.asset.json";
-import d449 from "@/assets/designs/design-449.webp.asset.json";
-import d450 from "@/assets/designs/design-450.webp.asset.json";
-import d443 from "@/assets/designs/design-443.webp.asset.json";
-import d444 from "@/assets/designs/design-444.webp.asset.json";
-import d445 from "@/assets/designs/design-445.webp.asset.json";
-import d435 from "@/assets/designs/design-435.webp.asset.json";
-import d436 from "@/assets/designs/design-436.webp.asset.json";
-import d437 from "@/assets/designs/design-437.webp.asset.json";
-import d438 from "@/assets/designs/design-438.webp.asset.json";
-import d439 from "@/assets/designs/design-439.webp.asset.json";
-import d440 from "@/assets/designs/design-440.webp.asset.json";
-import d441 from "@/assets/designs/design-441.webp.asset.json";
-import d442 from "@/assets/designs/design-442.webp.asset.json";
-import d425 from "@/assets/designs/design-425.webp.asset.json";
-import d426 from "@/assets/designs/design-426.webp.asset.json";
-import d427 from "@/assets/designs/design-427.webp.asset.json";
-import d428 from "@/assets/designs/design-428.webp.asset.json";
-import d429 from "@/assets/designs/design-429.webp.asset.json";
-import d430 from "@/assets/designs/design-430.webp.asset.json";
-import d431 from "@/assets/designs/design-431.webp.asset.json";
-import d432 from "@/assets/designs/design-432.webp.asset.json";
-import d433 from "@/assets/designs/design-433.webp.asset.json";
-import d434 from "@/assets/designs/design-434.webp.asset.json";
-import d419 from "@/assets/designs/design-419.webp.asset.json";
-import d420 from "@/assets/designs/design-420.webp.asset.json";
-import d421 from "@/assets/designs/design-421.webp.asset.json";
-import d422 from "@/assets/designs/design-422.webp.asset.json";
-import d423 from "@/assets/designs/design-423.webp.asset.json";
-import d424 from "@/assets/designs/design-424.webp.asset.json";
-import d416 from "@/assets/designs/design-416.webp.asset.json";
-import d417 from "@/assets/designs/design-417.webp.asset.json";
-import d418 from "@/assets/designs/design-418.webp.asset.json";
-import d410 from "@/assets/designs/design-410.webp.asset.json";
-import d411 from "@/assets/designs/design-411.webp.asset.json";
-import d412 from "@/assets/designs/design-412.webp.asset.json";
-import d413 from "@/assets/designs/design-413.webp.asset.json";
-import d414 from "@/assets/designs/design-414.webp.asset.json";
-import d415 from "@/assets/designs/design-415.webp.asset.json";
-import d392 from "@/assets/designs/design-392.webp.asset.json";
-import d393 from "@/assets/designs/design-393.webp.asset.json";
-import d395 from "@/assets/designs/design-395.webp.asset.json";
-import d396 from "@/assets/designs/design-396.webp.asset.json";
-import d397 from "@/assets/designs/design-397.webp.asset.json";
-import d398 from "@/assets/designs/design-398.webp.asset.json";
-import d399 from "@/assets/designs/design-399.webp.asset.json";
-import d400 from "@/assets/designs/design-400.webp.asset.json";
-import d401 from "@/assets/designs/design-401.webp.asset.json";
-import d402 from "@/assets/designs/design-402.webp.asset.json";
-import d403 from "@/assets/designs/design-403.webp.asset.json";
-import d404 from "@/assets/designs/design-404.webp.asset.json";
-import d405 from "@/assets/designs/design-405.webp.asset.json";
-import d406 from "@/assets/designs/design-406.webp.asset.json";
-import d407 from "@/assets/designs/design-407.webp.asset.json";
-import d408 from "@/assets/designs/design-408.webp.asset.json";
-import d409 from "@/assets/designs/design-409.webp.asset.json";
-import d394 from "@/assets/designs/design-394.webp.asset.json";
-import d384 from "@/assets/designs/design-384.webp.asset.json";
-import d385 from "@/assets/designs/design-385.webp.asset.json";
-import d386 from "@/assets/designs/design-386.webp.asset.json";
-import d387 from "@/assets/designs/design-387.webp.asset.json";
-import d388 from "@/assets/designs/design-388.webp.asset.json";
-import d389 from "@/assets/designs/design-389.webp.asset.json";
-import d390 from "@/assets/designs/design-390.webp.asset.json";
-import d391 from "@/assets/designs/design-391.webp.asset.json";
-import d371 from "@/assets/designs/design-371.webp.asset.json";
-import d378 from "@/assets/designs/design-378.webp.asset.json";
-import d379 from "@/assets/designs/design-379.webp.asset.json";
-import d380 from "@/assets/designs/design-380.webp.asset.json";
-import d381 from "@/assets/designs/design-381.webp.asset.json";
-import d382 from "@/assets/designs/design-382.webp.asset.json";
-import d383 from "@/assets/designs/design-383.webp.asset.json";
-import d372 from "@/assets/designs/design-372.webp.asset.json";
-import d373 from "@/assets/designs/design-373.webp.asset.json";
-import d374 from "@/assets/designs/design-374.webp.asset.json";
-import d375 from "@/assets/designs/design-375.webp.asset.json";
-import d376 from "@/assets/designs/design-376.webp.asset.json";
-import d377 from "@/assets/designs/design-377.webp.asset.json";
-import d341 from "@/assets/designs/design-341.webp.asset.json";
-import d342 from "@/assets/designs/design-342.webp.asset.json";
-import d343 from "@/assets/designs/design-343.webp.asset.json";
-import d344 from "@/assets/designs/design-344.webp.asset.json";
-import d345 from "@/assets/designs/design-345.webp.asset.json";
-import d346 from "@/assets/designs/design-346.webp.asset.json";
-import d347 from "@/assets/designs/design-347.webp.asset.json";
-import d348 from "@/assets/designs/design-348.webp.asset.json";
-import d349 from "@/assets/designs/design-349.webp.asset.json";
-import d350 from "@/assets/designs/design-350.webp.asset.json";
-import d351 from "@/assets/designs/design-351.webp.asset.json";
-import d352 from "@/assets/designs/design-352.webp.asset.json";
-import d353 from "@/assets/designs/design-353.webp.asset.json";
-import d354 from "@/assets/designs/design-354.webp.asset.json";
-import d355 from "@/assets/designs/design-355.webp.asset.json";
-import d356 from "@/assets/designs/design-356.webp.asset.json";
-import d357 from "@/assets/designs/design-357.webp.asset.json";
-import d358 from "@/assets/designs/design-358.webp.asset.json";
-import d359 from "@/assets/designs/design-359.webp.asset.json";
-import d360 from "@/assets/designs/design-360.webp.asset.json";
-import d361 from "@/assets/designs/design-361.webp.asset.json";
-import d362 from "@/assets/designs/design-362.webp.asset.json";
-import d363 from "@/assets/designs/design-363.webp.asset.json";
-import d364 from "@/assets/designs/design-364.webp.asset.json";
-import d365 from "@/assets/designs/design-365.webp.asset.json";
-import d366 from "@/assets/designs/design-366.webp.asset.json";
-import d367 from "@/assets/designs/design-367.webp.asset.json";
-import d368 from "@/assets/designs/design-368.webp.asset.json";
-import d369 from "@/assets/designs/design-369.webp.asset.json";
-import d370 from "@/assets/designs/design-370.webp.asset.json";
-import d340 from "@/assets/designs/design-340.webp.asset.json";
-import d318 from "@/assets/designs/design-318.webp.asset.json";
-import d319 from "@/assets/designs/design-319.webp.asset.json";
-import d320 from "@/assets/designs/design-320.webp.asset.json";
-import d321 from "@/assets/designs/design-321.webp.asset.json";
-import d322 from "@/assets/designs/design-322.webp.asset.json";
-import d323 from "@/assets/designs/design-323.webp.asset.json";
-import d324 from "@/assets/designs/design-324.webp.asset.json";
-import d325 from "@/assets/designs/design-325.webp.asset.json";
-import d326 from "@/assets/designs/design-326.webp.asset.json";
-import d327 from "@/assets/designs/design-327.webp.asset.json";
-import d328 from "@/assets/designs/design-328.webp.asset.json";
-import d329 from "@/assets/designs/design-329.webp.asset.json";
-import d330 from "@/assets/designs/design-330.webp.asset.json";
-import d331 from "@/assets/designs/design-331.webp.asset.json";
-import d332 from "@/assets/designs/design-332.webp.asset.json";
-import d333 from "@/assets/designs/design-333.webp.asset.json";
-import d334 from "@/assets/designs/design-334.webp.asset.json";
-import d335 from "@/assets/designs/design-335.webp.asset.json";
-import d336 from "@/assets/designs/design-336.webp.asset.json";
-import d337 from "@/assets/designs/design-337.webp.asset.json";
-import d338 from "@/assets/designs/design-338.webp.asset.json";
-import d339 from "@/assets/designs/design-339.webp.asset.json";
-import d251 from "@/assets/designs/design-251.webp.asset.json";
-import d311 from "@/assets/designs/design-311.webp.asset.json";
-import d312 from "@/assets/designs/design-312.webp.asset.json";
-import d313 from "@/assets/designs/design-313.webp.asset.json";
-import d314 from "@/assets/designs/design-314.webp.asset.json";
-import d315 from "@/assets/designs/design-315.webp.asset.json";
-import d316 from "@/assets/designs/design-316.webp.asset.json";
-import d317 from "@/assets/designs/design-317.webp.asset.json";
-import d252 from "@/assets/designs/design-252.webp.asset.json";
-import d253 from "@/assets/projects/stem-edu-logo.webp.asset.json";
-import d254 from "@/assets/designs/design-254.webp.asset.json";
-import d255 from "@/assets/designs/design-255.webp.asset.json";
-import d256 from "@/assets/designs/design-256.webp.asset.json";
-import d257 from "@/assets/designs/design-257.webp.asset.json";
-import d258 from "@/assets/designs/design-258.webp.asset.json";
-import d259 from "@/assets/designs/design-259.webp.asset.json";
-import d260 from "@/assets/designs/design-260.webp.asset.json";
-import d261 from "@/assets/designs/design-261.webp.asset.json";
-import d262 from "@/assets/designs/design-262.webp.asset.json";
-import d263 from "@/assets/designs/design-263.webp.asset.json";
-import d264 from "@/assets/designs/design-264.webp.asset.json";
-import d265 from "@/assets/designs/design-265.webp.asset.json";
-import d266 from "@/assets/designs/design-266.webp.asset.json";
-import d267 from "@/assets/designs/design-267.webp.asset.json";
-import d268 from "@/assets/designs/design-268.webp.asset.json";
-import d269 from "@/assets/designs/design-269.webp.asset.json";
-import d270 from "@/assets/designs/design-270.webp.asset.json";
-import d271 from "@/assets/designs/design-271.webp.asset.json";
-import d272 from "@/assets/designs/design-272.webp.asset.json";
-import d273 from "@/assets/designs/design-273.webp.asset.json";
-import d274 from "@/assets/designs/design-274.webp.asset.json";
-import d275 from "@/assets/designs/design-275.webp.asset.json";
-import d276 from "@/assets/designs/design-276.webp.asset.json";
-import d277 from "@/assets/designs/design-277.webp.asset.json";
-import d278 from "@/assets/designs/design-278.webp.asset.json";
-import d279 from "@/assets/designs/design-279.webp.asset.json";
-import d280 from "@/assets/designs/design-280.webp.asset.json";
-import d281 from "@/assets/designs/design-281.webp.asset.json";
-import d282 from "@/assets/designs/design-282.webp.asset.json";
-import d283 from "@/assets/designs/design-283.webp.asset.json";
-import d284 from "@/assets/designs/design-284.webp.asset.json";
-import d285 from "@/assets/designs/design-285.webp.asset.json";
-import d286 from "@/assets/designs/design-286.webp.asset.json";
-import d287 from "@/assets/designs/design-287.webp.asset.json";
-import d288 from "@/assets/designs/design-288.webp.asset.json";
-import d289 from "@/assets/designs/design-289.webp.asset.json";
-import d290 from "@/assets/designs/design-290.webp.asset.json";
-import d291 from "@/assets/designs/design-291.webp.asset.json";
-import d292 from "@/assets/designs/design-292.webp.asset.json";
-import d293 from "@/assets/designs/design-293.webp.asset.json";
-import d294 from "@/assets/designs/design-294.webp.asset.json";
-import d295 from "@/assets/designs/design-295.webp.asset.json";
-import d296 from "@/assets/designs/design-296.webp.asset.json";
-import d297 from "@/assets/designs/design-297.webp.asset.json";
-import d298 from "@/assets/designs/design-298.webp.asset.json";
-import d299 from "@/assets/designs/design-299.webp.asset.json";
-import d300 from "@/assets/designs/design-300.webp.asset.json";
-import d301 from "@/assets/designs/design-301.webp.asset.json";
-import d302 from "@/assets/designs/design-302.webp.asset.json";
-import d303 from "@/assets/designs/design-303.webp.asset.json";
-import d304 from "@/assets/designs/design-304.webp.asset.json";
-import d305 from "@/assets/designs/design-305.webp.asset.json";
-import d306 from "@/assets/designs/design-306.webp.asset.json";
-import d307 from "@/assets/designs/design-307.webp.asset.json";
-import d308 from "@/assets/designs/design-308.webp.asset.json";
-import d309 from "@/assets/designs/design-309.webp.asset.json";
-import d310 from "@/assets/designs/design-310.webp.asset.json";
 
-import d162 from "@/assets/designs/design-162.webp.asset.json";
-import d163 from "@/assets/designs/design-163.webp.asset.json";
-import d164 from "@/assets/designs/design-164.webp.asset.json";
-import d165 from "@/assets/designs/design-165.webp.asset.json";
-import d166 from "@/assets/designs/design-166.webp.asset.json";
-import d167 from "@/assets/designs/design-167.webp.asset.json";
-import d168 from "@/assets/designs/design-168.webp.asset.json";
-import d169 from "@/assets/designs/design-169.webp.asset.json";
-import d170 from "@/assets/designs/design-170.webp.asset.json";
-import d171 from "@/assets/designs/design-171.webp.asset.json";
-import d172 from "@/assets/designs/design-172.webp.asset.json";
-import d173 from "@/assets/designs/design-173.webp.asset.json";
-import d174 from "@/assets/designs/design-174.webp.asset.json";
-import d175 from "@/assets/designs/design-175.webp.asset.json";
-import d176 from "@/assets/designs/design-176.webp.asset.json";
-import d177 from "@/assets/designs/design-177.webp.asset.json";
-import d178 from "@/assets/designs/design-178.webp.asset.json";
-import d179 from "@/assets/designs/design-179.webp.asset.json";
-import d180 from "@/assets/designs/design-180.webp.asset.json";
-import d181 from "@/assets/designs/design-181.webp.asset.json";
-import d182 from "@/assets/designs/design-182.webp.asset.json";
-import d183 from "@/assets/designs/design-183.webp.asset.json";
-import d184 from "@/assets/designs/design-184.webp.asset.json";
-import d185 from "@/assets/designs/design-185.webp.asset.json";
-import d186 from "@/assets/designs/design-186.webp.asset.json";
-import d187 from "@/assets/designs/design-187.webp.asset.json";
-import d188 from "@/assets/designs/design-188.webp.asset.json";
-import d189 from "@/assets/designs/design-189.webp.asset.json";
-import d190 from "@/assets/designs/design-190.webp.asset.json";
-import d191 from "@/assets/designs/design-191.webp.asset.json";
-import d192 from "@/assets/designs/design-192.webp.asset.json";
-import d193 from "@/assets/designs/design-193.webp.asset.json";
-import d194 from "@/assets/designs/design-194.webp.asset.json";
-import d195 from "@/assets/designs/design-195.webp.asset.json";
-import d196 from "@/assets/designs/design-196.webp.asset.json";
-import d197 from "@/assets/designs/design-197.webp.asset.json";
-import d198 from "@/assets/designs/design-198.webp.asset.json";
-import d199 from "@/assets/designs/design-199.webp.asset.json";
-import d200 from "@/assets/designs/design-200.webp.asset.json";
-import d201 from "@/assets/designs/design-201.webp.asset.json";
-import d202 from "@/assets/designs/design-202.webp.asset.json";
-import d203 from "@/assets/designs/design-203.webp.asset.json";
-import d204 from "@/assets/designs/design-204.webp.asset.json";
-import d205 from "@/assets/designs/design-205.webp.asset.json";
-import d206 from "@/assets/designs/design-206.webp.asset.json";
-import d207 from "@/assets/designs/design-207.webp.asset.json";
-import d208 from "@/assets/designs/design-208.webp.asset.json";
-import d209 from "@/assets/designs/design-209.webp.asset.json";
-import d210 from "@/assets/designs/design-210.webp.asset.json";
-import d211 from "@/assets/designs/design-211.webp.asset.json";
-import d212 from "@/assets/designs/design-212.webp.asset.json";
-import d213 from "@/assets/designs/design-213.webp.asset.json";
-import d214 from "@/assets/designs/design-214.webp.asset.json";
-import d215 from "@/assets/designs/design-215.webp.asset.json";
-import d216 from "@/assets/designs/design-216.webp.asset.json";
-import d217 from "@/assets/designs/design-217.webp.asset.json";
-import d218 from "@/assets/designs/design-218.webp.asset.json";
-import d219 from "@/assets/designs/design-219.webp.asset.json";
-import d220 from "@/assets/designs/design-220.webp.asset.json";
-import d221 from "@/assets/designs/design-221.webp.asset.json";
-import d222 from "@/assets/designs/design-222.webp.asset.json";
-import d223 from "@/assets/designs/design-223.webp.asset.json";
-import d224 from "@/assets/designs/design-224.webp.asset.json";
-import d225 from "@/assets/designs/design-225.webp.asset.json";
-import d226 from "@/assets/designs/design-226.webp.asset.json";
-import d227 from "@/assets/designs/design-227.webp.asset.json";
-import d228 from "@/assets/designs/design-228.webp.asset.json";
-import d229 from "@/assets/designs/design-229.webp.asset.json";
-import d230 from "@/assets/designs/design-230.webp.asset.json";
-import d231 from "@/assets/designs/design-231.webp.asset.json";
-import d232 from "@/assets/designs/design-232.webp.asset.json";
-import d233 from "@/assets/designs/design-233.webp.asset.json";
-import d234 from "@/assets/designs/design-234.webp.asset.json";
-import d235 from "@/assets/designs/design-235.webp.asset.json";
-import d236 from "@/assets/designs/design-236.webp.asset.json";
-import d237 from "@/assets/designs/design-237.webp.asset.json";
-import d238 from "@/assets/designs/design-238.webp.asset.json";
-import d239 from "@/assets/designs/design-239.webp.asset.json";
-import d240 from "@/assets/designs/design-240.webp.asset.json";
-import d241 from "@/assets/designs/design-241.webp.asset.json";
-import d242 from "@/assets/designs/design-242.webp.asset.json";
-import d243 from "@/assets/designs/design-243.webp.asset.json";
-import d244 from "@/assets/designs/design-244.webp.asset.json";
-import d245 from "@/assets/designs/design-245.webp.asset.json";
-import d246 from "@/assets/designs/design-246.webp.asset.json";
-import d247 from "@/assets/designs/design-247.webp.asset.json";
-import d248 from "@/assets/designs/design-248.webp.asset.json";
-import d249 from "@/assets/designs/design-249.webp.asset.json";
-import d250 from "@/assets/designs/design-250.webp.asset.json";
-import d152 from "@/assets/designs/design-152.webp.asset.json";
-import d153 from "@/assets/designs/design-153.webp.asset.json";
-import d154 from "@/assets/designs/design-154.webp.asset.json";
-import d155 from "@/assets/designs/design-155.webp.asset.json";
-import d156 from "@/assets/designs/design-156.webp.asset.json";
-import d157 from "@/assets/designs/design-157.webp.asset.json";
-import d158 from "@/assets/designs/design-158.webp.asset.json";
-import d159 from "@/assets/designs/design-159.webp.asset.json";
-import d160 from "@/assets/designs/design-160.webp.asset.json";
-import d161 from "@/assets/designs/design-161.webp.asset.json";
-import d147 from "@/assets/designs/design-147.webp.asset.json";
-import d148 from "@/assets/designs/design-148.webp.asset.json";
-import d149 from "@/assets/designs/design-149.webp.asset.json";
-import d150 from "@/assets/designs/design-150.webp.asset.json";
-import d151 from "@/assets/designs/design-151.webp.asset.json";
-import d137 from "@/assets/designs/design-137.webp.asset.json";
-import d138 from "@/assets/designs/design-138.webp.asset.json";
-import d139 from "@/assets/designs/design-139.webp.asset.json";
-import d140 from "@/assets/designs/design-140.webp.asset.json";
-import d141 from "@/assets/designs/design-141.webp.asset.json";
-import d142 from "@/assets/designs/design-142.webp.asset.json";
-import d143 from "@/assets/designs/design-143.webp.asset.json";
-import d144 from "@/assets/designs/design-144.webp.asset.json";
-import d145 from "@/assets/designs/design-145.webp.asset.json";
-import d146 from "@/assets/designs/design-146.webp.asset.json";
-import d127 from "@/assets/designs/design-127.webp.asset.json";
-import d128 from "@/assets/designs/design-128.webp.asset.json";
-import d129 from "@/assets/designs/design-129.webp.asset.json";
-import d130 from "@/assets/designs/design-130.webp.asset.json";
-import d131 from "@/assets/designs/design-131.webp.asset.json";
-import d132 from "@/assets/designs/design-132.webp.asset.json";
-import d133 from "@/assets/designs/design-133.webp.asset.json";
-import d134 from "@/assets/designs/design-134.webp.asset.json";
-import d135 from "@/assets/designs/design-135.webp.asset.json";
-import d136 from "@/assets/designs/design-136.webp.asset.json";
-import d1 from "@/assets/designs/design-1.webp.asset.json";
-import d2 from "@/assets/designs/design-2.webp.asset.json";
-import d3 from "@/assets/designs/design-3.webp.asset.json";
-import d4 from "@/assets/designs/design-4.webp.asset.json";
-import d5 from "@/assets/designs/design-5.webp.asset.json";
-import d6 from "@/assets/designs/design-6.webp.asset.json";
-import d7 from "@/assets/designs/design-7.webp.asset.json";
-import d8 from "@/assets/designs/design-8.webp.asset.json";
-import d9 from "@/assets/designs/design-9.webp.asset.json";
-import d10 from "@/assets/designs/design-10.webp.asset.json";
-import d11 from "@/assets/designs/design-11.webp.asset.json";
-import d12 from "@/assets/designs/design-12.webp.asset.json";
-import d13 from "@/assets/designs/design-13.webp.asset.json";
-import d14 from "@/assets/designs/design-14.webp.asset.json";
-import d15 from "@/assets/designs/design-15.webp.asset.json";
-import d16 from "@/assets/designs/design-16.webp.asset.json";
-import d17 from "@/assets/designs/design-17.webp.asset.json";
-import d18 from "@/assets/designs/design-18.webp.asset.json";
-import d19 from "@/assets/designs/design-19.webp.asset.json";
-import d20 from "@/assets/designs/design-20.webp.asset.json";
-import d21 from "@/assets/designs/design-21.webp.asset.json";
-import d22 from "@/assets/designs/design-22.webp.asset.json";
-import d23 from "@/assets/designs/design-23.webp.asset.json";
-import d24 from "@/assets/designs/design-24.webp.asset.json";
-import d25 from "@/assets/designs/design-25.webp.asset.json";
-import d26 from "@/assets/designs/design-26.webp.asset.json";
-import d27 from "@/assets/designs/design-27.webp.asset.json";
-import d28 from "@/assets/designs/design-28.webp.asset.json";
-import d29 from "@/assets/designs/design-29.webp.asset.json";
-import d30 from "@/assets/designs/design-30.webp.asset.json";
-import d31 from "@/assets/designs/design-31.webp.asset.json";
-import d32 from "@/assets/designs/design-32.webp.asset.json";
-import d33 from "@/assets/designs/design-33.webp.asset.json";
-import d34 from "@/assets/designs/design-34.webp.asset.json";
-import d35 from "@/assets/designs/design-35.webp.asset.json";
-import d36 from "@/assets/designs/design-36.webp.asset.json";
-import d37 from "@/assets/designs/design-37.webp.asset.json";
-import d38 from "@/assets/designs/design-38.webp.asset.json";
-import d39 from "@/assets/designs/design-39.webp.asset.json";
-import d41 from "@/assets/designs/design-41.webp.asset.json";
-import d42 from "@/assets/designs/design-42.webp.asset.json";
-import d43 from "@/assets/designs/design-43.webp.asset.json";
-import d44 from "@/assets/designs/design-44.webp.asset.json";
-import d45 from "@/assets/designs/design-45.webp.asset.json";
-import d46 from "@/assets/designs/design-46.webp.asset.json";
-import d47 from "@/assets/designs/design-47.webp.asset.json";
-import d48 from "@/assets/designs/design-48.webp.asset.json";
-import d49 from "@/assets/designs/design-49.webp.asset.json";
-import d50 from "@/assets/designs/design-50.webp.asset.json";
-import d51 from "@/assets/designs/design-51.webp.asset.json";
-import d52 from "@/assets/designs/design-52.webp.asset.json";
-import d53 from "@/assets/designs/design-53.webp.asset.json";
-import d54 from "@/assets/designs/design-54.webp.asset.json";
-import d55 from "@/assets/designs/design-55.webp.asset.json";
-import d56 from "@/assets/designs/design-56.webp.asset.json";
-import d57 from "@/assets/designs/design-57.webp.asset.json";
-import d58 from "@/assets/designs/design-58.webp.asset.json";
-import d59 from "@/assets/designs/design-59.webp.asset.json";
-import d60 from "@/assets/designs/design-60.webp.asset.json";
-import d61 from "@/assets/designs/design-61.webp.asset.json";
-import d62 from "@/assets/designs/design-62.webp.asset.json";
-import d63 from "@/assets/designs/design-63.webp.asset.json";
-import d64 from "@/assets/designs/design-64.webp.asset.json";
-import d65 from "@/assets/designs/design-65.webp.asset.json";
-import d66 from "@/assets/designs/design-66.webp.asset.json";
-import d67 from "@/assets/designs/design-67.webp.asset.json";
-import d68 from "@/assets/designs/design-68.webp.asset.json";
-import d69 from "@/assets/designs/design-69.webp.asset.json";
-import d70 from "@/assets/designs/design-70.webp.asset.json";
-import d71 from "@/assets/designs/design-71.webp.asset.json";
-import d72 from "@/assets/designs/design-72.webp.asset.json";
-import d73 from "@/assets/designs/design-73.webp.asset.json";
-import d74 from "@/assets/designs/design-74.webp.asset.json";
-import d75 from "@/assets/designs/design-75.webp.asset.json";
-import d76 from "@/assets/designs/design-76.webp.asset.json";
-import d77 from "@/assets/designs/design-77.webp.asset.json";
-import d78 from "@/assets/designs/design-78.webp.asset.json";
-import d79 from "@/assets/designs/design-79.webp.asset.json";
-import d80 from "@/assets/designs/design-80.webp.asset.json";
-import d81 from "@/assets/designs/design-81.webp.asset.json";
-import d82 from "@/assets/designs/design-82.webp.asset.json";
-import d83 from "@/assets/designs/design-83.webp.asset.json";
-import d84 from "@/assets/designs/design-84.webp.asset.json";
-import d85 from "@/assets/designs/design-85.webp.asset.json";
-import d86 from "@/assets/designs/design-86.webp.asset.json";
-import d87 from "@/assets/designs/design-87.webp.asset.json";
-import d88 from "@/assets/designs/design-88.webp.asset.json";
-import d89 from "@/assets/designs/design-89.webp.asset.json";
-import d90 from "@/assets/designs/design-90.webp.asset.json";
-import d91 from "@/assets/designs/design-91.webp.asset.json";
-import d92 from "@/assets/designs/design-92.webp.asset.json";
-import d93 from "@/assets/designs/design-93.webp.asset.json";
-import d94 from "@/assets/designs/design-94.webp.asset.json";
-import d95 from "@/assets/designs/design-95.webp.asset.json";
-import d96 from "@/assets/designs/design-96.webp.asset.json";
-import d97 from "@/assets/designs/design-97.webp.asset.json";
-import d98 from "@/assets/designs/design-98.webp.asset.json";
-import d99 from "@/assets/designs/design-99.webp.asset.json";
-import d100 from "@/assets/designs/design-100.webp.asset.json";
-import d101 from "@/assets/designs/design-101.webp.asset.json";
-import d102 from "@/assets/designs/design-102.webp.asset.json";
-import d103 from "@/assets/designs/design-103.webp.asset.json";
-import d104 from "@/assets/designs/design-104.webp.asset.json";
-import d105 from "@/assets/designs/design-105.webp.asset.json";
-import d106 from "@/assets/designs/design-106.webp.asset.json";
-import d107 from "@/assets/designs/design-107.webp.asset.json";
-import d108 from "@/assets/designs/design-108.webp.asset.json";
-import d109 from "@/assets/designs/design-109.webp.asset.json";
-import d110 from "@/assets/designs/design-110.webp.asset.json";
-import d111 from "@/assets/designs/design-111.webp.asset.json";
-import d112 from "@/assets/designs/design-112.webp.asset.json";
-import d113 from "@/assets/designs/design-113.webp.asset.json";
-import d115 from "@/assets/designs/design-115.webp.asset.json";
-import d116 from "@/assets/designs/design-116.webp.asset.json";
-import d117 from "@/assets/designs/design-117.webp.asset.json";
-import d118 from "@/assets/designs/design-118.webp.asset.json";
-import d119 from "@/assets/designs/design-119.webp.asset.json";
-import d120 from "@/assets/designs/design-120.webp.asset.json";
-import d121 from "@/assets/designs/design-121.webp.asset.json";
-import d122 from "@/assets/designs/design-122.webp.asset.json";
-import d123 from "@/assets/designs/design-123.webp.asset.json";
-import d124 from "@/assets/designs/design-124-en.webp.asset.json";
-import d125 from "@/assets/designs/design-125.webp.asset.json";
-import d126 from "@/assets/designs/design-126.webp.asset.json";
 
 export type Design = {
   id: string;
@@ -489,2856 +13,2856 @@ const allDesigns: Design[] = [
     id: "sat-free-story",
     title: "Free SAT Resources — Story",
     category: "SAT",
-    image: d1.url,
+    image: "/media/2f5ac5c9-ee4b-4975-9660-7a68f8d8afeb/design-1.webp",
   },
   {
     id: "sat-free-poster",
     title: "Free Official SAT Practice",
     category: "SAT",
-    image: d2.url,
+    image: "/media/49697c86-2117-4756-bf8c-7b34f8449b20/design-2.webp",
   },
   {
     id: "mousasat-exams",
     title: "MouSaSAT — Exams & Question Bank",
     category: "MouSaSAT",
-    image: d3.url,
+    image: "/media/5ab7281a-2109-4653-ad8b-6353b188aff5/design-3.webp",
   },
   {
     id: "mousasat-topics",
     title: "MouSaSAT — New Topics",
     category: "MouSaSAT",
-    image: d4.url,
+    image: "/media/6bfbab97-db9b-42a4-9fda-8ec8bec37fd0/design-4.webp",
   },
   {
     id: "mousasat-parents",
     title: "MouSaSAT — Parent Follow-Up",
     category: "MouSaSAT",
-    image: d5.url,
+    image: "/media/a90c17d3-fa7c-4812-b566-bb423f8d8305/design-5.webp",
   },
   {
     id: "mousasat-train",
     title: "Train Like the Real SAT",
     category: "MouSaSAT",
-    image: d6.url,
+    image: "/media/d8ac506e-ccef-48c4-81bb-a173c5383db6/design-6.webp",
   },
   {
     id: "much-to-be",
     title: "Much to Do, Learn, Be",
     category: "Personal",
-    image: d7.url,
+    image: "/media/77df4520-f67d-4c82-89d6-9671f123d35b/design-7.webp",
   },
   {
     id: "mousasat-forms",
     title: "MouSaSAT — Form A & B",
     category: "MouSaSAT",
-    image: d8.url,
+    image: "/media/26486942-34c3-476b-8cac-3db7778cbc7e/design-8.webp",
   },
   {
     id: "mousasat-follow",
     title: "MouSaSAT — Follow Us",
     category: "MouSaSAT",
-    image: d9.url,
+    image: "/media/17ad5b8f-6e88-4865-a56f-f53dd1d04dc6/design-9.webp",
   },
   {
     id: "mousasat-unlocked",
     title: "Real SAT Exams Unlocked",
     category: "MouSaSAT",
-    image: d10.url,
+    image: "/media/a6bbedc7-6a33-40d8-ac37-9deb89cc657d/design-10.webp",
   },
   {
     id: "mousasat-subscribe",
     title: "How to Subscribe",
     category: "MouSaSAT",
-    image: d11.url,
+    image: "/media/a26d6651-a5d1-4151-84a9-6cbf7764ead1/design-11.webp",
   },
   {
     id: "mousasat-account",
     title: "How to Create Your Account",
     category: "MouSaSAT",
-    image: d12.url,
+    image: "/media/994d6b1f-b616-40bc-be7e-1f194d3a81f9/design-12.webp",
   },
   {
     id: "mousasat-bank",
     title: "Question Bank — 5,067 Questions",
     category: "MouSaSAT",
-    image: d13.url,
+    image: "/media/196c5d47-2435-42a4-8dbf-3a4eafc91f94/design-13.webp",
   },
   {
     id: "itc-2026",
     title: "ITC-Egypt 2026 × VisionTrack AI",
     category: "Events",
-    image: d14.url,
+    image: "/media/edb00105-b719-43b3-abe2-47cc687eb1cf/design-14.webp",
   },
   {
     id: "mousasat-more",
     title: "More Than Just Practice",
     category: "MouSaSAT",
-    image: d15.url,
+    image: "/media/9b7a7517-4eea-425c-b418-a79384f43b70/design-15.webp",
   },
   {
     id: "mousasat-ad-1",
     title: "The Timer Doesn't Care",
     category: "MouSaSAT Ads",
-    image: d16.url,
+    image: "/media/c2bf551f-7115-4c4a-9c48-c49e9dd5a165/design-16.webp",
   },
   {
     id: "mousasat-ad-2",
     title: "Your Dad Gets the Report",
     category: "MouSaSAT Ads",
-    image: d17.url,
+    image: "/media/c8842717-e132-461e-b0f3-5733a700979b/design-17.webp",
   },
   {
     id: "mousasat-ad-3",
     title: "Full SAT. Full Focus.",
     category: "MouSaSAT Ads",
-    image: d18.url,
+    image: "/media/5ce0f88c-d09f-4e9b-97c1-b2cf520fbbad/design-18.webp",
   },
   {
     id: "mousasat-ad-4",
     title: "Someone Is Studying Right Now",
     category: "MouSaSAT Ads",
-    image: d19.url,
+    image: "/media/c71315c2-8fa1-42cd-9522-54e7148fcb0a/design-19.webp",
   },
   {
     id: "mousasat-ad-5",
     title: "7 Days Free. Zero Excuses.",
     category: "MouSaSAT Ads",
-    image: d20.url,
+    image: "/media/39c7cd9d-e7c2-4b92-babe-cca7abea81af/design-20.webp",
   },
   {
     id: "mousasat-ad-6",
     title: "Module 2 Gets Harder",
     category: "MouSaSAT Ads",
-    image: d21.url,
+    image: "/media/0ab7f946-d04f-45eb-a53f-82cb82ce91a6/design-21.webp",
   },
   {
     id: "mousasat-ad-7",
     title: "Arabic Under Every Line",
     category: "MouSaSAT Ads",
-    image: d22.url,
+    image: "/media/365de032-a5ce-4c01-8241-f9fdae794bd6/design-22.webp",
   },
   {
     id: "mousasat-ad-8",
     title: "Your Phone Knows Your Score",
     category: "MouSaSAT Ads",
-    image: d23.url,
+    image: "/media/1058096b-e452-409e-aa87-0ad2a7dda2ca/design-23.webp",
   },
   {
     id: "mousasat-ad-9",
     title: "81 Real SAT Forms",
     category: "MouSaSAT Ads",
-    image: d24.url,
+    image: "/media/f2312bf6-dee1-45f2-9ad9-8db0712c4ab5/design-24.webp",
   },
   {
     id: "mousasat-ad-10",
     title: "30 Questions a Day",
     category: "MouSaSAT Ads",
-    image: d25.url,
+    image: "/media/97aa4230-f0af-467c-b5cc-a391b5a2d06f/design-25.webp",
   },
   {
     id: "mousasat-ad-11",
     title: "Wrong Answer? Good.",
     category: "MouSaSAT Ads",
-    image: d26.url,
+    image: "/media/0434621b-1ea6-459a-bd3b-25f670012788/design-26.webp",
   },
   {
     id: "mousasat-ad-12",
     title: "7 Days. Free.",
     category: "MouSaSAT Ads",
-    image: d27.url,
+    image: "/media/723b56bc-55fa-4d80-9af9-29bcd97c49d9/design-27.webp",
   },
   {
     id: "mousasat-ad-13",
     title: "From 950 to 1,400+",
     category: "MouSaSAT Ads",
-    image: d28.url,
+    image: "/media/4188e5de-0dda-4380-a4d3-0684d4428435/design-28.webp",
   },
   {
     id: "mousasat-ad-14",
     title: "Stuck on a Question? Ask AI.",
     category: "MouSaSAT Ads",
-    image: d29.url,
+    image: "/media/73227d91-0d86-4c43-a606-a6277b1f3874/design-29.webp",
   },
   {
     id: "mousasat-ad-15",
     title: "Your Son's Score on WhatsApp",
     category: "MouSaSAT Ads",
-    image: d30.url,
+    image: "/media/8bdafc9e-5b74-456d-8dbf-9ff73d0d8f70/design-30.webp",
   },
   {
     id: "mousasat-ad-16",
     title: "Practice the Real Thing",
     category: "MouSaSAT Ads",
-    image: d31.url,
+    image: "/media/d004c2fe-5d91-40eb-9d70-3c29c06841b5/design-31.webp",
   },
   {
     id: "mousasat-guide-1",
     title: "How to Use the AI Tutor",
     category: "MouSaSAT Guides",
-    image: d32.url,
+    image: "/media/2a8dc13a-bc33-4ec7-83ac-ad8054e22780/design-32.webp",
   },
   {
     id: "mousasat-guide-2",
     title: "How to Take a Full Mock SAT",
     category: "MouSaSAT Guides",
-    image: d33.url,
+    image: "/media/bf2c76bb-f697-480a-9b6a-d9281a3a2f77/design-33.webp",
   },
   {
     id: "mousasat-guide-3",
     title: "How Parents Follow Their Child",
     category: "MouSaSAT Guides",
-    image: d34.url,
+    image: "/media/42a3bf49-dd1d-43fe-bf13-4578cfa67c59/design-34.webp",
   },
   {
     id: "mousasat-guide-4",
     title: "How to Use Courses",
     category: "MouSaSAT Guides",
-    image: d35.url,
+    image: "/media/fad60e42-6986-4552-8275-554245f16ac8/design-35.webp",
   },
   {
     id: "mousasat-guide-5",
     title: "How to Read Your Analytics",
     category: "MouSaSAT Guides",
-    image: d36.url,
+    image: "/media/3af429eb-bf3b-4880-a8b4-5f5b8fab94c6/design-36.webp",
   },
   {
     id: "mousasat-guide-6",
     title: "How to Follow Your Study Plan",
     category: "MouSaSAT Guides",
-    image: d37.url,
+    image: "/media/b030e2fc-8e23-4518-b4f7-00142d0db0a9/design-37.webp",
   },
   {
     id: "mousasat-guide-7",
     title: "How to Solve Assignments",
     category: "MouSaSAT Guides",
-    image: d38.url,
+    image: "/media/0b295036-5f92-4cd6-8a54-8a5553270947/design-38.webp",
   },
   {
     id: "mousasat-guide-8",
     title: "How to Check Your Subscription",
     category: "MouSaSAT Guides",
-    image: d39.url,
+    image: "/media/46a91110-354c-4aed-83e1-6da70f68b6b2/design-39.webp",
   },
   {
     id: "mousasat-offer",
     title: "MouSaSAT — Special Offer",
     category: "MouSaSAT",
-    image: d41.url,
+    image: "/media/405c3b6e-3caf-4cfd-aa68-ac3626ba2157/design-41.webp",
   },
   {
     id: "mousasat-mr-mousa",
     title: "MouSaSAT — English & Math",
     category: "MouSaSAT",
-    image: d42.url,
+    image: "/media/53f87806-2c64-4998-ac22-c1a3bbedc4ce/design-42.webp",
   },
   {
     id: "sat-prep-1",
     title: "SAT Prep — Reading & Writing",
     category: "MouSaSAT",
-    image: d43.url,
+    image: "/media/003ab75f-59b1-4091-9a6c-d5591d0589b1/design-43.webp",
   },
   {
     id: "sat-prep-2",
     title: "SAT Prep — Learn, Practice, Improve",
     category: "MouSaSAT",
-    image: d44.url,
+    image: "/media/f2d01a94-ff21-4351-bb13-3768125a832c/design-44.webp",
   },
-  { id: "reading", title: "Reading", category: "MouSaSAT", image: d45.url },
+  { id: "reading", title: "Reading", category: "MouSaSAT", image: "/media/7f5265f0-2cf9-4327-ba4f-faa716527297/design-45.webp" },
   {
     id: "nasser-site-logo",
     title: "Nasser.site — Logo",
     category: "Branding",
-    image: d46.url,
+    image: "/media/92a77a93-60a8-4507-9fa3-dc42f2afff08/design-46.webp",
   },
   {
     id: "nasser-developer",
     title: "Nasser Developer — Logo",
     category: "Branding",
-    image: d47.url,
+    image: "/media/dd6b7fa8-edab-4d70-bf5a-ce4d105ec52a/design-47.webp",
   },
   {
     id: "mousasat-mobile",
     title: "MouSaSAT — Mobile Home Screen",
     category: "UI",
-    image: d48.url,
+    image: "/media/d1a7d41f-8594-4d93-95f8-6b8c3677f249/design-48.webp",
   },
   {
     id: "mousasat-comment-unlock",
     title: 'Comment "Website" to Unlock',
     category: "MouSaSAT Ads",
-    image: d49.url,
+    image: "/media/39bae619-85af-44ce-899f-13f40e764d50/design-49.webp",
   },
   {
     id: "mousasat-showcase-1",
     title: "5,258 Real Questions",
     category: "MouSaSAT Showcase",
-    image: d50.url,
+    image: "/media/72ca22f7-d4fc-4f47-97cf-45b3a0247708/design-50.webp",
   },
   {
     id: "mousasat-showcase-2",
     title: "64 Real SAT Tests",
     category: "MouSaSAT Showcase",
-    image: d51.url,
+    image: "/media/42fbf968-9e4a-4711-8bc3-9ecb020da07b/design-51.webp",
   },
   {
     id: "mousasat-showcase-3",
     title: "Real SAT Vocabulary",
     category: "MouSaSAT Showcase",
-    image: d52.url,
+    image: "/media/f532f338-b02d-41f1-b704-3140e9fd5d35/design-52.webp",
   },
   {
     id: "mousasat-showcase-4",
     title: "Know Your 1600 Score",
     category: "MouSaSAT Showcase",
-    image: d53.url,
+    image: "/media/8476f15d-de14-4b86-a9bb-6af6f636cd29/design-53.webp",
   },
   {
     id: "mousasat-showcase-5",
     title: "You Teach. We Run Everything Else.",
     category: "MouSaSAT Showcase",
-    image: d54.url,
+    image: "/media/d7f76c3e-7b58-4014-b478-01058b13295d/design-54.webp",
   },
   {
     id: "mousasat-showcase-6",
     title: "Real SAT Vocabulary II",
     category: "MouSaSAT Showcase",
-    image: d55.url,
+    image: "/media/d54cdca2-28c3-4797-a257-5d86e9188c86/design-55.webp",
   },
   {
     id: "mousasat-showcase-7",
     title: "Real SAT Vocabulary III",
     category: "MouSaSAT Showcase",
-    image: d56.url,
+    image: "/media/41a0e347-b430-4de9-b9c7-0b305b86e9a6/design-56.webp",
   },
   {
     id: "mousasat-mascot-1",
     title: "Studying for 1600 at 2AM",
     category: "Mascots & Stickers",
-    image: d57.url,
+    image: "/media/83fbef36-0502-42b9-ac6f-dc81ce0c68ab/design-57.webp",
   },
   {
     id: "mousasat-mascot-2",
     title: "MouSaSAT Bunny Mascot",
     category: "Mascots & Stickers",
-    image: d58.url,
+    image: "/media/f91ed837-02a8-4fab-b72f-90c7c6e23578/design-58.webp",
   },
   {
     id: "mousasat-mascot-3",
     title: "SAT 1600 — Owl",
     category: "Mascots & Stickers",
-    image: d59.url,
+    image: "/media/46efbd6c-b1ca-428b-9049-64d7151b36d0/design-59.webp",
   },
   {
     id: "mousasat-mascot-4",
     title: "1600 or Nothing",
     category: "Mascots & Stickers",
-    image: d60.url,
+    image: "/media/8c0e99d2-98f0-4080-9e47-34dbdcf4130c/design-60.webp",
   },
   {
     id: "mousasat-mascot-5",
     title: "MouSaSAT Mascot — 1600",
     category: "Mascots & Stickers",
-    image: d61.url,
+    image: "/media/424e634b-7f9c-4eec-b8a9-eba85d1fd1ef/design-61.webp",
   },
   {
     id: "mousasat-mascot-6",
     title: "After Module 2 Math",
     category: "Mascots & Stickers",
-    image: d62.url,
+    image: "/media/5cf04396-dfe4-43fa-8823-f9efbe5b8e9d/design-62.webp",
   },
   {
     id: "mousasat-mascot-7",
     title: "Bye Bye Low Scores",
     category: "Mascots & Stickers",
-    image: d63.url,
+    image: "/media/ff01263e-3c07-4419-91e5-7ec45b24c74f/design-63.webp",
   },
   {
     id: "mousasat-mascot-8",
     title: "SAT Hero",
     category: "Mascots & Stickers",
-    image: d64.url,
+    image: "/media/67b6345e-7b6a-491c-a9cc-de5f08aa3118/design-64.webp",
   },
   {
     id: "mousasat-mascot-9",
     title: "Your 1600 Starts Here",
     category: "Mascots & Stickers",
-    image: d65.url,
+    image: "/media/2b72ff79-d501-49a0-9e6f-ee1f10b407b0/design-65.webp",
   },
   {
     id: "mousasat-meme-1",
     title: "Walking Into the Exam Like",
     category: "MouSaSAT Memes",
-    image: d66.url,
+    image: "/media/b2491a0a-174b-4232-aefc-cfcc3e82d750/design-66.webp",
   },
   {
     id: "mousasat-meme-2",
     title: "When They Ask If the SAT Was Hard",
     category: "MouSaSAT Memes",
-    image: d67.url,
+    image: "/media/9224e718-5df5-43ae-9188-20bcfda2a44b/design-67.webp",
   },
   {
     id: "mousasat-meme-3",
     title: "Me After a 1500+",
     category: "MouSaSAT Memes",
-    image: d68.url,
+    image: "/media/9d0ae052-87d6-4f34-bce7-e103274520bb/design-68.webp",
   },
   {
     id: "mousasat-meme-4",
     title: "SAT Hero Mode: On",
     category: "MouSaSAT Memes",
-    image: d69.url,
+    image: "/media/14b30fdc-307a-4b91-b40e-89c96e6455ca/design-69.webp",
   },
   {
     id: "mousasat-meme-5",
     title: "1500+ on the Screen",
     category: "MouSaSAT Memes",
-    image: d70.url,
+    image: "/media/98b4f360-0885-4c25-a396-5b97e8678cff/design-70.webp",
   },
   {
     id: "mousasat-meme-6",
     title: "Score Not Found 404",
     category: "MouSaSAT Memes",
-    image: d71.url,
+    image: "/media/a203790b-e8bd-47f3-8078-e5b97632067e/design-71.webp",
   },
   {
     id: "mousasat-meme-7",
     title: "Still Studying at 3 AM",
     category: "MouSaSAT Memes",
-    image: d72.url,
+    image: "/media/7ed9a045-2360-4a92-8bdf-9f594af54720/design-72.webp",
   },
   {
     id: "design-73",
     title: "Built for the Real Exam",
     category: "MouSaSAT Showcase",
-    image: d73.url,
+    image: "/media/bc9cf38c-63fb-4556-b82f-405e235f7f78/design-73.webp",
   },
   {
     id: "design-74",
     title: "Stop Guessing. Start Scoring.",
     category: "MouSaSAT Showcase",
-    image: d74.url,
+    image: "/media/3aae655e-8c8a-44e2-a152-407a29646f8f/design-74.webp",
   },
   {
     id: "design-75",
     title: "Live Teaching with Mr. Mousa",
     category: "MouSaSAT Showcase",
-    image: d75.url,
+    image: "/media/85c899d3-75f3-41ac-bc11-a1cfb4e52465/design-75.webp",
   },
   {
     id: "design-76",
     title: "Master the Digital SAT",
     category: "MouSaSAT Showcase",
-    image: d76.url,
+    image: "/media/bcd2e6ef-b49b-47cb-81c5-6ba4603b85b5/design-76.webp",
   },
   {
     id: "design-77",
     title: "Every Point Has a Plan.",
     category: "MouSaSAT Showcase",
-    image: d77.url,
+    image: "/media/dd41adcf-7992-4475-96e5-6ba24f29155d/design-77.webp",
   },
   {
     id: "design-78",
     title: "6,363 Real Questions",
     category: "MouSaSAT Showcase",
-    image: d78.url,
+    image: "/media/81782745-ef64-489c-881a-2211fbfa572a/design-78.webp",
   },
   {
     id: "design-79",
     title: "Real SAT Vocabulary — Monthly",
     category: "MouSaSAT Showcase",
-    image: d79.url,
+    image: "/media/851f0f97-a7ac-4376-988b-f6c72ea05dfc/design-79.webp",
   },
   {
     id: "design-80",
     title: "88 Real SAT Tests",
     category: "MouSaSAT Showcase",
-    image: d80.url,
+    image: "/media/aeb00312-3f44-4937-a403-ec3ce37d0718/design-80.webp",
   },
   {
     id: "design-81",
     title: "7 Days Free — Study Plan",
     category: "MouSaSAT Showcase",
-    image: d81.url,
+    image: "/media/3abde68d-3a58-4b55-a1f4-6d723ffa2a6a/design-81.webp",
   },
   {
     id: "design-82",
     title: "When the Scores Drop",
     category: "MouSaSAT Memes",
-    image: d82.url,
+    image: "/media/6acfedd2-b9fe-4830-bf76-3ac306d9a810/design-82.webp",
   },
   {
     id: "design-83",
     title: "Me After 4 Hours of Math",
     category: "MouSaSAT Memes",
-    image: d83.url,
+    image: "/media/644c3e93-a4f2-4970-9406-4d3e6fda78dd/design-83.webp",
   },
   {
     id: "design-84",
     title: "Dressed for 1500+",
     category: "MouSaSAT Memes",
-    image: d84.url,
+    image: "/media/5192870c-418f-4e28-90ad-4626adac7bea/design-84.webp",
   },
   {
     id: "design-85",
     title: "1500+ and Graduating",
     category: "MouSaSAT Memes",
-    image: d85.url,
+    image: "/media/cc587568-3b93-4a63-8b1e-bf70ac212f76/design-85.webp",
   },
   {
     id: "design-86",
     title: "Focus Mode: On",
     category: "MouSaSAT Memes",
-    image: d86.url,
+    image: "/media/1a58c1f9-93c9-4163-b2e0-09586753cb0e/design-86.webp",
   },
   {
     id: "design-87",
     title: "Gaming Now, 1500+ Later",
     category: "MouSaSAT Memes",
-    image: d87.url,
+    image: "/media/a523cdaa-6977-42ab-a8ae-4cfa64d7f07e/design-87.webp",
   },
   {
     id: "design-88",
     title: "Stealth Study Mode: On",
     category: "MouSaSAT Memes",
-    image: d88.url,
+    image: "/media/4202716e-3d49-4ffb-bb7e-b1b9bce3f9af/design-88.webp",
   },
   {
     id: "design-89",
     title: "Not My First Module 2",
     category: "MouSaSAT Memes",
-    image: d89.url,
+    image: "/media/462d8ba0-3421-473e-a08a-4d8f910d041b/design-89.webp",
   },
   {
     id: "design-90",
     title: "Small but Scored 1500+",
     category: "MouSaSAT Memes",
-    image: d90.url,
+    image: "/media/3b7863c6-ffde-4f2a-8058-cb2fff384368/design-90.webp",
   },
   {
     id: "design-91",
     title: "Actually, the Answer Is B",
     category: "MouSaSAT Memes",
-    image: d91.url,
+    image: "/media/fd735735-4552-498f-9d15-f61c349257cf/design-91.webp",
   },
   {
     id: "design-92",
     title: "Me After Math Module 2",
     category: "MouSaSAT Memes",
-    image: d92.url,
+    image: "/media/e5f567fc-7d97-4bd1-96d1-a9ea472eaab7/design-92.webp",
   },
   {
     id: "design-93",
     title: "MouSaSAT — Subscribe Now",
     category: "MouSaSAT Showcase",
-    image: d93.url,
+    image: "/media/99853b7e-f7c0-483c-8ebc-294e6ffacf92/design-93.webp",
   },
   {
     id: "design-94",
     title: "MouSaSAT — Built for 1500+",
     category: "MouSaSAT Showcase",
-    image: d94.url,
+    image: "/media/028c1e3e-a197-416e-b778-5bc68d2d1de1/design-94.webp",
   },
   {
     id: "design-95",
     title: "87 Real SAT Tests",
     category: "MouSaSAT Showcase",
-    image: d95.url,
+    image: "/media/fdde4fb8-0a20-4fab-bc61-808a1725845b/design-95.webp",
   },
   {
     id: "design-96",
     title: "6,293 Real Questions",
     category: "MouSaSAT Showcase",
-    image: d96.url,
+    image: "/media/f6e6ef12-da9d-42d7-aaeb-2396c5b1d712/design-96.webp",
   },
   {
     id: "design-97",
     title: "Know Your 1500+ Score",
     category: "MouSaSAT Showcase",
-    image: d97.url,
+    image: "/media/24245d3e-89f7-4b43-8e1d-4ad5366eecb7/design-97.webp",
   },
   {
     id: "design-98",
     title: "Real SAT Vocabulary — Meanings",
     category: "MouSaSAT Showcase",
-    image: d98.url,
+    image: "/media/2ba4dd8a-c104-4e1e-81ed-f684ba81cd96/design-98.webp",
   },
   {
     id: "design-99",
     title: "Real & Official Question Bank",
     category: "MouSaSAT Showcase",
-    image: d99.url,
+    image: "/media/f275a21b-b43b-45a9-bc4a-88063aae0e87/design-99.webp",
   },
   {
     id: "design-100",
     title: "New Topics for Your Success",
     category: "MouSaSAT Showcase",
-    image: d100.url,
+    image: "/media/5df27eb5-08ad-4845-9c1b-da76d20384d1/design-100.webp",
   },
   {
     id: "design-101",
     title: "Parent Follow-Up — Stay Updated",
     category: "MouSaSAT Showcase",
-    image: d101.url,
+    image: "/media/391035d3-c53e-42cb-9ba4-80cd33a6896b/design-101.webp",
   },
   {
     id: "design-102",
     title: "You Teach. We Run Everything Else. II",
     category: "MouSaSAT Showcase",
-    image: d102.url,
+    image: "/media/5ec9ac7d-de81-44c4-b583-59ac12dd86f9/design-102.webp",
   },
   {
     id: "itc-2026-visiontrack-card",
     title: "ITC-Egypt 2026 — Vision Track AI Project Card",
     category: "Events",
-    image: d103.url,
+    image: "/media/6504b081-1485-45d9-ac74-fb9083858434/design-103.webp",
   },
   {
     id: "design-104",
     title: "Sider IGCSE — Logo",
     category: "Branding",
-    image: d104.url,
+    image: "/media/53e7a457-d370-4c78-8d99-8f79b4562357/design-104.webp",
   },
   {
     id: "design-105",
     title: "DroneRoute AI — Logo",
     category: "Branding",
-    image: d105.url,
+    image: "/media/fd9785fc-1e33-438f-b502-01fe903b56f9/design-105.webp",
   },
   {
     id: "design-106",
     title: "Eagle Eye — ITC 2026 Logo",
     category: "Branding",
-    image: d106.url,
+    image: "/media/6679b0ec-a43c-4d76-96dc-d482756bfe2b/design-106.webp",
   },
   {
     id: "design-107",
     title: "MedAtlas — Logo",
     category: "Branding",
-    image: d107.url,
+    image: "/media/f3c80d58-c00f-4a57-adeb-ee9f52a9c600/design-107.webp",
   },
   {
     id: "design-108",
     title: "Step Education — Logo",
     category: "Branding",
-    image: d108.url,
+    image: "/media/ffb13b04-d252-4e57-9ff8-3935ab03d01a/design-108.webp",
   },
   {
     id: "design-109",
     title: "Master the SAT — Books",
     category: "SAT",
-    image: d109.url,
+    image: "/media/55181421-3f61-44af-aeec-147e7ef6ba04/design-109.webp",
   },
   {
     id: "design-110",
     title: "RealSATPrep — Hero",
     category: "SAT",
-    image: d110.url,
+    image: "/media/aecb0ab7-6fc6-48a4-ac89-23f27e45f1cb/design-110.webp",
   },
   {
     id: "design-111",
     title: "Voyager — Explore the Space",
     category: "UI",
-    image: d111.url,
+    image: "/media/4f904982-a7ad-4d73-b8ff-aae4906c91a8/design-111.webp",
   },
   {
     id: "design-112",
     title: "MouSaSAT — Logo",
     category: "Branding",
-    image: d112.url,
+    image: "/media/47a7f9cb-fa63-4016-bcb2-73a252b57da4/design-112.webp",
   },
   {
     id: "design-113",
     title: "VisionTrack AI — Logo",
     category: "Branding",
-    image: d113.url,
+    image: "/media/c0229bbc-9316-4343-9b12-0934ee3d39ac/design-113.webp",
   },
   {
     id: "design-115",
     title: "SiderEdu — Logo",
     category: "Branding",
-    image: d115.url,
+    image: "/media/6559784a-d681-4a30-a8a1-6506b09990a6/design-115.webp",
   },
   {
     id: "design-116",
     title: "M. — Personal Monogram",
     category: "Branding",
-    image: d116.url,
+    image: "/media/8db5ee4c-4f06-48b4-a675-de81e60f804f/design-116.webp",
   },
   {
     id: "design-117",
     title: "Mohamed Nasser — Banner",
     category: "Branding",
-    image: d117.url,
+    image: "/media/01eb4c22-a4be-4132-af30-81d3abcd527c/design-117.webp",
   },
   {
     id: "design-118",
     title: "VisionTrack AI — Logo II",
     category: "Branding",
-    image: d118.url,
+    image: "/media/4fb7f307-c213-4f62-bcf8-5bbdbdf055ee/design-118.webp",
   },
   {
     id: "design-119",
     title: "RealSATPrep — Logo",
     category: "Branding",
-    image: d119.url,
+    image: "/media/2b866bbb-72ed-421b-aebe-3f98857edccd/design-119.webp",
   },
   {
     id: "design-120",
     title: "STEMer Zone — Logo",
     category: "Branding",
-    image: d120.url,
+    image: "/media/99c4d842-e135-430a-83e2-b5e6f6865ed7/design-120.webp",
   },
   {
     id: "design-121",
     title: "It's All Mohamed Nasser.",
     category: "Branding",
-    image: d121.url,
+    image: "/media/9ab9fd08-2595-4b1d-8884-d8b907431a65/design-121.webp",
   },
   {
     id: "design-122",
     title: "Vision Box — Smart Vision Unit",
     category: "Events",
-    image: d122.url,
+    image: "/media/66c8e092-732a-414c-ade9-2c051c763ba3/design-122.webp",
   },
   {
     id: "design-123",
     title: "Web Security 01 — Keep .env Private",
     category: "Personal",
-    image: d123.url,
+    image: "/media/6cd8370f-bd8d-4ec3-bb08-c786b1910edc/design-123.webp",
   },
   {
     id: "design-124",
     title: "My Personal Website — moonasser.site",
     category: "Branding",
-    image: d124.url,
+    image: "/media/c1fb9c83-6eaa-42a1-acfa-e6967c5be389/design-124-en.webp",
   },
   {
     id: "design-125",
     title: "From Lost to Found — Vision Track",
     category: "Events",
-    image: d125.url,
+    image: "/media/9fcd8e61-66ec-484c-833c-282f748aa906/design-125.webp",
   },
   {
     id: "design-126",
     title: "SAT Student Life Diaries",
     category: "Personal",
-    image: d126.url,
+    image: "/media/5c66405f-42ed-4a02-bbe7-17cdb88d0eae/design-126.webp",
   },
   {
     id: "design-127",
     title: "MouSaSAT — SAT Date Countdown",
     category: "MouSaSAT Showcase",
-    image: d127.url,
+    image: "/media/b6c6c90e-533b-4320-84b9-fe2de3229744/design-127.webp",
   },
   {
     id: "design-128",
     title: "MouSaSAT — SAT Score Calculator",
     category: "MouSaSAT Showcase",
-    image: d128.url,
+    image: "/media/af304c0e-43c1-483a-b8a4-7b7622457ce0/design-128.webp",
   },
   {
     id: "design-129",
     title: "MouSaSAT — Pick Your SAT Date",
     category: "MouSaSAT Showcase",
-    image: d129.url,
+    image: "/media/4ef9a870-cd35-423a-b6d4-15264f3453ff/design-129.webp",
   },
   {
     id: "design-130",
     title: "MouSaSAT — Personal Study Plan",
     category: "MouSaSAT Showcase",
-    image: d130.url,
+    image: "/media/9a77f7d5-2b56-4009-9364-93c31a1e38c4/design-130.webp",
   },
   {
     id: "design-131",
     title: "MouSaSAT — Question Bank by Skill",
     category: "MouSaSAT Showcase",
-    image: d131.url,
+    image: "/media/bdf93cbe-6c57-4ea7-8996-8e1ef5c16bff/design-131.webp",
   },
   {
     id: "design-132",
     title: "MouSaSAT — New Content Every Month",
     category: "MouSaSAT Showcase",
-    image: d132.url,
+    image: "/media/c4098d07-fcb4-41f2-b42d-bebc83ec8563/design-132.webp",
   },
   {
     id: "design-133",
     title: "MouSaSAT — Vocab Lists",
     category: "MouSaSAT Showcase",
-    image: d133.url,
+    image: "/media/a72469fb-00a6-44ad-abf5-62dc25c21859/design-133.webp",
   },
   {
     id: "design-134",
     title: "MouSaSAT — AI Tutor",
     category: "MouSaSAT Showcase",
-    image: d134.url,
+    image: "/media/6c71b9e2-ad35-4132-a0d3-c826c024aeb8/design-134.webp",
   },
   {
     id: "design-135",
     title: "MouSaSAT — For Parents",
     category: "MouSaSAT Showcase",
-    image: d135.url,
+    image: "/media/24f53af9-4544-4732-af82-0f35585022f3/design-135.webp",
   },
   {
     id: "design-136",
     title: "MouSaSAT — Got a Code?",
     category: "MouSaSAT Showcase",
-    image: d136.url,
+    image: "/media/8da19bce-00f1-40b6-bb1f-e3ee5fb8e2a4/design-136.webp",
   },
   {
     id: "design-137",
     title: "MouSaSAT Poster — Practice Daily",
     category: "MouSaSAT Ads",
-    image: d137.url,
+    image: "/media/d059bce6-c3be-4fa0-bbcf-c2d7f49fc635/design-137.webp",
   },
   {
     id: "design-138",
     title: "MouSaSAT Poster — Score",
     category: "MouSaSAT Ads",
-    image: d138.url,
+    image: "/media/8e5b19d9-e5c0-4c56-8ae1-b3835d66144f/design-138.webp",
   },
   {
     id: "design-139",
     title: "MouSaSAT Poster — Free",
     category: "MouSaSAT Ads",
-    image: d139.url,
+    image: "/media/e8ff1bdd-5fe3-42cf-a13b-6334d6a874bd/design-139.webp",
   },
   {
     id: "design-140",
     title: "MouSaSAT Poster — Real Tests",
     category: "MouSaSAT Ads",
-    image: d140.url,
+    image: "/media/6f3f55d3-a8bf-436f-a620-4b0eee9ab124/design-140.webp",
   },
   {
     id: "design-141",
     title: "MouSaSAT Poster — Question Bank",
     category: "MouSaSAT Ads",
-    image: d141.url,
+    image: "/media/0d1f3280-2b4a-4688-8cdd-797ec238a82d/design-141.webp",
   },
   {
     id: "design-142",
     title: "MouSaSAT Poster — Reading Topics",
     category: "MouSaSAT Ads",
-    image: d142.url,
+    image: "/media/af70b458-7908-43f1-a928-f9f68ebd0ba5/design-142.webp",
   },
   {
     id: "design-143",
     title: "MouSaSAT Poster — Vocabulary",
     category: "MouSaSAT Ads",
-    image: d143.url,
+    image: "/media/2fb29c98-eb65-4eb1-8582-9cbe0813f1e8/design-143.webp",
   },
   {
     id: "design-144",
     title: "MouSaSAT Poster — Courses",
     category: "MouSaSAT Ads",
-    image: d144.url,
+    image: "/media/022c763e-ec2b-4223-b46f-b9ce3ea86621/design-144.webp",
   },
   {
     id: "design-145",
     title: "MouSaSAT Poster — Study Plan",
     category: "MouSaSAT Ads",
-    image: d145.url,
+    image: "/media/94a65fd7-f124-442c-8886-7bed5c17e888/design-145.webp",
   },
   {
     id: "design-146",
     title: "MouSaSAT Poster — Plans 2026",
     category: "MouSaSAT Ads",
-    image: d146.url,
+    image: "/media/cb1fc105-e3a2-4abb-9223-298d59cb017b/design-146.webp",
   },
   {
     id: "design-147",
     title: "MouSaSAT Poster — Score Calculator",
     category: "MouSaSAT Ads",
-    image: d147.url,
+    image: "/media/1bc4f685-06d5-4ed1-9ca7-fcb05135df76/design-147.webp",
   },
   {
     id: "design-148",
     title: "MouSaSAT Poster — AI Tutor",
     category: "MouSaSAT Ads",
-    image: d148.url,
+    image: "/media/76f25af0-fa33-47e3-a6ff-c80c4fdb4693/design-148.webp",
   },
   {
     id: "design-149",
     title: "MouSaSAT Poster — Parents",
     category: "MouSaSAT Ads",
-    image: d149.url,
+    image: "/media/47ed0b66-4aa3-407e-b1e4-cf8bc90df69a/design-149.webp",
   },
   {
     id: "design-150",
     title: "MouSaSAT Poster — Countdown",
     category: "MouSaSAT Ads",
-    image: d150.url,
+    image: "/media/8066da6f-51b3-4ba2-a7c6-412d5c58d8cb/design-150.webp",
   },
   {
     id: "design-151",
     title: "MouSaSAT Poster — Instant",
     category: "MouSaSAT Ads",
-    image: d151.url,
+    image: "/media/04de2ed4-c4f2-4ed9-b576-8d2f96c2f330/design-151.webp",
   },
   {
     id: "design-152",
     title: "MouSaSAT Poster — Past Papers",
     category: "MouSaSAT Ads",
-    image: d152.url,
+    image: "/media/80621a0c-ec5f-4b3b-87ba-7d101b9f2e8e/design-152.webp",
   },
   {
     id: "design-153",
     title: "MouSaSAT Poster — Bluebook Style",
     category: "MouSaSAT Ads",
-    image: d153.url,
+    image: "/media/bb4b5d1c-688a-4979-ac6b-217852993139/design-153.webp",
   },
   {
     id: "design-154",
     title: "MouSaSAT Poster — Timed & Scored",
     category: "MouSaSAT Ads",
-    image: d154.url,
+    image: "/media/40e41507-d985-48b1-912d-c5fa82b6358b/design-154.webp",
   },
   {
     id: "design-155",
     title: "MouSaSAT Poster — Score Instantly",
     category: "MouSaSAT Ads",
-    image: d155.url,
+    image: "/media/bf89dea1-f98b-45dc-aee5-5912f0824a40/design-155.webp",
   },
   {
     id: "design-156",
     title: "MouSaSAT Poster — Target 1500",
     category: "MouSaSAT Ads",
-    image: d156.url,
+    image: "/media/6551a3fc-ebb0-45c9-b972-08f6591f4081/design-156.webp",
   },
   {
     id: "design-157",
     title: "MouSaSAT Poster — Pick Your Date",
     category: "MouSaSAT Ads",
-    image: d157.url,
+    image: "/media/5804228d-89f9-45e1-a421-e4d6f0eb3c2e/design-157.webp",
   },
   {
     id: "design-158",
     title: "MouSaSAT Poster — Diagnose First",
     category: "MouSaSAT Ads",
-    image: d158.url,
+    image: "/media/ad305f99-1553-4707-b002-4547667059e7/design-158.webp",
   },
   {
     id: "design-159",
     title: "MouSaSAT Poster — English & Math",
     category: "MouSaSAT Ads",
-    image: d159.url,
+    image: "/media/e15a3b33-bcca-4b7c-bd3a-ac7ee32691c7/design-159.webp",
   },
   {
     id: "design-160",
     title: "MouSaSAT Poster — Adaptive",
     category: "MouSaSAT Ads",
-    image: d160.url,
+    image: "/media/8013372d-a5e6-4cc1-ac3f-215e2d4aa954/design-160.webp",
   },
   {
     id: "design-161",
     title: "MouSaSAT Poster — Official 2026",
     category: "MouSaSAT Ads",
-    image: d161.url,
+    image: "/media/e5174408-a5e1-4f4f-a9ef-739f260623ef/design-161.webp",
   },
   {
     id: "design-162",
     title: "MouSaSAT Poster — Module 32 min",
     category: "MouSaSAT Ads",
-    image: d162.url,
+    image: "/media/f5f744f4-bd74-47e3-b0b8-c87746875929/design-162.webp",
   },
   {
     id: "design-163",
     title: "MouSaSAT Poster — Module 35 min",
     category: "MouSaSAT Ads",
-    image: d163.url,
+    image: "/media/0ca66ea4-7b5e-4f6e-9f6b-56c46a497d19/design-163.webp",
   },
   {
     id: "design-164",
     title: "MouSaSAT Poster — Full Test",
     category: "MouSaSAT Ads",
-    image: d164.url,
+    image: "/media/afe07279-9b72-4a3d-a170-e6ca88b71346/design-164.webp",
   },
   {
     id: "design-165",
     title: "MouSaSAT Poster — Four Modules",
     category: "MouSaSAT Ads",
-    image: d165.url,
+    image: "/media/718e7237-525b-481c-95ef-1aebe0caa97d/design-165.webp",
   },
   {
     id: "design-166",
     title: "Portfolio Chapter — Prologue",
     category: "Personal",
-    image: d166.url,
+    image: "/media/b53ad549-7fa4-4901-9780-19b343819d54/design-166.webp",
   },
   {
     id: "design-167",
     title: "Portfolio Chapter — Origin",
     category: "Personal",
-    image: d167.url,
+    image: "/media/48473e46-caf1-4ead-ac89-f6d0e5da226e/design-167.webp",
   },
   {
     id: "design-168",
     title: "Portfolio Chapter — Arsenal",
     category: "Personal",
-    image: d168.url,
+    image: "/media/52ec4c79-c788-4463-9300-68dcb4666904/design-168.webp",
   },
   {
     id: "design-169",
     title: "Portfolio Chapter — Lab",
     category: "Personal",
-    image: d169.url,
+    image: "/media/0aa25070-358c-424a-8d15-5acc3de16f47/design-169.webp",
   },
   {
     id: "design-170",
     title: "Portfolio Chapter — Screenings",
     category: "Personal",
-    image: d170.url,
+    image: "/media/34d28b9a-340b-4f06-82fa-a4c16453d951/design-170.webp",
   },
   {
     id: "design-171",
     title: "Portfolio Chapter — Connect",
     category: "Personal",
-    image: d171.url,
+    image: "/media/23bdb606-e4ff-4e8f-a520-edfc9617700a/design-171.webp",
   },
   {
     id: "design-172",
     title: "Portfolio Chapter — AI",
     category: "Personal",
-    image: d172.url,
+    image: "/media/d2605ee7-3ab0-41ba-a37e-affb478ec86b/design-172.webp",
   },
   {
     id: "design-173",
     title: "Portfolio Chapter — Cyber",
     category: "Personal",
-    image: d173.url,
+    image: "/media/02d9822b-a329-4280-9719-c228eeb6b601/design-173.webp",
   },
   {
     id: "design-174",
     title: "Portfolio Chapter — Web Dev",
     category: "Personal",
-    image: d174.url,
+    image: "/media/245d834d-4b07-4f7b-9128-98764d9a87b2/design-174.webp",
   },
   {
     id: "design-175",
     title: "Portfolio Chapter — Hero",
     category: "Personal",
-    image: d175.url,
+    image: "/media/fc493970-44b9-4ac2-b355-122762cb4e7b/design-175.webp",
   },
   {
     id: "design-176",
     title: "Portfolio Chapter — MouSaSAT",
     category: "Personal",
-    image: d176.url,
+    image: "/media/b2b6d4ab-569c-41ba-9df7-70042c7f3a1f/design-176.webp",
   },
   {
     id: "design-177",
     title: "Portfolio Chapter — Follow",
     category: "Personal",
-    image: d177.url,
+    image: "/media/4a35f267-07e7-44d6-b0fc-4154314e0051/design-177.webp",
   },
   {
     id: "design-178",
     title: "MouSaSAT Meme — Official Apology",
     category: "MouSaSAT Memes",
-    image: d178.url,
+    image: "/media/0d96b52b-7f05-4af5-b6e0-b551bbab664d/design-178.webp",
   },
   {
     id: "design-179",
     title: "MouSaSAT Meme — Chick",
     category: "MouSaSAT Memes",
-    image: d179.url,
+    image: "/media/28536244-b21d-464d-bcba-0dc49298d086/design-179.webp",
   },
   {
     id: "design-180",
     title: "MouSaSAT Meme — Chill",
     category: "MouSaSAT Memes",
-    image: d180.url,
+    image: "/media/a07f1189-f042-40c2-8f42-66d56da3cf38/design-180.webp",
   },
   {
     id: "design-181",
     title: "MouSaSAT Meme — Bus",
     category: "MouSaSAT Memes",
-    image: d181.url,
+    image: "/media/b8715ab7-be5f-44aa-9202-1ed35ccd5a65/design-181.webp",
   },
   {
     id: "design-182",
     title: "MouSaSAT Meme — Guess",
     category: "MouSaSAT Memes",
-    image: d182.url,
+    image: "/media/b1e99611-a946-4446-9b64-7d95fc127d63/design-182.webp",
   },
   {
     id: "design-183",
     title: "MouSaSAT Meme — Focus",
     category: "MouSaSAT Memes",
-    image: d183.url,
+    image: "/media/488b81a9-4281-4e53-801c-ccd126591ebe/design-183.webp",
   },
   {
     id: "design-184",
     title: "MouSaSAT Ad — Papers",
     category: "MouSaSAT Ads",
-    image: d184.url,
+    image: "/media/48c797bc-9ae7-4854-8a90-2490df35f3a2/design-184.webp",
   },
   {
     id: "design-185",
     title: "MouSaSAT Ad — Every Point",
     category: "MouSaSAT Ads",
-    image: d185.url,
+    image: "/media/98d5c408-fc74-4ee2-a823-4faefb226436/design-185.webp",
   },
   {
     id: "design-186",
     title: "MouSaSAT Ad — Target",
     category: "MouSaSAT Ads",
-    image: d186.url,
+    image: "/media/c145654f-8278-48df-8aae-40291bfbfca2/design-186.webp",
   },
   {
     id: "design-187",
     title: "MouSaSAT Ad — Nov 7",
     category: "MouSaSAT Ads",
-    image: d187.url,
+    image: "/media/96eb784b-6d24-4c20-bca7-da9dfae3f9c4/design-187.webp",
   },
   {
     id: "design-188",
     title: "MouSaSAT Ad — AI Tutor",
     category: "MouSaSAT Ads",
-    image: d188.url,
+    image: "/media/7a3eb422-b157-4e10-8290-e3450af3acfd/design-188.webp",
   },
   {
     id: "design-189",
     title: "MouSaSAT Ad — Mr. Mousa",
     category: "MouSaSAT Ads",
-    image: d189.url,
+    image: "/media/3d2df104-da60-42f3-a9b4-901d9693eab2/design-189.webp",
   },
   {
     id: "design-190",
     title: "MouSaSAT Ad — Papers II",
     category: "MouSaSAT Ads",
-    image: d190.url,
+    image: "/media/8f787bfd-623e-46ac-a208-667139a629c3/design-190.webp",
   },
   {
     id: "design-191",
     title: "MouSaSAT Ad — Plan II",
     category: "MouSaSAT Ads",
-    image: d191.url,
+    image: "/media/919f7396-dde7-4bbc-b30a-2756258ea1b3/design-191.webp",
   },
   {
     id: "design-192",
     title: "MouSaSAT Ad — Test Day II",
     category: "MouSaSAT Ads",
-    image: d192.url,
+    image: "/media/85674011-5d15-44b7-bf4c-d240e5c44616/design-192.webp",
   },
   {
     id: "design-193",
     title: "MouSaSAT Ad — Guess II",
     category: "MouSaSAT Ads",
-    image: d193.url,
+    image: "/media/8d0906f6-7749-4b3d-9f0a-73b9fc4799b4/design-193.webp",
   },
   {
     id: "design-194",
     title: "MouSaSAT Ad — 2026 II",
     category: "MouSaSAT Ads",
-    image: d194.url,
+    image: "/media/ba4119ab-7d99-45b3-87c5-eb02295e53db/design-194.webp",
   },
   {
     id: "design-195",
     title: "MouSaSAT Ad — Mousa II",
     category: "MouSaSAT Ads",
-    image: d195.url,
+    image: "/media/af9e5587-4724-4325-87e6-d36d1768eb16/design-195.webp",
   },
   {
     id: "design-196",
     title: "MouSaSAT Poster — Ctrl+Z Your Mistakes",
     category: "MouSaSAT Ads",
-    image: d196.url,
+    image: "/media/98a21d4a-3ad3-4b7f-89c3-8f35e3481cd5/design-196.webp",
   },
   {
     id: "design-197",
     title: "MouSaSAT Poster — Trial 10 Now Live",
     category: "MouSaSAT Ads",
-    image: d197.url,
+    image: "/media/773b7102-85cb-4b65-a1a2-8bf2aae2e970/design-197.webp",
   },
   {
     id: "design-198",
     title: "MouSaSAT Poster — Practice Isn't a Chore",
     category: "MouSaSAT Ads",
-    image: d198.url,
+    image: "/media/b611da1a-eb12-4489-bdf8-141716259eb0/design-198.webp",
   },
   {
     id: "design-199",
     title: "MouSaSAT Poster — Check My Score",
     category: "MouSaSAT Ads",
-    image: d199.url,
+    image: "/media/a6032d1c-2461-41f2-93f7-18a6abac6650/design-199.webp",
   },
   {
     id: "design-200",
     title: "MouSaSAT Poster — Focus in the Module",
     category: "MouSaSAT Ads",
-    image: d200.url,
+    image: "/media/b27f989d-7fc8-4025-a003-b7241e9657aa/design-200.webp",
   },
   {
     id: "design-201",
     title: "MouSaSAT Poster — Ready to Plug In?",
     category: "MouSaSAT Ads",
-    image: d201.url,
+    image: "/media/0161cf3f-c5bd-4e22-b653-7919265675b1/design-201.webp",
   },
   {
     id: "design-202",
     title: "MouSaSAT Poster — Take Yours",
     category: "MouSaSAT Ads",
-    image: d202.url,
+    image: "/media/4ecb3fb8-1cc1-4c10-b2ac-f020dde4d415/design-202.webp",
   },
   {
     id: "design-203",
     title: "MouSaSAT Poster — No Guess",
     category: "MouSaSAT Ads",
-    image: d203.url,
+    image: "/media/1921d370-5fa3-4d9b-a547-d8253ffad559/design-203.webp",
   },
   {
     id: "design-204",
     title: "MouSaSAT Poster — The Real Tests",
     category: "MouSaSAT Ads",
-    image: d204.url,
+    image: "/media/1c11ba9a-06a9-4ea9-8de0-7298d5370b91/design-204.webp",
   },
   {
     id: "design-205",
     title: "MouSaSAT Poster — 07 November",
     category: "MouSaSAT Ads",
-    image: d205.url,
+    image: "/media/1b0582a3-3003-4176-9d19-2d55bd8a928b/design-205.webp",
   },
   {
     id: "design-206",
     title: "MouSaSAT Poster — Trial 10 Is Live",
     category: "MouSaSAT Ads",
-    image: d206.url,
+    image: "/media/f4ae9357-5aa7-4cdb-b3e7-19b021478155/design-206.webp",
   },
   {
     id: "design-207",
     title: "MouSaSAT Poster — Take a Test With Me?",
     category: "MouSaSAT Ads",
-    image: d207.url,
+    image: "/media/ef4a7055-3c1f-41aa-8b32-5b94c108698f/design-207.webp",
   },
   {
     id: "design-208",
     title: "MouSaSAT Poster — Practice Is Not Boring",
     category: "MouSaSAT Ads",
-    image: d208.url,
+    image: "/media/7d8fc0f9-6fcb-44e7-8368-5e2bb6cb5da7/design-208.webp",
   },
   {
     id: "design-209",
     title: "MouSaSAT Poster — You Can't Pause the Timer",
     category: "MouSaSAT Ads",
-    image: d209.url,
+    image: "/media/51d2712c-e2de-4554-8364-226268989026/design-209.webp",
   },
   {
     id: "design-210",
     title: "MouSaSAT Poster — SAT Basics",
     category: "MouSaSAT Ads",
-    image: d210.url,
+    image: "/media/9a91910c-4f49-47f7-bae5-785bfae107a1/design-210.webp",
   },
   {
     id: "design-211",
     title: "SAT Carousel — Want the Link?",
     category: "MouSaSAT Showcase",
-    image: d211.url,
+    image: "/media/77c5c608-db70-4a9c-912e-1a9648905ea4/design-211.webp",
   },
   {
     id: "design-212",
     title: "SAT Carousel — Hit Your Target Score",
     category: "MouSaSAT Showcase",
-    image: d212.url,
+    image: "/media/bc45f050-92a7-4573-8290-3b482794c7fa/design-212.webp",
   },
   {
     id: "design-213",
     title: "SAT Carousel — The Real Challenge",
     category: "MouSaSAT Showcase",
-    image: d213.url,
+    image: "/media/2acfadc7-f971-4c4f-8cf7-d432fba7d36b/design-213.webp",
   },
   {
     id: "design-214",
     title: "SAT Carousel — The Secret Nobody Tells You",
     category: "MouSaSAT Showcase",
-    image: d214.url,
+    image: "/media/25c5b125-1c72-4d8a-a14c-35c7ba3a0a71/design-214.webp",
   },
   {
     id: "design-215",
     title: "SAT Carousel — We Have the Solution",
     category: "MouSaSAT Showcase",
-    image: d215.url,
+    image: "/media/4cd04736-aa5e-4230-ade7-26aaa11ef344/design-215.webp",
   },
   {
     id: "design-216",
     title: "SAT Carousel — Get the Link",
     category: "MouSaSAT Showcase",
-    image: d216.url,
+    image: "/media/48ac7e5e-7aeb-4012-bb01-21990e975827/design-216.webp",
   },
   {
     id: "design-217",
     title: "SAT Carousel — The SAT Is Not Easy",
     category: "MouSaSAT Showcase",
-    image: d217.url,
+    image: "/media/5911176d-b2c5-4156-9813-5d7fe3bc56df/design-217.webp",
   },
   {
     id: "design-218",
     title: "SAT Carousel — Crack the College Board's Mind",
     category: "MouSaSAT Showcase",
-    image: d218.url,
+    image: "/media/a3f28af7-e5d2-40db-a06b-be89314ee8e3/design-218.webp",
   },
   {
     id: "design-219",
     title: "SAT Carousel — The Real SAT Secret",
     category: "MouSaSAT Showcase",
-    image: d219.url,
+    image: "/media/52610bd3-bd95-4b23-927b-d05eb71a02fe/design-219.webp",
   },
   {
     id: "design-220",
     title: "SAT Carousel — The Solution Is Here",
     category: "MouSaSAT Showcase",
-    image: d220.url,
+    image: "/media/d03b5dc1-c088-42c1-a0c9-fa2c4b539fc5/design-220.webp",
   },
   {
     id: "design-221",
     title: "SAT Carousel — Free Trials Access",
     category: "MouSaSAT Showcase",
-    image: d221.url,
+    image: "/media/7c227255-9a81-4ce1-973a-873db60a7738/design-221.webp",
   },
   {
     id: "design-222",
     title: "SAT Carousel — Stuck on Your SAT Score?",
     category: "MouSaSAT Showcase",
-    image: d222.url,
+    image: "/media/f929ce2d-e073-4ca8-b22f-e219443039d2/design-222.webp",
   },
   {
     id: "design-223",
     title: "SAT Carousel — 1. Master the Basics",
     category: "MouSaSAT Showcase",
-    image: d223.url,
+    image: "/media/953cd65a-7d9a-4d5a-a0fd-b6bdb18ceb4d/design-223.webp",
   },
   {
     id: "design-224",
     title: "SAT Carousel — 2. Solve Real SAT Exams",
     category: "MouSaSAT Showcase",
-    image: d224.url,
+    image: "/media/ac0ebc54-95e4-420a-9b89-c73db295c9f8/design-224.webp",
   },
   {
     id: "design-225",
     title: "SAT Carousel — 3. Track Your Mistake History",
     category: "MouSaSAT Showcase",
-    image: d225.url,
+    image: "/media/fa63c26b-f7e9-4fbc-93bb-798b5a792cc9/design-225.webp",
   },
   {
     id: "design-226",
     title: "SAT Carousel — How to Track Your Mistakes",
     category: "MouSaSAT Showcase",
-    image: d226.url,
+    image: "/media/f8fb0d1c-5d3b-407c-b3cc-f6641b60e66d/design-226.webp",
   },
   {
     id: "design-227",
     title: "SAT Carousel — Want the Platform Link?",
     category: "MouSaSAT Showcase",
-    image: d227.url,
+    image: "/media/68501673-e812-4985-9916-e6fae888ff15/design-227.webp",
   },
   {
     id: "design-228",
     title: "SAT Carousel — Stop Wasting Time on SAT Prep",
     category: "MouSaSAT Showcase",
-    image: d228.url,
+    image: "/media/91afc4db-43d2-4c44-95b6-7d3089dd2b5a/design-228.webp",
   },
   {
     id: "design-229",
     title: "SAT Carousel — The Trap Most Students Fall Into",
     category: "MouSaSAT Showcase",
-    image: d229.url,
+    image: "/media/e144664e-d2b9-4d14-97c1-5563903f2f27/design-229.webp",
   },
   {
     id: "design-230",
     title: "SAT Carousel — What Should You Focus On?",
     category: "MouSaSAT Showcase",
-    image: d230.url,
+    image: "/media/bb676ab3-73a5-4e3f-815f-25b87c7a3c32/design-230.webp",
   },
   {
     id: "design-231",
     title: "SAT Carousel — Access All Real SAT Exams",
     category: "MouSaSAT Showcase",
-    image: d231.url,
+    image: "/media/5c8e0117-f704-437f-8aaf-55e28c3f8f20/design-231.webp",
   },
   {
     id: "design-232",
     title: "SAT Carousel — Get the Website Link",
     category: "MouSaSAT Showcase",
-    image: d232.url,
+    image: "/media/4aaf44d9-0fda-4a68-8ffc-b11931992b20/design-232.webp",
   },
   {
     id: "design-233",
     title: "SAT Carousel — Last 2 Days Before the Trial",
     category: "MouSaSAT Showcase",
-    image: d233.url,
+    image: "/media/3decebaf-4adf-4e1d-8249-7764a58e20eb/design-233.webp",
   },
   {
     id: "design-234",
     title: "SAT Carousel — Stop Solving New Questions",
     category: "MouSaSAT Showcase",
-    image: d234.url,
+    image: "/media/1169f8e9-2984-4bd7-954a-973c25a9235f/design-234.webp",
   },
   {
     id: "design-235",
     title: "SAT Carousel — Focus 100% on Mistakes History",
     category: "MouSaSAT Showcase",
-    image: d235.url,
+    image: "/media/0e0689e0-feef-4e60-a06b-8549d61f629b/design-235.webp",
   },
   {
     id: "design-236",
     title: "SAT Carousel — The Only Way to Boost Your Score",
     category: "MouSaSAT Showcase",
-    image: d236.url,
+    image: "/media/e420f4d8-2964-441c-b138-285acbf24a26/design-236.webp",
   },
   {
     id: "design-237",
     title: "SAT Carousel — Want Mistake History?",
     category: "MouSaSAT Showcase",
-    image: d237.url,
+    image: "/media/6b4e3b3b-4d33-4265-a576-e5f86a40caab/design-237.webp",
   },
   {
     id: "design-238",
     title: "SAT Carousel — Free SAT Website",
     category: "MouSaSAT Showcase",
-    image: d238.url,
+    image: "/media/866649aa-f44f-4184-a30e-a590e0297f3b/design-238.webp",
   },
   {
     id: "design-239",
     title: "SAT Carousel — Real SAT Exams 100% Free",
     category: "MouSaSAT Showcase",
-    image: d239.url,
+    image: "/media/880e1e7f-c0bb-4cc1-9954-cb56dcb910ff/design-239.webp",
   },
   {
     id: "design-240",
     title: "SAT Carousel — Built by an American Diploma Student",
     category: "MouSaSAT Showcase",
-    image: d240.url,
+    image: "/media/51412450-cab5-43d7-ab0b-b08200aeb3f1/design-240.webp",
   },
   {
     id: "design-241",
     title: "SAT Carousel — Want Access to the Free Website?",
     category: "MouSaSAT Showcase",
-    image: d241.url,
+    image: "/media/afabcca2-a6d0-47a3-91c6-84d6f3075069/design-241.webp",
   },
   {
     id: "design-242",
     title: "SAT Carousel — Struggling With Digital SAT Vocab?",
     category: "MouSaSAT Showcase",
-    image: d242.url,
+    image: "/media/05389952-cf86-4d93-b76a-8781ba068a24/design-242.webp",
   },
   {
     id: "design-243",
     title: "SAT Carousel — Step 1: Smart Organization",
     category: "MouSaSAT Showcase",
-    image: d243.url,
+    image: "/media/eeeb2d9b-868b-4649-8e90-50df13546a1e/design-243.webp",
   },
   {
     id: "design-244",
     title: "SAT Carousel — Step 2: Build Your Hardest Word List",
     category: "MouSaSAT Showcase",
-    image: d244.url,
+    image: "/media/448a1a50-982a-47c1-93b0-ab65fb5f5ebe/design-244.webp",
   },
   {
     id: "design-245",
     title: "SAT Carousel — Step 3: Review & Lock It In",
     category: "MouSaSAT Showcase",
-    image: d245.url,
+    image: "/media/37ea59b5-b05c-46a7-8b8f-0aeec8377f2b/design-245.webp",
   },
   {
     id: "design-246",
     title: "SAT Carousel — Stop Wasting Time — Start Now!",
     category: "MouSaSAT Showcase",
-    image: d246.url,
+    image: "/media/9fa1d5e0-dbe3-47b7-9cd9-e50f8b2180ac/design-246.webp",
   },
   {
     id: "design-247",
     title: "SAT Carousel — October 2026 Trial Is Finally Here!",
     category: "MouSaSAT Showcase",
-    image: d247.url,
+    image: "/media/808f3d3e-0b78-4d14-bf88-1e2ff1dcfe7a/design-247.webp",
   },
   {
     id: "design-248",
     title: "SAT Carousel — Fresh Out of the Exam Room!",
     category: "MouSaSAT Showcase",
-    image: d248.url,
+    image: "/media/fa4983ed-621c-480f-bf2a-4dfd71a6c464/design-248.webp",
   },
   {
     id: "design-249",
     title: "SAT Carousel — Why Practice the October Trial?",
     category: "MouSaSAT Showcase",
-    image: d249.url,
+    image: "/media/2dc743c9-ea6e-4d40-9e80-5719d617cd09/design-249.webp",
   },
   {
     id: "design-250",
     title: "SAT Carousel — Ready to Ace Your Next Trial?",
     category: "MouSaSAT Showcase",
-    image: d250.url,
+    image: "/media/5570bb92-d745-4b01-9f6e-677915f6dad1/design-250.webp",
   },
   {
     id: "design-251",
     title: "VisionTrack AI v2 — Square Logo",
     category: "Branding",
-    image: d251.url,
+    image: "/media/181774a4-cdb6-4aa6-9309-286523eb1105/design-251.webp",
   },
   {
     id: "design-252",
     title: "VisionTrack AI v2 — Wide Logo",
     category: "Branding",
-    image: d252.url,
+    image: "/media/e851f1eb-53f9-48c6-b539-9ae42d4395bc/design-252.webp",
   },
   {
     id: "design-253",
     title: "STEM Edu — Neon Book Logo",
     category: "Branding",
-    image: d253.url,
+    image: "/media/8efa1931-e234-424a-b845-aa957e450e64/stem-edu-logo.webp",
   },
   {
     id: "design-254",
     title: "VisionTrack AI — One Person in a Crowd",
     category: "VisionTrack Showcase",
-    image: d254.url,
+    image: "/media/8c717eae-d31e-435f-8285-057d166714d2/design-254.webp",
   },
   {
     id: "design-255",
     title: "VisionTrack AI — The Search Area Grows Every Hour",
     category: "VisionTrack Showcase",
-    image: d255.url,
+    image: "/media/f3f3c1b8-384e-49cb-b8d4-2313f59ab6d8/design-255.webp",
   },
   {
     id: "design-256",
     title: "VisionTrack AI — Face Blurry? Read the Rest.",
     category: "VisionTrack Showcase",
-    image: d256.url,
+    image: "/media/e3c24d88-667a-4bad-9af5-d5a3467c04f3/design-256.webp",
   },
   {
     id: "design-257",
     title: "VisionTrack AI — The AI Points. A Person Decides.",
     category: "VisionTrack Showcase",
-    image: d257.url,
+    image: "/media/a0fb9640-4c33-422a-876a-b0f70b5f02ff/design-257.webp",
   },
   {
     id: "design-258",
     title: "VisionTrack AI — Six Feeds. One Screen. One Decision.",
     category: "VisionTrack Showcase",
-    image: d258.url,
+    image: "/media/79d16143-a1e7-456a-aae9-65d3cc882be1/design-258.webp",
   },
   {
     id: "design-259",
     title: "VisionTrack AI — The First Hours Decide.",
     category: "VisionTrack Showcase",
-    image: d259.url,
+    image: "/media/c92c4127-03fe-49a3-8413-a340de4ed5e1/design-259.webp",
   },
   {
     id: "design-260",
     title: "VisionTrack AI — Seen at 22:47. Flagged at 22:51.",
     category: "VisionTrack Showcase",
-    image: d260.url,
+    image: "/media/a912d6b5-1e1c-4816-b180-e039f75a7cc7/design-260.webp",
   },
   {
     id: "design-261",
     title: "VisionTrack AI — Behind Every Box Is Someone's Family.",
     category: "VisionTrack Showcase",
-    image: d261.url,
+    image: "/media/c67933ec-207a-4cdf-b038-acdebc9f79e2/design-261.webp",
   },
   {
     id: "design-262",
     title: "VisionTrack AI — Never 100%. Always Reviewed.",
     category: "VisionTrack Showcase",
-    image: d262.url,
+    image: "/media/dabdd1a2-5c0d-428a-ae60-054d25fb7d6f/design-262.webp",
   },
   {
     id: "design-263",
     title: "VisionTrack AI — Find Them Faster.",
     category: "VisionTrack Showcase",
-    image: d263.url,
+    image: "/media/9b1f4c9a-951d-48e5-97f0-06dc07e6e5bf/design-263.webp",
   },
   {
     id: "design-264",
     title: "VisionTrack AI — Every Minute Counts. (Poster)",
     category: "VisionTrack Showcase",
-    image: d264.url,
+    image: "/media/0cee8386-ac3b-4f49-ba67-09f946f1dc44/design-264.webp",
   },
   {
     id: "design-265",
     title: "Exam Meme — Research Mode",
     category: "Memes",
-    image: d265.url,
+    image: "/media/1aad2c6f-f7d3-4d41-88b1-042fb29d34d6/design-265.webp",
   },
   {
     id: "design-266",
     title: "Exam Meme — Night Before the Exam",
     category: "Memes",
-    image: d266.url,
+    image: "/media/07a86704-ca86-4483-8670-245d25689784/design-266.webp",
   },
   {
     id: "design-267",
     title: "Exam Meme — Exam Panic",
     category: "Memes",
-    image: d267.url,
+    image: "/media/d02cf31a-9a40-407f-84b3-3ba8752ed17e/design-267.webp",
   },
   {
     id: "design-268",
     title: "MouSaSAT Results — 01: Real SAT. Real Results!",
     category: "MouSaSAT Showcase",
-    image: d268.url,
+    image: "/media/77f5861d-3f06-45f1-8d50-485271a14fdd/design-268.webp",
   },
   {
     id: "design-269",
     title: "MouSaSAT Results — 02: Reading & Writing 740 / 700",
     category: "MouSaSAT Showcase",
-    image: d269.url,
+    image: "/media/771c03a9-d053-4e7e-b126-f76ab4c82c16/design-269.webp",
   },
   {
     id: "design-270",
     title: "MouSaSAT Results — 03: Reading & Writing 700 / 690",
     category: "MouSaSAT Showcase",
-    image: d270.url,
+    image: "/media/f5a26cf8-4ceb-4e18-9649-c2e1b17f02ee/design-270.webp",
   },
   {
     id: "design-271",
     title: "MouSaSAT Results — 04: Reading & Writing 690 / 670",
     category: "MouSaSAT Showcase",
-    image: d271.url,
+    image: "/media/5a76aa47-ac67-46b9-aedf-a9f89cf841a8/design-271.webp",
   },
   {
     id: "design-272",
     title: "MouSaSAT Results — 05: Reading & Writing 660 / 660",
     category: "MouSaSAT Showcase",
-    image: d272.url,
+    image: "/media/2705fd4c-eadf-4baa-82fb-1963a00ad277/design-272.webp",
   },
   {
     id: "design-273",
     title: "MouSaSAT Results — 06: Reading & Writing 660 / 650",
     category: "MouSaSAT Showcase",
-    image: d273.url,
+    image: "/media/77295cf0-05c3-4490-877c-b6e014d0eff1/design-273.webp",
   },
   {
     id: "design-274",
     title: "MouSaSAT Results — 07: Reading & Writing 640 / 640",
     category: "MouSaSAT Showcase",
-    image: d274.url,
+    image: "/media/c2a92e5d-6edf-45c0-bd56-27e844d16d21/design-274.webp",
   },
   {
     id: "design-275",
     title: "MouSaSAT Results — 08: Reading & Writing 600 / 560 / 530",
     category: "MouSaSAT Showcase",
-    image: d275.url,
+    image: "/media/e960180f-c755-4439-be88-e71cc687d121/design-275.webp",
   },
   {
     id: "design-276",
     title: "MouSaSAT Results — 09: Your Turn to Score!",
     category: "MouSaSAT Showcase",
-    image: d276.url,
+    image: "/media/ce451d31-9a2e-4006-8a70-5b1a2921fad7/design-276.webp",
   },
   {
     id: "design-277",
     title: "VisionTrack AI v2 — Find Anyone in Any Video",
     category: "VisionTrack Showcase",
-    image: d277.url,
+    image: "/media/bbab9810-200e-4e6d-be6e-c9b1b94356b3/design-277.webp",
   },
   {
     id: "design-278",
     title: "MouSaSAT 3 vs. 1 — 01: The SAT Trap",
     category: "MouSaSAT Showcase",
-    image: d278.url,
+    image: "/media/012fcd11-182c-44f7-9f37-23d537c2fb3b/design-278.webp",
   },
   {
     id: "design-279",
     title: "MouSaSAT 3 vs. 1 — 02: When Does the Trick Work?",
     category: "MouSaSAT Showcase",
-    image: d279.url,
+    image: "/media/64d00733-593e-4a0c-b6ff-f3d15cb66fb9/design-279.webp",
   },
   {
     id: "design-280",
     title: "MouSaSAT 3 vs. 1 — 03: Don't Use It Anywhere Else",
     category: "MouSaSAT Showcase",
-    image: d280.url,
+    image: "/media/1f6dfd5b-e95c-473f-8369-dcba3a6604dd/design-280.webp",
   },
   {
     id: "design-281",
     title: "MouSaSAT 3 vs. 1 — 04: Why It Hurts More Than It Helps",
     category: "MouSaSAT Showcase",
-    image: d281.url,
+    image: "/media/45adec7d-87e4-4594-9a4e-00a0c6d31df9/design-281.webp",
   },
   {
     id: "design-282",
     title: "MouSaSAT 3 vs. 1 — 05: Send It to Your Friends",
     category: "MouSaSAT Showcase",
-    image: d282.url,
+    image: "/media/e665287a-b04c-4ed6-806e-9b2e5dcde0c5/design-282.webp",
   },
   {
     id: "design-283",
     title: "MouSaSAT Adaptive SAT — 01: Adaptive SAT",
     category: "MouSaSAT Showcase",
-    image: d283.url,
+    image: "/media/2a1135c4-2067-470e-b8dc-863ce39dc398/design-283.webp",
   },
   {
     id: "design-284",
     title: "MouSaSAT Adaptive SAT — 02: Meet the Modules",
     category: "MouSaSAT Showcase",
-    image: d284.url,
+    image: "/media/ac1d0503-0432-461d-975e-d0793cc7b447/design-284.webp",
   },
   {
     id: "design-285",
     title: "MouSaSAT Adaptive SAT — 03: Module 1 to Module 2",
     category: "MouSaSAT Showcase",
-    image: d285.url,
+    image: "/media/768182f9-7044-41b9-b0fb-ac15074ec4d2/design-285.webp",
   },
   {
     id: "design-286",
     title: "MouSaSAT Adaptive SAT — 04: Why It Matters",
     category: "MouSaSAT Showcase",
-    image: d286.url,
+    image: "/media/52dbe0b2-b401-4b42-96a4-88ac9f1aa52c/design-286.webp",
   },
   {
     id: "design-287",
     title: "MouSaSAT Adaptive SAT — 05: Practice the Real Thing",
     category: "MouSaSAT Showcase",
-    image: d287.url,
+    image: "/media/5b0067ff-e615-401d-9937-7229ec7c63a2/design-287.webp",
   },
   {
     id: "design-288",
     title: "MouSaSAT — AI Tutor Chat",
     category: "UI",
-    image: d288.url,
+    image: "/media/64e934ee-0be2-46ac-9f7c-d821778bc4a9/design-288.webp",
   },
   {
     id: "design-289",
     title: "MouSaSAT Parents — 01: Real SAT + Real Scores",
     category: "MouSaSAT Showcase",
-    image: d289.url,
+    image: "/media/3a359ec6-0e20-40ce-8c02-042d4e7bc75f/design-289.webp",
   },
   {
     id: "design-290",
     title: "MouSaSAT Parents — 02: Reach Your Target Score",
     category: "MouSaSAT Showcase",
-    image: d290.url,
+    image: "/media/7b2d36fc-7b82-4524-9231-24ef3a9e8419/design-290.webp",
   },
   {
     id: "design-291",
     title: "MouSaSAT Parents — 03: Fast Response",
     category: "MouSaSAT Showcase",
-    image: d291.url,
+    image: "/media/4b5a50b5-737b-427b-8012-360d32031613/design-291.webp",
   },
   {
     id: "design-292",
     title: "MouSaSAT Parents — 04: We Listen",
     category: "MouSaSAT Showcase",
-    image: d292.url,
+    image: "/media/2c9a75f5-3837-4bbb-8fe3-6c23f10049e2/design-292.webp",
   },
   {
     id: "design-293",
     title: "MouSaSAT Parents — 05: Mistake History",
     category: "MouSaSAT Showcase",
-    image: d293.url,
+    image: "/media/a63c2146-7b4e-43ac-bedc-22b35d2ac026/design-293.webp",
   },
   {
     id: "design-294",
     title: "MouSaSAT Parents — 06: Track and Avoid Mistakes",
     category: "MouSaSAT Showcase",
-    image: d294.url,
+    image: "/media/b1361bdc-b06c-45de-80e7-9bd5c2027a60/design-294.webp",
   },
   {
     id: "design-295",
     title: "MouSaSAT Parents — 07: Real SAT + Question Bank",
     category: "MouSaSAT Showcase",
-    image: d295.url,
+    image: "/media/d7bf2fb5-e405-4ea2-8037-c025d1e6255e/design-295.webp",
   },
   {
     id: "design-296",
     title: "MouSaSAT Parents — 08: Dream It. We Build It!",
     category: "MouSaSAT Showcase",
-    image: d296.url,
+    image: "/media/aa8d4741-d5da-49fe-8cbe-990b6c56a3b0/design-296.webp",
   },
   {
     id: "design-297",
     title: "MouSaSAT Parents — 09: Get the Details",
     category: "MouSaSAT Showcase",
-    image: d297.url,
+    image: "/media/d392208e-6967-4f47-a099-f698cef33a7f/design-297.webp",
   },
   {
     id: "design-298",
     title: "MouSaSAT Practice Library — Our Question Bank",
     category: "MouSaSAT Showcase",
-    image: d298.url,
+    image: "/media/2843eec3-b0dd-4076-9fd4-da1b4293662e/design-298.webp",
   },
   {
     id: "design-299",
     title: "MouSaSAT Practice Library — Reading & Writing",
     category: "MouSaSAT Showcase",
-    image: d299.url,
+    image: "/media/c689ee18-5a12-464d-bb49-36006947a74e/design-299.webp",
   },
   {
     id: "design-300",
     title: "MouSaSAT Practice Library — SAT Math",
     category: "MouSaSAT Showcase",
-    image: d300.url,
+    image: "/media/2c2b96f3-4123-4eea-b02f-10091661d832/design-300.webp",
   },
   {
     id: "design-301",
     title: "MouSaSAT Practice Library — English + Math",
     category: "MouSaSAT Showcase",
-    image: d301.url,
+    image: "/media/815f3e27-d99f-4c3d-b95e-463af3020eff/design-301.webp",
   },
   {
     id: "design-302",
     title: "MouSaSAT Practice Library — Real SAT Tests",
     category: "MouSaSAT Showcase",
-    image: d302.url,
+    image: "/media/42fe886b-bfd6-4e6f-9ff3-d47e42f50179/design-302.webp",
   },
   {
     id: "design-303",
     title: "MouSaSAT Practice Library — Your SAT Practice Library",
     category: "MouSaSAT Showcase",
-    image: d303.url,
+    image: "/media/9fbdaa6d-be23-46c6-b51a-b0116987c05d/design-303.webp",
   },
   {
     id: "design-304",
     title: "MouSaSAT Practice Library — Practice by Topic",
     category: "MouSaSAT Showcase",
-    image: d304.url,
+    image: "/media/3e222172-8a6e-4755-ae6a-ec67919960e3/design-304.webp",
   },
   {
     id: "design-305",
     title: "MouSaSAT Practice Library — Four Years of SAT Practice",
     category: "MouSaSAT Showcase",
-    image: d305.url,
+    image: "/media/05dc6d03-fd13-4c99-bb23-bc530af06c9a/design-305.webp",
   },
   {
     id: "design-306",
     title: "MouSaSAT Practice Library — Know Your SAT Score",
     category: "MouSaSAT Showcase",
-    image: d306.url,
+    image: "/media/ed571d3b-1320-4939-83c2-7089db4db74d/design-306.webp",
   },
   {
     id: "design-307",
     title: "MouSaSAT Practice Library — More Practice. More Preparation.",
     category: "MouSaSAT Showcase",
-    image: d307.url,
+    image: "/media/a112345a-9e56-4086-a39d-b750dab8c8ad/design-307.webp",
   },
   {
     id: "design-308",
     title: "MouSaSAT Comparison — Question Banks",
     category: "MouSaSAT Showcase",
-    image: d308.url,
+    image: "/media/83c39ee3-4dda-4b8a-b3b9-968560fd3baf/design-308.webp",
   },
   {
     id: "design-309",
     title: "MouSaSAT Comparison — Combined Total",
     category: "MouSaSAT Showcase",
-    image: d309.url,
+    image: "/media/0d05c949-3cc1-4705-a339-e066ca2ffad1/design-309.webp",
   },
   {
     id: "design-310",
     title: "MouSaSAT Comparison — 6,933 Practice Questions",
     category: "MouSaSAT Showcase",
-    image: d310.url,
+    image: "/media/2c2f6443-3fc5-46de-a64d-90b765ce7951/design-310.webp",
   },
   {
     id: "design-311",
     title: "MouSaSAT — Today's Menu",
     category: "MouSaSAT Showcase",
-    image: d311.url,
+    image: "/media/15a5e659-1903-4cdb-9030-67f399cd6612/design-311.webp",
   },
   {
     id: "design-312",
     title: "MouSaSAT — The 1500+ Student Trading Card",
     category: "MouSaSAT Showcase",
-    image: d312.url,
+    image: "/media/ed5c6e98-87f8-4042-b5b6-8e783e6ac15b/design-312.webp",
   },
   {
     id: "design-313",
     title: "MouSaSAT — Assembly Instructions",
     category: "MouSaSAT Showcase",
-    image: d313.url,
+    image: "/media/6c6b443c-bde5-4ec3-9c35-60256953ef36/design-313.webp",
   },
   {
     id: "design-314",
     title: "MouSaSAT — Real SAT Practice Warning",
     category: "MouSaSAT Showcase",
-    image: d314.url,
+    image: "/media/cc6b5ef7-1a12-41e2-afbf-e89ad841e540/design-314.webp",
   },
   {
     id: "design-315",
     title: "MouSaSAT — Three New Reasons to Practice",
     category: "MouSaSAT Showcase",
-    image: d315.url,
+    image: "/media/1bd6367f-d101-414a-875f-271d11616953/design-315.webp",
   },
   {
     id: "design-316",
     title: "MouSaSAT — SAT Question of the Day",
     category: "MouSaSAT Showcase",
-    image: d316.url,
+    image: "/media/137dc5db-79f0-4ffc-ad31-9657b052249d/design-316.webp",
   },
   {
     id: "design-317",
     title: "MouSaSAT — SAT Question Answer",
     category: "MouSaSAT Showcase",
-    image: d317.url,
+    image: "/media/d56e45d3-1f64-499c-beba-b7d34e8c91a6/design-317.webp",
   },
   {
     id: "design-318",
     title: "MouSaSAT — Report Card",
     category: "MouSaSAT Showcase",
-    image: d318.url,
+    image: "/media/4f89ee5e-5170-4b9c-86d4-b3de0dcfeca8/design-318.webp",
   },
   {
     id: "design-319",
     title: "MouSaSAT — Your SAT Sticker Pack",
     category: "MouSaSAT Showcase",
-    image: d319.url,
+    image: "/media/f1e78829-07bf-473b-87b2-753ac336e758/design-319.webp",
   },
   {
     id: "design-320",
     title: "MouSaSAT — Before and After",
     category: "MouSaSAT Showcase",
-    image: d320.url,
+    image: "/media/3d9759ff-8184-453f-af30-a1d6544362f0/design-320.webp",
   },
   {
     id: "design-321",
     title: "MouSaSAT — Myth vs. Fact",
     category: "MouSaSAT Showcase",
-    image: d321.url,
+    image: "/media/357a05d4-48cc-4bc7-8ca1-5b605ef0badf/design-321.webp",
   },
   {
     id: "design-322",
     title: "MouSaSAT — Before November 7 Checklist",
     category: "MouSaSAT Showcase",
-    image: d322.url,
+    image: "/media/62943c15-51d6-42fd-8a3e-1a55344b88d1/design-322.webp",
   },
   {
     id: "design-323",
     title: "MouSaSAT — Practice at Real Length",
     category: "MouSaSAT Showcase",
-    image: d323.url,
+    image: "/media/335d3e24-2433-43d4-9aa2-2ab13e4feee4/design-323.webp",
   },
   {
     id: "design-324",
     title: "MouSaSAT — No Luck. Real SAT.",
     category: "MouSaSAT Showcase",
-    image: d324.url,
+    image: "/media/b53dbcc3-eafb-43e0-b64a-e754f05c36cc/design-324.webp",
   },
   {
     id: "design-325",
     title: "MouSaSAT — SAT Practice Answer Sheet",
     category: "MouSaSAT Showcase",
-    image: d325.url,
+    image: "/media/4c8ceeb9-1452-42ef-9a82-03f85db00151/design-325.webp",
   },
   {
     id: "design-326",
     title: "MouSaSAT — SAT Prep To-Do List",
     category: "MouSaSAT Showcase",
-    image: d326.url,
+    image: "/media/7d22315d-880c-4261-9e3a-9840f948ac2d/design-326.webp",
   },
   {
     id: "design-327",
     title: "MouSaSAT — Test Day Countdown",
     category: "MouSaSAT Showcase",
-    image: d327.url,
+    image: "/media/1aa4d24e-dc5e-4059-a384-5b96df0941f3/design-327.webp",
   },
   {
     id: "design-328",
     title: "MouSaSAT — Your Score Is Loading",
     category: "MouSaSAT Showcase",
-    image: d328.url,
+    image: "/media/d2d8ecc4-d5a0-40cc-9ccb-b03dde50ee4c/design-328.webp",
   },
   {
     id: "design-329",
     title: "MouSaSAT — Target Score Receipt",
     category: "MouSaSAT Showcase",
-    image: d329.url,
+    image: "/media/dae0456e-3b3a-4f8c-aa88-1fe706f63b3f/design-329.webp",
   },
   {
     id: "design-330",
     title: "MouSaSAT — Your Seat to 1500+",
     category: "MouSaSAT Showcase",
-    image: d330.url,
+    image: "/media/00af4cc8-ec17-4ede-bc58-431a6dcd01fe/design-330.webp",
   },
   {
     id: "design-331",
     title: "SiderEdu — Everything in One Place",
     category: "SiderEdu",
-    image: d331.url,
+    image: "/media/be6053e8-9469-412c-8abe-fddb968fa423/design-331.webp",
   },
   {
     id: "design-332",
     title: "SiderEdu — What Are You Waiting For?",
     category: "SiderEdu",
-    image: d332.url,
+    image: "/media/3683e815-6dd1-4b23-87d9-885c7b29b07a/design-332.webp",
   },
   {
     id: "design-333",
     title: "MouSaSAT — Accurate SAT Scoring",
     category: "MouSaSAT Showcase",
-    image: d333.url,
+    image: "/media/25206b68-7285-483b-803a-0e4547a048ed/design-333.webp",
   },
   {
     id: "design-334",
     title: "MouSaSAT — Real SAT Practice Story",
     category: "MouSaSAT Showcase",
-    image: d334.url,
+    image: "/media/610f6124-3b97-4e31-8939-8d682a9cd84c/design-334.webp",
   },
   {
     id: "design-335",
     title: "MouSaSAT — Trial 10 Is Live Story",
     category: "MouSaSAT Showcase",
-    image: d335.url,
+    image: "/media/eb7437b0-bbe2-44e5-a61a-e66a4008d2a1/design-335.webp",
   },
   {
     id: "design-336",
     title: "MouSaSAT — Limited Seats Story",
     category: "MouSaSAT Showcase",
-    image: d336.url,
+    image: "/media/282be42c-0b7c-4ff4-8a9a-56f894ffb941/design-336.webp",
   },
   {
     id: "design-337",
     title: "MouSaSAT — Real SAT Score Story",
     category: "MouSaSAT Showcase",
-    image: d337.url,
+    image: "/media/651a43b7-a181-4577-9aeb-9aac9f1cbb10/design-337.webp",
   },
   {
     id: "design-338",
     title: "MouSaSAT — Question Bank Story",
     category: "MouSaSAT Showcase",
-    image: d338.url,
+    image: "/media/74bb6938-cf02-4f25-8aa1-acf0fc2aa487/design-338.webp",
   },
   {
     id: "design-339",
     title: "MouSaSAT — Real SAT Exams Clipboard",
     category: "MouSaSAT Showcase",
-    image: d339.url,
+    image: "/media/17aa02a8-0c17-44db-9da7-d73d82cb5aa1/design-339.webp",
   },
   {
     id: "design-340",
     title: "SiderEdu — Teach Without Limits",
     category: "SiderEdu",
-    image: d340.url,
+    image: "/media/da419b4a-9cee-4ca9-8b66-5268f83aa3da/design-340.webp",
   },
   {
     id: "design-341",
     title: "SiderEdu — 01: Lost in Your Studies?",
     category: "SiderEdu",
-    image: d341.url,
+    image: "/media/336e0341-277e-4304-a954-1d48fcf9accd/design-341.webp",
   },
   {
     id: "design-342",
     title: "SiderEdu — 02: Tired of Searching?",
     category: "SiderEdu",
-    image: d342.url,
+    image: "/media/bc31b154-6c76-4089-9a26-967e45fdc460/design-342.webp",
   },
   {
     id: "design-343",
     title: "SiderEdu — 03: Falling Behind?",
     category: "SiderEdu",
-    image: d343.url,
+    image: "/media/b872cf3f-7fd9-4deb-8d88-7a5a1ae8ebb4/design-343.webp",
   },
   {
     id: "design-344",
     title: "SiderEdu — 04: Everything in One Place",
     category: "SiderEdu",
-    image: d344.url,
+    image: "/media/25ba4e36-354c-4fb9-bd8d-6e033e850eca/design-344.webp",
   },
   {
     id: "design-345",
     title: "SiderEdu — 05: Start in Three Steps",
     category: "SiderEdu",
-    image: d345.url,
+    image: "/media/6a6fa856-7c09-4362-b047-94d115a0f5cc/design-345.webp",
   },
   {
     id: "design-346",
     title: "SiderEdu — 06: Present Perfect Question",
     category: "SiderEdu",
-    image: d346.url,
+    image: "/media/bc40d946-5c15-4ab6-a57f-f27f4b41ec9d/design-346.webp",
   },
   {
     id: "design-347",
     title: "SiderEdu — 07: Present Perfect Answer",
     category: "SiderEdu",
-    image: d347.url,
+    image: "/media/627752f0-6d19-4936-9c77-05f60dc1fb4a/design-347.webp",
   },
   {
     id: "design-348",
     title: "SiderEdu — 08: There, Their or They’re?",
     category: "SiderEdu",
-    image: d348.url,
+    image: "/media/66875029-6f81-4eba-960d-735f98671807/design-348.webp",
   },
   {
     id: "design-349",
     title: "SiderEdu — 09: They’re — The Answer",
     category: "SiderEdu",
-    image: d349.url,
+    image: "/media/fbcd5796-5d9e-49c6-a041-5a728da63d84/design-349.webp",
   },
   {
     id: "design-350",
     title: "SiderEdu — 10: Much or Many?",
     category: "SiderEdu",
-    image: d350.url,
+    image: "/media/01f6af1d-9d19-4f2a-9940-aabc17dc050a/design-350.webp",
   },
   {
     id: "design-351",
     title: "SiderEdu — 11: Many — The Answer",
     category: "SiderEdu",
-    image: d351.url,
+    image: "/media/43da8f1a-f7ed-43c5-96b3-30802e28577f/design-351.webp",
   },
   {
     id: "design-352",
     title: "SiderEdu — 12: 25-Minute Study Sessions",
     category: "SiderEdu",
-    image: d352.url,
+    image: "/media/d57ec9ab-402b-4566-86c8-9c7685d7e9bc/design-352.webp",
   },
   {
     id: "design-353",
     title: "SiderEdu — 13: Put Your Phone Away",
     category: "SiderEdu",
-    image: d353.url,
+    image: "/media/e3770aa4-4e6d-4657-985c-9adbb8ebb664/design-353.webp",
   },
   {
     id: "design-354",
     title: "SiderEdu — 14: Explain It Out Loud",
     category: "SiderEdu",
-    image: d354.url,
+    image: "/media/a02ad14f-48b8-47ba-9d5f-9b8e87567ec9/design-354.webp",
   },
   {
     id: "design-355",
     title: "SiderEdu — 15: The Hardest Subject First",
     category: "SiderEdu",
-    image: d355.url,
+    image: "/media/342289ac-45fe-4826-8252-9e3bec2a95a9/design-355.webp",
   },
   {
     id: "design-356",
     title: "SiderEdu — 16: Seven Days, Not One Night",
     category: "SiderEdu",
-    image: d356.url,
+    image: "/media/3aa15459-e533-4624-b6f7-caa1670f17e0/design-356.webp",
   },
   {
     id: "design-357",
     title: "SiderEdu — 17: 685 Students",
     category: "SiderEdu",
-    image: d357.url,
+    image: "/media/570ba331-e396-4972-aabb-eb9e68cb423b/design-357.webp",
   },
   {
     id: "design-358",
     title: "SiderEdu — 18: 47 Courses",
     category: "SiderEdu",
-    image: d358.url,
+    image: "/media/1024d7ad-e57e-447e-8069-84e84685f7f1/design-358.webp",
   },
   {
     id: "design-359",
     title: "SiderEdu — 19: 24/7 AI Assistant",
     category: "SiderEdu",
-    image: d359.url,
+    image: "/media/43031d1e-ca1c-4709-9b0a-5618aad1bfcf/design-359.webp",
   },
   {
     id: "design-360",
     title: "SiderEdu — 20: Parent Progress Check",
     category: "SiderEdu",
-    image: d360.url,
+    image: "/media/96356801-04e6-4b74-be9a-9ca963e95454/design-360.webp",
   },
   {
     id: "design-361",
     title: "SiderEdu — 21: Results in Your Account",
     category: "SiderEdu",
-    image: d361.url,
+    image: "/media/a7863171-f244-4f0b-87be-2beea84409aa/design-361.webp",
   },
   {
     id: "design-362",
     title: "SiderEdu — 22: For Teachers",
     category: "SiderEdu",
-    image: d362.url,
+    image: "/media/fbc897a2-2a31-412c-a614-0a9734775b56/design-362.webp",
   },
   {
     id: "design-363",
     title: "SiderEdu — 23: Your Courses, Students and Classes",
     category: "SiderEdu",
-    image: d363.url,
+    image: "/media/3a8f79f9-fb42-4cba-a043-ec86892ccbcb/design-363.webp",
   },
   {
     id: "design-364",
     title: "SiderEdu — 24: Live Classes",
     category: "SiderEdu",
-    image: d364.url,
+    image: "/media/4c4f3821-c8db-45ee-9cc6-efcc6205fa69/design-364.webp",
   },
   {
     id: "design-365",
     title: "SiderEdu — 25: Timed Exams",
     category: "SiderEdu",
-    image: d365.url,
+    image: "/media/84bc9773-8835-4920-8b95-00b8e7c10076/design-365.webp",
   },
   {
     id: "design-366",
     title: "SiderEdu — 26: Where Did You Study?",
     category: "SiderEdu",
-    image: d366.url,
+    image: "/media/d5608e17-0c4d-4cb3-b633-d00080f10cad/design-366.webp",
   },
   {
     id: "design-367",
     title: "SiderEdu — 27: Instant Exam Results",
     category: "SiderEdu",
-    image: d367.url,
+    image: "/media/a09a735c-2dbf-4d43-b3e9-0a91dc63fbe3/design-367.webp",
   },
   {
     id: "design-368",
     title: "SiderEdu — 28: Did You Study Today?",
     category: "SiderEdu",
-    image: d368.url,
+    image: "/media/aa753af5-c0dd-4676-9578-da155dae5b7f/design-368.webp",
   },
   {
     id: "design-369",
     title: "SiderEdu — 29: Your Hardest Subject",
     category: "SiderEdu",
-    image: d369.url,
+    image: "/media/2967407e-cd7d-42e7-bc87-28ccd2ff99ac/design-369.webp",
   },
   {
     id: "design-370",
     title: "SiderEdu — 30: Ready to Start?",
     category: "SiderEdu",
-    image: d370.url,
+    image: "/media/d8cb2efd-8311-4ad2-9948-6a84a2d696eb/design-370.webp",
   },
   {
     id: "design-371",
     title: "SiderEdu — Payment Step by Step",
     category: "SiderEdu",
-    image: d371.url,
+    image: "/media/b2c9f4c2-1adc-4136-90d9-8e82a9118e72/design-371.webp",
   },
   {
     id: "design-372",
     title: "SiderEdu — Homework in One Place",
     category: "SiderEdu",
-    image: d372.url,
+    image: "/media/56818cf7-f93e-4819-a5b3-788b86a19d6d/design-372.webp",
   },
   {
     id: "design-373",
     title: "SiderEdu — Find Your Course",
     category: "SiderEdu",
-    image: d373.url,
+    image: "/media/9d0c12bf-01a2-4d70-a717-e6489b5bd37f/design-373.webp",
   },
   {
     id: "design-374",
     title: "SiderEdu — Lesson by Lesson",
     category: "SiderEdu",
-    image: d374.url,
+    image: "/media/0ba7cf89-ec15-4e62-98e6-f2988fb17894/design-374.webp",
   },
   {
     id: "design-375",
     title: "SiderEdu — Lesson Notes and Questions",
     category: "SiderEdu",
-    image: d375.url,
+    image: "/media/b60ac490-0693-4893-aa95-dfaf113b6884/design-375.webp",
   },
   {
     id: "design-376",
     title: "SiderEdu — Lesson Code or Course Code?",
     category: "SiderEdu",
-    image: d376.url,
+    image: "/media/a73e3a2e-2049-4175-ab6f-79427cf17fe2/design-376.webp",
   },
   {
     id: "design-377",
     title: "SiderEdu — Need Help?",
     category: "SiderEdu",
-    image: d377.url,
+    image: "/media/e6e2a601-709d-4ad0-8406-4a7b8bf9d10e/design-377.webp",
   },
   {
     id: "design-378",
     title: "SiderEdu — Before and After",
     category: "SiderEdu",
-    image: d378.url,
+    image: "/media/8421ec38-85fc-433f-8e6d-0c3d72e1463f/design-378.webp",
   },
   {
     id: "design-379",
     title: "SiderEdu — Study Without Getting Lost",
     category: "SiderEdu",
-    image: d379.url,
+    image: "/media/1b4bedb0-5960-4a0b-aba7-383f307632dc/design-379.webp",
   },
   {
     id: "design-380",
     title: "SiderEdu — Before the Exam",
     category: "SiderEdu",
-    image: d380.url,
+    image: "/media/1633042a-9976-41e6-9b86-db67c8729dd7/design-380.webp",
   },
   {
     id: "design-381",
     title: "SiderEdu — Start Today, Not Tomorrow",
     category: "SiderEdu",
-    image: d381.url,
+    image: "/media/21b3938a-ddf9-476f-9c09-2f2ddaeee291/design-381.webp",
   },
   {
     id: "design-382",
     title: "SiderEdu — Automatically Graded",
     category: "SiderEdu",
-    image: d382.url,
+    image: "/media/117a52e5-81e6-4d11-8886-28e734c5e845/design-382.webp",
   },
   {
     id: "design-383",
     title: "SiderEdu — Got a Code from Your Teacher?",
     category: "SiderEdu",
-    image: d383.url,
+    image: "/media/505e1543-3aba-4db5-ae5a-038f54131ded/design-383.webp",
   },
   {
     id: "design-384",
     title: "MouSaSAT — Your Week to November 7",
     category: "MouSaSAT Showcase",
-    image: d384.url,
+    image: "/media/fb5c32bc-7be4-4792-9242-c743c5179513/design-384.webp",
   },
   {
     id: "design-385",
     title: "MouSaSAT — The 1500+ Student Trading Card",
     category: "MouSaSAT Showcase",
-    image: d385.url,
+    image: "/media/bbfd8086-fdba-4958-9723-2ac798b1d68b/design-385.webp",
   },
   {
     id: "design-386",
     title: "MouSaSAT — Which Student Are You?",
     category: "MouSaSAT Showcase",
-    image: d386.url,
+    image: "/media/add3009b-325e-4323-974e-a32c15cda748/design-386.webp",
   },
   {
     id: "design-387",
     title: "MouSaSAT — Assembly Instructions II",
     category: "MouSaSAT Showcase",
-    image: d387.url,
+    image: "/media/087f9d3d-120f-439c-9049-c7f225c843d6/design-387.webp",
   },
   {
     id: "design-388",
     title: "MouSaSAT — Practice vs. Guessing: Final Score",
     category: "MouSaSAT Showcase",
-    image: d388.url,
+    image: "/media/842885fd-6ba6-4ba0-a349-81a4c20cda0a/design-388.webp",
   },
   {
     id: "design-389",
     title: "MouSaSAT — Greetings from Test Day",
     category: "MouSaSAT Showcase",
-    image: d389.url,
+    image: "/media/4c107565-f6b0-4a9f-994b-1cecaaa4b267/design-389.webp",
   },
   {
     id: "design-390",
     title: "MouSaSAT — SAT Room House Rules",
     category: "MouSaSAT Showcase",
-    image: d390.url,
+    image: "/media/eedb05c4-54d6-4787-9e6d-10cc3090a59a/design-390.webp",
   },
   {
     id: "design-391",
     title: "MouSaSAT — The 1500+ Study Playlist",
     category: "MouSaSAT Showcase",
-    image: d391.url,
+    image: "/media/64004975-52c8-43cf-9b59-c29a2f110d9d/design-391.webp",
   },
   {
     id: "design-392",
     title: "MouSaSAT — Taking the November SAT?",
     category: "MouSaSAT Showcase",
-    image: d392.url,
+    image: "/media/bf10d12a-21c1-446b-bb05-437f04dd4468/design-392.webp",
   },
   {
     id: "design-393",
     title: "MouSaSAT — The November Plan Is Ready",
     category: "MouSaSAT Showcase",
-    image: d393.url,
+    image: "/media/0e2b472a-484b-4790-a684-1908b6cba01b/design-393.webp",
   },
   {
     id: "design-394",
     title: "MouSaSAT — Comment November Plan",
     category: "MouSaSAT Showcase",
-    image: d394.url,
+    image: "/media/f2b8b424-30d8-4cf5-8279-3c63df94e95b/design-394.webp",
   },
   {
     id: "design-395",
     title: "SiderEdu — Ask the Assistant Anytime",
     category: "SiderEdu",
-    image: d395.url,
+    image: "/media/ee793731-df86-4a79-9db4-a5d89699aa18/design-395.webp",
   },
   {
     id: "design-396",
     title: "SiderEdu — Got a Code? Activate It",
     category: "SiderEdu",
-    image: d396.url,
+    image: "/media/cbdd3045-e6ee-4de9-82c8-b5f4ae9a5171/design-396.webp",
   },
   {
     id: "design-397",
     title: "SiderEdu — Pay and Track Your Payment",
     category: "SiderEdu",
-    image: d397.url,
+    image: "/media/c44ab53e-fc8b-47b8-b2c9-b15bf80b4243/design-397.webp",
   },
   {
     id: "design-398",
     title: "SiderEdu — Find Your Course Easily",
     category: "SiderEdu",
-    image: d398.url,
+    image: "/media/7c0148f4-3630-4787-828f-8655f4be8e48/design-398.webp",
   },
   {
     id: "design-399",
     title: "SiderEdu — Parents Follow Along",
     category: "SiderEdu",
-    image: d399.url,
+    image: "/media/f997a4cf-f3a4-49d1-9bf0-2111da2f160a/design-399.webp",
   },
   {
     id: "design-400",
     title: "SiderEdu — Your Certificate After the Course",
     category: "SiderEdu",
-    image: d400.url,
+    image: "/media/58441879-8610-4cde-b587-9f7c17a898e2/design-400.webp",
   },
   {
     id: "design-401",
     title: "SiderEdu — Live Classes Right There",
     category: "SiderEdu",
-    image: d401.url,
+    image: "/media/11ef2134-9aae-4694-8a1e-994ea6bc2c34/design-401.webp",
   },
   {
     id: "design-402",
     title: "SiderEdu — Sign In with Email or Google",
     category: "SiderEdu",
-    image: d402.url,
+    image: "/media/5cfaa22f-37a0-4106-a303-b4f30238a29a/design-402.webp",
   },
   {
     id: "design-403",
     title: "SiderEdu — Install It on Your Phone",
     category: "SiderEdu",
-    image: d403.url,
+    image: "/media/20a98696-00dc-49b5-bf49-ddfe42244cf1/design-403.webp",
   },
   {
     id: "design-404",
     title: "SiderEdu — A New Article Every Thursday",
     category: "SiderEdu",
-    image: d404.url,
+    image: "/media/41d4f84b-2288-487c-8f42-b56823a8c14c/design-404.webp",
   },
   {
     id: "design-405",
     title: "SiderEdu — Timed Practice Exams",
     category: "SiderEdu",
-    image: d405.url,
+    image: "/media/e8af16ad-f4f4-482a-8ef1-e4e1958773c8/design-405.webp",
   },
   {
     id: "design-406",
     title: "SiderEdu — SiderEdu in Numbers",
     category: "SiderEdu",
-    image: d406.url,
+    image: "/media/0641dd12-4729-41fe-a067-92967aeeeb2f/design-406.webp",
   },
   {
     id: "design-407",
     title: "SiderEdu — The Spec Sheet",
     category: "SiderEdu",
-    image: d407.url,
+    image: "/media/6aeedae9-c2de-46a5-a38d-e9d28c1811d1/design-407.webp",
   },
   {
     id: "design-408",
     title: "SiderEdu — Wanted: Early Studier",
     category: "SiderEdu",
-    image: d408.url,
+    image: "/media/cab244b2-dcd1-42bd-95e0-e264f1971d99/design-408.webp",
   },
   {
     id: "design-409",
     title: "SiderEdu — Today's Classes",
     category: "SiderEdu",
-    image: d409.url,
+    image: "/media/6f73d566-0640-4795-afdb-89b1a95ee0f8/design-409.webp",
   },
   {
     id: "design-410",
     title: "MouSaSAT — The Digital SAT Quarterly",
     category: "MouSaSAT Showcase",
-    image: d410.url,
+    image: "/media/3e354ac9-f13e-4e1a-b1bf-959875ea189b/design-410.webp",
   },
   {
     id: "design-411",
     title: "MouSaSAT — Anatomy of a 1500+ Score",
     category: "MouSaSAT Showcase",
-    image: d411.url,
+    image: "/media/c0f4450d-707f-4293-960b-abc47b550e07/design-411.webp",
   },
   {
     id: "design-412",
     title: "MouSaSAT — The Real SAT: Movie Poster",
     category: "MouSaSAT Showcase",
-    image: d412.url,
+    image: "/media/a2a24cc3-0477-481f-b15f-e4369ba55f71/design-412.webp",
   },
   {
     id: "design-413",
     title: "MouSaSAT — Practice Facts",
     category: "MouSaSAT Showcase",
-    image: d413.url,
+    image: "/media/4b98a0bc-9ef1-42ae-85a5-8173a9b8f97c/design-413.webp",
   },
   {
     id: "design-414",
     title: "MouSaSAT — Line 1500: Your Target Score",
     category: "MouSaSAT Showcase",
-    image: d414.url,
+    image: "/media/ad05f575-38c0-4884-a31c-92e966ec82ee/design-414.webp",
   },
   {
     id: "design-415",
     title: "MouSaSAT — November 2026 Practice Calendar",
     category: "MouSaSAT Showcase",
-    image: d415.url,
+    image: "/media/d7316dff-883c-4d5b-96f0-dfe2284f10ca/design-415.webp",
   },
   {
     id: "design-416",
     title: "Google AI Plus — Blue Package Poster",
     category: "Creative Posters",
-    image: d416.url,
+    image: "/media/cb1c1f4b-01cb-437b-888c-bb9287b3ac69/design-416.webp",
   },
   {
     id: "design-417",
     title: "Google AI Plus — All in One Subscription",
     category: "Creative Posters",
-    image: d417.url,
+    image: "/media/41b1d0bc-8277-4be7-9377-237d021e30f4/design-417.webp",
   },
   {
     id: "design-418",
     title: "Google AI Plus — Work Faster",
     category: "Creative Posters",
-    image: d418.url,
+    image: "/media/44836188-dff0-4bbb-947f-1d44f3bc96f2/design-418.webp",
   },
   {
     id: "design-419",
     title: "MouSaSAT — Open 24/7: Neon Sign",
     category: "MouSaSAT Showcase",
-    image: d419.url,
+    image: "/media/53a41b8b-4826-4410-a25e-fab6bfcc0363/design-419.webp",
   },
   {
     id: "design-420",
     title: "MouSaSAT — Exit 1500: Highway Sign",
     category: "MouSaSAT Showcase",
-    image: d420.url,
+    image: "/media/4382c8e9-15c8-49c3-ada1-9473b2319e9c/design-420.webp",
   },
   {
     id: "design-421",
     title: "MouSaSAT — Wear the Score",
     category: "MouSaSAT Showcase",
-    image: d421.url,
+    image: "/media/2d51c11a-ea9b-41bd-bf11-d3da0c742cb1/design-421.webp",
   },
   {
     id: "design-422",
     title: "MouSaSAT — Mission 1500+",
     category: "MouSaSAT Showcase",
-    image: d422.url,
+    image: "/media/942ae7a4-1c6d-4df2-a86d-be7c152dd3f2/design-422.webp",
   },
   {
     id: "design-423",
     title: "MouSaSAT — Your Practice, Wrapped",
     category: "MouSaSAT Showcase",
-    image: d423.url,
+    image: "/media/2a532b6e-a6a8-425b-8986-cc383b5e0a09/design-423.webp",
   },
   {
     id: "design-424",
     title: "MouSaSAT — The 1500+ Album",
     category: "MouSaSAT Showcase",
-    image: d424.url,
+    image: "/media/493cf080-d7ae-414a-bc8b-b73b66dcbb88/design-424.webp",
   },
   {
     id: "design-425",
     title: "MouSaSAT — Guessing Is a Bad Plan",
     category: "MouSaSAT Showcase",
-    image: d425.url,
+    image: "/media/987452b9-9d0b-450e-bc6c-af9af1972ac2/design-425.webp",
   },
   {
     id: "design-426",
     title: "MouSaSAT — 1500+ Practice Index",
     category: "MouSaSAT Showcase",
-    image: d426.url,
+    image: "/media/dda4a055-f80a-4182-8ed3-3403e48456e7/design-426.webp",
   },
   {
     id: "design-427",
     title: "MouSaSAT — Arcade High Scores",
     category: "MouSaSAT Showcase",
-    image: d427.url,
+    image: "/media/f20b1520-6593-4b9f-8863-0dcbf0f7ab9a/design-427.webp",
   },
   {
     id: "design-428",
     title: "MouSaSAT — Stick It on Your Brain",
     category: "MouSaSAT Showcase",
-    image: d428.url,
+    image: "/media/17ed96bc-f28b-424c-8c51-69be49e1c6f4/design-428.webp",
   },
   {
     id: "design-429",
     title: "MouSaSAT — The 1500+ Tour",
     category: "MouSaSAT Showcase",
-    image: d429.url,
+    image: "/media/8aea036f-8d34-4d6e-bc22-5688e50b44e9/design-429.webp",
   },
   {
     id: "design-430",
     title: "MouSaSAT — The Practice Menu",
     category: "MouSaSAT Showcase",
-    image: d430.url,
+    image: "/media/85767d0d-cb9b-480e-b4d7-454175f40b23/design-430.webp",
   },
   {
     id: "design-431",
     title: "MouSaSAT — Your 1500 Player Card",
     category: "MouSaSAT Showcase",
-    image: d431.url,
+    image: "/media/4ddb6968-a90e-4c54-a46e-6f3523b849c6/design-431.webp",
   },
   {
     id: "design-432",
     title: "MouSaSAT — Test Day Notifications",
     category: "MouSaSAT Showcase",
-    image: d432.url,
+    image: "/media/052820aa-e2be-4fcb-b7a5-02e905f3a46a/design-432.webp",
   },
   {
     id: "design-433",
     title: "MouSaSAT — Practice Terminal",
     category: "MouSaSAT Showcase",
-    image: d433.url,
+    image: "/media/91a856a4-154a-41f2-add0-35edcc771da8/design-433.webp",
   },
   {
     id: "design-434",
     title: "MouSaSAT — The Daily Practice",
     category: "MouSaSAT Showcase",
-    image: d434.url,
+    image: "/media/7bc88e3a-64aa-4d2c-9b6d-43a6b6e49fab/design-434.webp",
   },
   {
     id: "design-435",
     title: "MouSaSAT — No Guessing, Real Papers",
     category: "MouSaSAT Showcase",
-    image: d435.url,
+    image: "/media/e3d3102a-7a67-42b4-8df6-a60d309bff18/design-435.webp",
   },
   {
     id: "design-436",
     title: "MouSaSAT — Greetings From 1500+",
     category: "MouSaSAT Showcase",
-    image: d436.url,
+    image: "/media/3ee19e20-ad33-4006-a5e9-1825207dd25e/design-436.webp",
   },
   {
     id: "design-437",
     title: "MouSaSAT — Boarding Pass to 1500+",
     category: "MouSaSAT Showcase",
-    image: d437.url,
+    image: "/media/60459b00-8d22-484c-842a-bd95928c05c8/design-437.webp",
   },
   {
     id: "design-438",
     title: "MouSaSAT — Practice Receipt",
     category: "MouSaSAT Showcase",
-    image: d438.url,
+    image: "/media/c084446d-fbc4-45be-b729-6e5b2ddf619e/design-438.webp",
   },
   {
     id: "design-439",
     title: "MouSaSAT — Every Mistake, Logged",
     category: "MouSaSAT Showcase",
-    image: d439.url,
+    image: "/media/077c3b20-202c-4ef4-a940-62fbf80bc654/design-439.webp",
   },
   {
     id: "design-440",
     title: "MouSaSAT — SAT Study Group",
     category: "MouSaSAT Showcase",
-    image: d440.url,
+    image: "/media/1ec353da-37f0-4700-87eb-226bec12fb16/design-440.webp",
   },
   {
     id: "design-441",
     title: "MouSaSAT — Final Round Scoreboard",
     category: "MouSaSAT Showcase",
-    image: d441.url,
+    image: "/media/656f160c-492d-478d-b130-b75bac4dddfd/design-441.webp",
   },
   {
     id: "design-442",
     title: "MouSaSAT — November Report Card",
     category: "MouSaSAT Showcase",
-    image: d442.url,
+    image: "/media/05d5444d-6712-44c7-a67b-d7caccd6cb1e/design-442.webp",
   },
   {
     id: "design-443",
     title: "Google AI Plus — 2x Usage: Orange Concept",
     category: "Creative Posters",
-    image: d443.url,
+    image: "/media/40b22913-dc37-4076-99c7-f8cd1b6e7b25/design-443.webp",
   },
   {
     id: "design-444",
     title: "Google AI Plus — 400GB: Sky Concept",
     category: "Creative Posters",
-    image: d444.url,
+    image: "/media/f716dee1-4808-4a36-b9ee-b03c737b2ec3/design-444.webp",
   },
   {
     id: "design-445",
     title: "Google AI Plus — 200 Flow Credits: Yellow Concept",
     category: "Creative Posters",
-    image: d445.url,
+    image: "/media/4ce5b684-fa3b-44cb-af85-dd2d70698813/design-445.webp",
   },
   {
     id: "design-446",
     title: "MouSaSAT — Share & Earn: Get Your Code — Night",
     category: "MouSaSAT Showcase",
-    image: d446.url,
+    image: "/media/284f543c-b205-49b5-99be-1233c6198e49/design-446.webp",
   },
   {
     id: "design-447",
     title: "MouSaSAT — Share & Earn: Get Your Code — Paper",
     category: "MouSaSAT Showcase",
-    image: d447.url,
+    image: "/media/a826fa27-5fa1-4574-8138-2c20b81f7c96/design-447.webp",
   },
   {
     id: "design-448",
     title: "MouSaSAT — Share & Earn: Story — Paper",
     category: "MouSaSAT Showcase",
-    image: d448.url,
+    image: "/media/7c9cdacc-94a2-497a-9ea9-511f7a0f5cd8/design-448.webp",
   },
   {
     id: "design-449",
     title: "MouSaSAT — Share & Earn: Story — Night",
     category: "MouSaSAT Showcase",
-    image: d449.url,
+    image: "/media/98fb226e-8c70-40e6-8688-2562dea07a7d/design-449.webp",
   },
   {
     id: "design-450",
     title: "MouSaSAT — Send the Code. Get Paid. — Blue",
     category: "MouSaSAT Showcase",
-    image: d450.url,
+    image: "/media/653b142c-7aae-4040-8c10-39caac29042b/design-450.webp",
   },
   {
     id: "design-451",
     title: "MouSaSAT — Marketing Team Logo",
     category: "Branding",
-    image: d451.url,
+    image: "/media/6488afb1-de9f-4027-9a83-9cd5234ab95e/design-451.webp",
   },
   {
     id: "design-452",
     title: "MouSaSAT — Share & Earn: 01 — Share, Save, Earn",
     category: "MouSaSAT Showcase",
-    image: d452.url,
+    image: "/media/de9d523f-8660-40c4-bb91-c2c005bdfbaf/design-452.webp",
   },
   {
     id: "design-453",
     title: "MouSaSAT — Share & Earn: 02 — Twenty for Them, Twenty for You",
     category: "MouSaSAT Showcase",
-    image: d453.url,
+    image: "/media/d80847a0-d063-48a5-a140-715da4104c98/design-453.webp",
   },
   {
     id: "design-454",
     title: "MouSaSAT — Share & Earn: 03 — Your Code, Your Side Hustle",
     category: "MouSaSAT Showcase",
-    image: d454.url,
+    image: "/media/4706f5f6-9f63-40f9-a9d4-37092a833f35/design-454.webp",
   },
   {
     id: "design-455",
     title: "MouSaSAT — Share & Earn: Get Your Code — Story",
     category: "MouSaSAT Showcase",
-    image: d455.url,
+    image: "/media/330348a1-bead-4b2d-b6d8-2d3f274ff6c2/design-455.webp",
   },
   {
     id: "design-456",
     title: "MouSaSAT — Check Your Work — Story",
     category: "MouSaSAT Showcase",
-    image: d456.url,
+    image: "/media/7da6bc12-9bd8-4e7e-8e9a-981fde5d8874/design-456.webp",
   },
   {
     id: "design-457",
     title: "MouSaSAT — Mock Bluebook-Style — Story",
     category: "MouSaSAT Showcase",
-    image: d457.url,
+    image: "/media/e940aa37-2858-4d77-b7af-1e06c82e5676/design-457.webp",
   },
   {
     id: "design-458",
     title: "MouSaSAT — Teacher Code: Pick Your Look — Story",
     category: "MouSaSAT Showcase",
-    image: d458.url,
+    image: "/media/d2417b77-fada-4999-a2e1-e2f440a132ce/design-458.webp",
   },
   {
     id: "design-459",
     title: "MouSaSAT — October 2026: All 3 Forms",
     category: "MouSaSAT Showcase",
-    image: d459.url,
+    image: "/media/74124b4f-ac7e-4f86-8c75-d2aca1a2b4c0/design-459.webp",
   },
   {
     id: "design-460",
     title: "How to Get 1300+ on the SAT — Cover",
     category: "Creative Posters",
-    image: d460.url,
+    image: "/media/3e2136da-aeb5-423d-90db-c2da5f6140e0/design-460.webp",
   },
   {
     id: "design-461",
     title: "How to Get 1300+ on the SAT — Thumbnail",
     category: "Creative Posters",
-    image: d461.url,
+    image: "/media/b8ed8751-c1f1-4d6f-b835-b280a28170ce/design-461.webp",
   },
   {
     id: "design-462",
     title: "How to Write a Perfect Essay — Cover",
     category: "Creative Posters",
-    image: d462.url,
+    image: "/media/07e83d40-b60d-42cb-8e36-5afd67bcef76/design-462.webp",
   },
   {
     id: "design-463",
     title: "How to Write a Perfect Essay — Thumbnail",
     category: "Creative Posters",
-    image: d463.url,
+    image: "/media/90c3f675-cd9a-4a7a-a155-30cee7eb22e6/design-463.webp",
   },
   {
     id: "design-464",
     title: "MouSaSAT — Give Your Prep a Plan",
     category: "MouSaSAT Showcase",
-    image: d464.url,
+    image: "/media/6a309093-2ee2-497c-aa39-22edb495836f/design-464.webp",
   },
   {
     id: "design-465",
     title: "MouSaSAT — Check. Review. Continue.",
     category: "MouSaSAT Showcase",
-    image: d465.url,
+    image: "/media/58e63a7d-6cbb-40bd-9242-132a58e50517/design-465.webp",
   },
   {
     id: "design-466",
     title: "MouSaSAT — Your Test. Your Look.",
     category: "MouSaSAT Showcase",
-    image: d466.url,
+    image: "/media/4ba0425c-23a5-4707-8cda-9a8198ed8cda/design-466.webp",
   },
   {
     id: "design-467",
     title: "MouSaSAT — Read It. Get It. Use It.",
     category: "MouSaSAT Showcase",
-    image: d467.url,
+    image: "/media/e20be3ea-3305-437c-bb52-b8422313e9e4/design-467.webp",
   },
   {
     id: "design-468",
     title: "MouSaSAT — Your Prep. Connected.",
     category: "MouSaSAT Showcase",
-    image: d468.url,
+    image: "/media/d75a5e5e-baca-4a75-b502-3841cdadb8a8/design-468.webp",
   },
   {
     id: "design-469",
     title: "Synexis Aerospace — Team Sweatshirt · Moonasser 01",
     category: "Apparel & Merch",
-    image: d469.url,
+    image: "/media/0134686c-bec0-4b60-9908-64ba7b2f7c2c/design-469.webp",
     note: "Designed by me — front & back artwork for the Synexis Aerospace team.",
   },
   {
     id: "design-470",
     title: "Synexis Aerospace — Team Sweatshirt · Eng. Ahmed El-Monayer 02",
     category: "Apparel & Merch",
-    image: d470.url,
+    image: "/media/478d5ac4-e7d4-4dd0-83e7-e217ad02820e/design-470.webp",
     note: "Designed by me — front & back artwork for the Synexis Aerospace team.",
   },
   {
     id: "design-471",
     title: "Synexis Aerospace — Team Sweatshirt · Mohammed Sayyadn 03",
     category: "Apparel & Merch",
-    image: d471.url,
+    image: "/media/7c733976-9b74-41f4-b133-503cce7c40db/design-471.webp",
     note: "Designed by me — front & back artwork for the Synexis Aerospace team.",
   },
   {
     id: "design-472",
     title: "Synexis Aerospace — Team Sweatshirt · Ahmed Ibrahim 04",
     category: "Apparel & Merch",
-    image: d472.url,
+    image: "/media/3ac9f6d3-6e89-42bb-9811-85b25fcccbdb/design-472.webp",
     note: "Designed by me — front & back artwork for the Synexis Aerospace team.",
   },
   {
     id: "design-473",
     title: "Synexis — Explore Landing Sites Cover",
     category: "Branding",
-    image: d473.url,
+    image: "/media/2b05ad4f-c094-4e6d-98fc-7496b20d30cb/design-473.webp",
   },
   {
     id: "design-474",
     title: "Hamouula — Shipping Brand Mark",
     category: "Branding",
-    image: d474.url,
+    image: "/media/859b6811-8e0c-4a56-a4d4-e04287c7adcc/design-474.webp",
   },
   {
     id: "design-475",
     title: "30 CV Templates — Store Cover",
     category: "Creative Posters",
-    image: d475.url,
+    image: "/media/980e68ed-9c33-4884-8883-9c1b08808099/design-475.webp",
   },
   {
     id: "design-476",
     title: "30 CV Templates — Store Thumbnail",
     category: "Creative Posters",
-    image: d476.url,
+    image: "/media/bd636625-65a8-44f1-901f-138893cdc66c/design-476.webp",
   },
   {
     id: "design-477",
     title: "MouSaSAT — Real SAT: Vocabulary in Context",
     category: "MouSaSAT Showcase",
-    image: d477.url,
+    image: "/media/7416ac23-d514-46d9-966e-2f3c8c3c895d/design-477.webp",
   },
   {
     id: "design-478",
     title: "NASA Space Apps Shebeen El-Kom — Synexis Team Card",
     category: "Creative Posters",
-    image: d478.url,
+    image: "/media/259b6b5a-e5b2-4a3b-9f92-4ec452237d9f/design-478.webp",
   },
 ];
 

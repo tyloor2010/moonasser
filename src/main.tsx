@@ -26,7 +26,6 @@ if (
     requestAnimationFrame(raf);
   };
   requestAnimationFrame(raf);
-  (window as unknown as { __lenis?: Lenis }).__lenis = lenis;
 }
 
 createRoot(document.getElementById("root")!).render(<App />);

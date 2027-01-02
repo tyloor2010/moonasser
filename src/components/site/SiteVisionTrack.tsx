@@ -7,46 +7,40 @@ import {
   DialogDescription,
   DialogTitle,
 } from "@/components/ui/dialog";
-import device from "@/assets/vision-box/device-detail.webp.asset.json";
-import overview from "@/assets/vision-box/overview.webp.asset.json";
-import assembly from "@/assets/vision-box/assembly.webp.asset.json";
-import exploded from "@/assets/vision-box/exploded-assembly.webp.asset.json";
-import cad from "@/assets/vision-box/cad-views.webp.asset.json";
-import blueprint from "@/assets/vision-box/shell-blueprint.webp.asset.json";
 
 const drawings = [
   {
-    src: device.url,
+    src: "/media/87fcdaf6-c274-4cb4-b2ba-d281fdef7729/vision-box-device-detail.webp",
     title: "Vision Box",
     detail: "Hardware concept · ESP32-CAM / OV2640",
     alt: "Vision Box smart-camera hardware concept",
   },
   {
-    src: overview.url,
+    src: "/media/532eb448-c185-4b03-9432-c31bc7c9cc8b/vision-box-overview.webp",
     title: "Vision Box",
     detail: "Smart vision unit · ESP32-CAM edition",
     alt: "Vision Box hardware concept, component breakdown and capture-to-alert workflow",
   },
   {
-    src: assembly.url,
+    src: "/media/64b3d433-02d9-4ed2-9b56-f9d6f40cece9/vision-box-assembly.webp",
     title: "Inside the build",
     detail: "Assembly sequence",
     alt: "Vision Box assembly diagram showing the enclosure, battery, camera and front cover",
   },
   {
-    src: exploded.url,
+    src: "/media/f94855b2-7545-44f0-952f-9e67d4100473/vision-box-exploded-assembly.webp",
     title: "Every layer, exposed",
     detail: "Exploded assembly",
     alt: "Exploded Vision Box design showing internal component placement and mounting screws",
   },
   {
-    src: cad.url,
+    src: "/media/7ddc805f-21e4-43d5-9d78-8e7ab564b1ba/vision-box-cad-views.webp",
     title: "From sketch to shell",
     detail: "CAD design views",
     alt: "Vision Box enclosure design in perspective, internal and side views",
   },
   {
-    src: blueprint.url,
+    src: "/media/5a574651-ac61-4e91-9346-c19ae26d5d0b/vision-box-shell-blueprint.webp",
     title: "Designed from the inside out",
     detail: "Enclosure blueprint",
     alt: "Vision Box enclosure blueprint with battery bay, mounting recess and cross-section",

@@ -1,4 +1,3 @@
-import maStudioCover from "@/assets/ma-studio/cover.png.asset.json";
 
 const SiteMAStudio = () => (
   <section
@@ -19,7 +18,7 @@ const SiteMAStudio = () => (
         </p>
       </div>
       <img
-        src={maStudioCover.url}
+        src={"/media/d78f5b10-e14b-476d-94d0-97a164e4c907/ma-studio-cover.png"}
         alt="MA Studio — super. digital."
         width={1648}
         height={624}

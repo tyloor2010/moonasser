@@ -1,13 +1,6 @@
 import siderEduLogo from "@/assets/projects/sideredu-logo.webp";
 import mousasatLogo from "@/assets/projects/mousasat-logo.webp";
-import realsatprepLogoAsset from "@/assets/projects/realsatprep-logo-yellow.webp.asset.json";
 import siderIgcseLogo from "@/assets/projects/siderigcse-logo.webp";
-import stemEduLogoAsset from "@/assets/projects/stem-edu-logo.webp.asset.json";
-import synexisAsset from "@/assets/projects/synexis-logo-black.webp.asset.json";
-import stemEgyptHubAsset from "@/assets/projects/stem-egypt-hub.webp.asset.json";
-import visiontrackAsset from "@/assets/projects/visiontrack-ai-logo.jpg.asset.json";
-import visiontrackV2Asset from "@/assets/projects/visiontrack-ai-v2-logo.png.asset.json";
-import fieldwiseAsset from "@/assets/projects/fieldwise-logo.webp.asset.json";
 
 export type Project = {
   title: string;
@@ -77,7 +70,7 @@ export const PROJECTS: Project[] = [
       "Real practice, real prep — a hub for serious SAT preparation.",
     detailedDescription:
       "Real SAT Prep brings practice and preparation together in one place. Built from scratch with a bold, energetic identity that matches how it feels to actually improve your score.",
-    image: realsatprepLogoAsset.url,
+    image: "/media/f349c5d4-a006-46ed-b49c-e94d08b114f2/realsatprep-logo-yellow.webp",
     imageBg: "bg-white",
     link: "https://realsatprep.com",
     tools: ["React", "TypeScript", "Web Platform"],
@@ -90,7 +83,7 @@ export const PROJECTS: Project[] = [
       "Sider IGCSE is a friendly learning companion for IGCSE students, with a playful mascot-led design that makes revision feel less like a chore and more like a game.",
     image: siderIgcseLogo,
     imageBg: "bg-white",
-    link: "https://siderigcse.lovable.app/",
+    link: "https://moonasser.site/",
     tools: ["React", "TypeScript", "Web Platform"],
   },
   {
@@ -100,9 +93,9 @@ export const PROJECTS: Project[] = [
       "A STEM learning hub for Egyptian secondary students — lessons, question banks, and e-exams.",
     detailedDescription:
       "STEM Egypt Hub is an online learning platform for secondary students in Egypt — curriculum-aligned content, video lessons, live classes, a question bank, e-exams, and progress reports for parents.",
-    image: stemEgyptHubAsset.url,
+    image: "/media/071c9df9-4f55-4fb1-a02e-f42d54eeb654/stem-egypt-hub.webp",
     imageBg: "bg-white",
-    link: "https://stem-egypt-hub.lovable.app/",
+    link: "https://moonasser.site/",
     tools: ["React", "TypeScript", "Web Platform"],
   },
   {
@@ -112,7 +105,7 @@ export const PROJECTS: Project[] = [
       "Step by step to your future — an education platform for guided learning.",
     detailedDescription:
       "Step Education is an education platform built around one idea: move forward step by step. I designed and built the experience so learners can follow a clear, simple path — step by step to their future.",
-    image: stemEduLogoAsset.url,
+    image: "/media/8efa1931-e234-424a-b845-aa957e450e64/stem-edu-logo.webp",
     imageBg: "bg-white",
     tools: ["React", "TypeScript", "Web Platform"],
   },
@@ -123,7 +116,7 @@ export const PROJECTS: Project[] = [
       "NASA Space Apps Challenge 2026 — Lunar Landing Site Navigator.",
     detailedDescription:
       "Synexis is my NASA Space Apps Challenge 2026 project: a Lunar Landing Site Navigator. Pick a different site and a different date, and see a different window to the Sun and Earth — built on JPL Horizons data, lunar coordinates and source-traceable results.",
-    image: synexisAsset.url,
+    image: "/media/f4dae8ed-0c77-4d45-b31b-8cc9070c6432/synexis-logo-black.webp",
     imageBg: "bg-black",
     imageFit: "contain",
     link: "https://synexiss.site/",
@@ -135,7 +128,7 @@ export const PROJECTS: Project[] = [
     description: "Scientific data, in the farmer's hands.",
     detailedDescription:
       "FieldWise is my NASA project for farmers. It combines NASA climate data, weather, soil and crop needs with each farmer's own priorities — so they can choose the right crop for the right field, and not lose a season to bad timing.",
-    image: fieldwiseAsset.url,
+    image: "/media/49e8d917-9fcb-4699-a19d-05680af12dd5/fieldwise-logo.webp",
     imageBg: "bg-white",
     link: "https://fieldwise-project.vercel.app/",
     tools: ["NASA Data", "Climate & Soil", "AgriTech"],

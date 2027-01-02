@@ -1,16 +1,12 @@
 import { useRef, useState } from "react";
 import { ChevronLeft, ChevronRight } from "lucide-react";
 import Reveal from "./Reveal";
-import d469 from "@/assets/designs/design-469.webp.asset.json";
-import d470 from "@/assets/designs/design-470.webp.asset.json";
-import d471 from "@/assets/designs/design-471.webp.asset.json";
-import d472 from "@/assets/designs/design-472.webp.asset.json";
 
 const LOOKS = [
-  { no: "01", name: "Moonasser", img: d469.url },
-  { no: "02", name: "Eng. Ahmed El-Monayer", img: d470.url },
-  { no: "03", name: "Mohammed Sayyadn", img: d471.url },
-  { no: "04", name: "Ahmed Ibrahim", img: d472.url },
+  { no: "01", name: "Moonasser", img: "/media/0134686c-bec0-4b60-9908-64ba7b2f7c2c/design-469.webp" },
+  { no: "02", name: "Eng. Ahmed El-Monayer", img: "/media/478d5ac4-e7d4-4dd0-83e7-e217ad02820e/design-470.webp" },
+  { no: "03", name: "Mohammed Sayyadn", img: "/media/7c733976-9b74-41f4-b133-503cce7c40db/design-471.webp" },
+  { no: "04", name: "Ahmed Ibrahim", img: "/media/3ac9f6d3-6e89-42bb-9811-85b25fcccbdb/design-472.webp" },
 ];
 
 const SiteApparel = () => {

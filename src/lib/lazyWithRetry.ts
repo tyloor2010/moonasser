@@ -26,7 +26,3 @@ export const lazyWithRetry = <T extends ComponentType>(
       throw error;
     }
   });
-
-export const prefetch = (factory: () => Promise<unknown>) => {
-  factory().catch(() => {});
-};

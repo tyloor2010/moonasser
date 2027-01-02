@@ -11,127 +11,49 @@ import {
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import ScrollReveal from "./ScrollReveal";
-import siderLaunch from "@/assets/videos/sider-launch-reel_v2.mp4.asset.json";
-import mousasatLaunch from "@/assets/videos/WhatsApp_Video_2026-10-29_at_4.33.48_PM.mp4.asset.json";
-import synexisPres from "@/assets/videos/synexis-presentation-v2.mp4.asset.json";
-import synexisPresPoster from "@/assets/videos/posters/synexis-presentation-v2.jpg.asset.json";
-import synexisEg from "@/assets/videos/synexis-egyptian-presentation-v2.mp4.asset.json";
-import synexisEgPoster from "@/assets/videos/posters/synexis-egyptian-presentation-v2.jpg.asset.json";
-import synexisFilm from "@/assets/videos/synexis-cinematic-film.mp4.asset.json";
-import synexisFilmPoster from "@/assets/videos/posters/synexis-cinematic-film.jpg.asset.json";
-import wbiVid from "@/assets/videos/website-builds-itself.mp4.asset.json";
-import wbiPoster from "@/assets/videos/posters/website-builds-itself.jpg.asset.json";
-import vtFilmOld from "@/assets/videos/visiontrack-itc2027-film.mp4.asset.json";
-import vtFilmOldPoster from "@/assets/videos/posters/visiontrack-itc2027-film.jpg.asset.json";
-import vtFilm from "@/assets/videos/visiontrack-itc2027-new-film.mp4.asset.json";
-import vtFilmPoster from "@/assets/videos/posters/visiontrack-itc2027-new-film.jpg.asset.json";
-import vtIsef from "@/assets/videos/visiontrack-isef2026-ecosystem-film.mp4.asset.json";
-import vtIsefPoster from "@/assets/videos/posters/visiontrack-isef2026-ecosystem-film.jpg.asset.json";
-import vtSwarm from "@/assets/videos/visiontrack-swarm-v3.mp4.asset.json";
-import vtSwarmPoster from "@/assets/videos/posters/visiontrack-swarm-v3.jpg.asset.json";
-import fieldwiseEn from "@/assets/videos/fieldwise-nasa-english.mp4.asset.json";
-import fieldwiseEnPoster from "@/assets/videos/posters/fieldwise-nasa-english.jpg.asset.json";
-import fieldwiseEg from "@/assets/videos/fieldwise-nasa-egyptian.mp4.asset.json";
-import fieldwiseEgPoster from "@/assets/videos/posters/fieldwise-nasa-egyptian.jpg.asset.json";
-import fireLaunch from "@/assets/videos/fireharmonize-instagram-launch-clean.mp4.asset.json";
-import visionLaunch from "@/assets/videos/visiontrack-ai-instagram-launch.mp4.asset.json";
-import personalLaunch from "@/assets/videos/mohamed-nasser-launch-reel-v3.mp4.asset.json";
-import siderLaunchPoster from "@/assets/videos/posters/sider-launch-reel_v2.jpg.asset.json";
-import mousasatLaunchPoster from "@/assets/videos/posters/WhatsApp_Video_2026-10-29_at_4.33.48_PM-frame.jpg.asset.json";
-import fireLaunchPoster from "@/assets/videos/posters/fireharmonize-instagram-launch-clean.jpg.asset.json";
-import visionLaunchPoster from "@/assets/videos/posters/visiontrack-ai-instagram-launch.jpg.asset.json";
-import personalLaunchPoster from "@/assets/videos/posters/mohamed-nasser-launch-reel-v3.jpg.asset.json";
 
-import mousasatIntro from "@/assets/videos/Mousasat_Intro.mp4.asset.json";
-import mousasatOutro from "@/assets/videos/Mousasat_Outro.mp4.asset.json";
-import coforgeAi from "@/assets/videos/Coforge_Ai_Model_By_Mohamed_Nasser.mp4.asset.json";
-import itcIntro from "@/assets/videos/ITC_2026_Animation_Intro_By_Mohamed_Nasser.mp4.asset.json";
-import povReel from "@/assets/videos/Mohamed_Nasser_Pov_Reel.mp4.asset.json";
-import reel1 from "@/assets/videos/Mohamed_Nasser_Reel.mp4.asset.json";
-import reel2 from "@/assets/videos/Mohamed_Nasser_Reel-2.mp4.asset.json";
-import websitePreview from "@/assets/videos/Mohamed_Nasser_Website_Preview.mp4.asset.json";
-import mooTeam from "@/assets/videos/Moo_Team_Site_Overview.mp4.asset.json";
-import vesionTrack from "@/assets/videos/Vesion_Track_Ai_ITC_2026_Version.mp4.asset.json";
-import realSatPrep from "@/assets/videos/RealSATPrep_Intro.mp4.asset.json";
-import stemerZone from "@/assets/videos/StemerZone.mp4.asset.json";
-import mousasatStory from "@/assets/videos/mousasat-story-portrait.mp4.asset.json";
-import mousasatStoryV2 from "@/assets/videos/mousasat-story-v2.mp4.asset.json";
-import whatsappVideo from "@/assets/videos/whatsapp-video-2026.mp4.asset.json";
-import exteriorWalkthrough from "@/assets/videos/exterior-walkthrough.mp4.asset.json";
-import mousasatStoryIii from "@/assets/videos/mousasat-story-iii.mp4.asset.json";
-import visionTrackStopMotion from "@/assets/videos/Vision_Track_StopMotion.mp4.asset.json";
-import visionTrackFarewell from "@/assets/videos/Vision_Track_Farewell_StopMotion.mp4.asset.json";
-import visionTrackShort from "@/assets/videos/Vision_Track_Short_9x16.mp4.asset.json";
-import mousaSatAnimated from "@/assets/videos/MousaSAT_animated.mp4.asset.json";
-import mousaSatV2 from "@/assets/videos/MousaSAT_v2.mp4.asset.json";
-import visionTrackReelV2 from "@/assets/videos/VisionTrack_AI_reel_v2.mp4.asset.json";
-import desertJumpReel from "@/assets/videos/desert-jump-reel.webm.asset.json";
-import desertJumpPoster from "@/assets/videos/posters/desert-jump-reel.jpg.asset.json";
-import poster22 from "@/assets/videos/posters/VisionTrack_AI_reel_v2.jpg.asset.json";
 
-import poster0 from "@/assets/videos/posters/Coforge_Ai_Model_By_Mohamed_Nasser.jpg.asset.json";
-import poster1 from "@/assets/videos/posters/ITC_2026_Animation_Intro_By_Mohamed_Nasser.jpg.asset.json";
-import poster2 from "@/assets/videos/posters/Mohamed_Nasser_Pov_Reel.jpg.asset.json";
-import poster3 from "@/assets/videos/posters/Mohamed_Nasser_Reel-2.jpg.asset.json";
-import poster4 from "@/assets/videos/posters/Mohamed_Nasser_Reel.jpg.asset.json";
-import poster5 from "@/assets/videos/posters/Mohamed_Nasser_Website_Preview.jpg.asset.json";
-import poster6 from "@/assets/videos/posters/Moo_Team_Site_Overview.jpg.asset.json";
-import poster7 from "@/assets/videos/posters/Mousasat_Intro.jpg.asset.json";
-import poster8 from "@/assets/videos/posters/Mousasat_Outro.jpg.asset.json";
-import poster9 from "@/assets/videos/posters/RealSATPrep_Intro.jpg.asset.json";
-import poster10 from "@/assets/videos/posters/StemerZone.jpg.asset.json";
-import poster11 from "@/assets/videos/posters/Vesion_Track_Ai_ITC_2026_Version.jpg.asset.json";
-import poster12 from "@/assets/videos/posters/mousasat-story-portrait.jpg.asset.json";
-import poster13 from "@/assets/videos/posters/mousasat-story-v2.jpg.asset.json";
-import poster14 from "@/assets/videos/posters/whatsapp-video-2026.jpg.asset.json";
-import poster15 from "@/assets/videos/posters/exterior-walkthrough.jpg.asset.json";
-import poster16 from "@/assets/videos/posters/mousasat-story-iii.jpg.asset.json";
-import poster17 from "@/assets/videos/posters/Vision_Track_StopMotion.jpg.asset.json";
-import poster19 from "@/assets/videos/posters/Vision_Track_Farewell_StopMotion.jpg.asset.json";
-import poster18 from "@/assets/videos/posters/Vision_Track_Short_9x16.jpg.asset.json";
-import poster20 from "@/assets/videos/posters/MousaSAT_animated.jpg.asset.json";
-import poster21 from "@/assets/videos/posters/MousaSAT_v2.jpg.asset.json";
 
 const posters: Record<string, string> = {
-  Coforge_Ai_Model_By_Mohamed_Nasser: poster0.url,
-  ITC_2026_Animation_Intro_By_Mohamed_Nasser: poster1.url,
-  Mohamed_Nasser_Pov_Reel: poster2.url,
-  "Mohamed_Nasser_Reel-2": poster3.url,
-  Mohamed_Nasser_Reel: poster4.url,
-  Mohamed_Nasser_Website_Preview: poster5.url,
-  Moo_Team_Site_Overview: poster6.url,
-  Mousasat_Intro: poster7.url,
-  Mousasat_Outro: poster8.url,
-  RealSATPrep_Intro: poster9.url,
-  StemerZone: poster10.url,
-  Vesion_Track_Ai_ITC_2026_Version: poster11.url,
-  "mousasat-story-portrait": poster12.url,
-  "mousasat-story-v2": poster13.url,
-  "whatsapp-video-2026": poster14.url,
-  "exterior-walkthrough": poster15.url,
-  "mousasat-story-iii": poster16.url,
-  Vision_Track_StopMotion: poster17.url,
-  Vision_Track_Farewell_StopMotion: poster19.url,
-  Vision_Track_Short_9x16: poster18.url,
-  MousaSAT_animated: poster20.url,
-  MousaSAT_v2: poster21.url,
-  VisionTrack_AI_reel_v2: poster22.url,
-  "desert-jump-reel": desertJumpPoster.url,
-  "sider-launch-reel_v2": siderLaunchPoster.url,
-  "WhatsApp_Video_2026-10-29_at_4.33.48_PM": mousasatLaunchPoster.url,
-  "fireharmonize-instagram-launch-clean": fireLaunchPoster.url,
-  "synexis-presentation-v2": synexisPresPoster.url,
-  "synexis-egyptian-presentation-v2": synexisEgPoster.url,
-  "synexis-cinematic-film": synexisFilmPoster.url,
-  "visiontrack-itc2027-film": vtFilmOldPoster.url,
-  "visiontrack-itc2027-new-film": vtFilmPoster.url,
-  "visiontrack-isef2026-ecosystem-film": vtIsefPoster.url,
-  "visiontrack-swarm-v3": vtSwarmPoster.url,
-  "fieldwise-nasa-english": fieldwiseEnPoster.url,
-  "fieldwise-nasa-egyptian": fieldwiseEgPoster.url,
-  "visiontrack-ai-instagram-launch": visionLaunchPoster.url,
-  "mohamed-nasser-launch-reel-v3": personalLaunchPoster.url,
-  "website-builds-itself": wbiPoster.url,
+  Coforge_Ai_Model_By_Mohamed_Nasser: "/media/bb5d30bf-4306-4435-abff-89aec243c112/Coforge_Ai_Model_By_Mohamed_Nasser.jpg",
+  ITC_2026_Animation_Intro_By_Mohamed_Nasser: "/media/8f5bb9bc-8de5-4d9c-a7c4-114a778a620d/ITC_2026_Animation_Intro_By_Mohamed_Nasser.jpg",
+  Mohamed_Nasser_Pov_Reel: "/media/9d9ba8eb-e916-4048-80f3-5d6d986da8e1/Mohamed_Nasser_Pov_Reel.jpg",
+  "Mohamed_Nasser_Reel-2": "/media/fbe70b21-f10b-4f02-9335-e733f185bbc0/Mohamed_Nasser_Reel-2.jpg",
+  Mohamed_Nasser_Reel: "/media/fa8ad036-dba6-4576-8bba-958f34f2a0b2/Mohamed_Nasser_Reel.jpg",
+  Mohamed_Nasser_Website_Preview: "/media/38e53bc2-0c38-40e1-91c8-1dad343c8911/Mohamed_Nasser_Website_Preview.jpg",
+  Moo_Team_Site_Overview: "/media/fcf2a792-1f76-475f-885d-b4a8de84c225/Moo_Team_Site_Overview.jpg",
+  Mousasat_Intro: "/media/0ddabcc6-5c6e-446b-ac72-5d70fd171059/Mousasat_Intro.jpg",
+  Mousasat_Outro: "/media/83177d55-2207-4be3-afe2-94395dd0f030/Mousasat_Outro.jpg",
+  RealSATPrep_Intro: "/media/a26e8c60-ad0f-40a2-a7cd-ca3952894625/RealSATPrep_Intro.jpg",
+  StemerZone: "/media/808b2a62-5484-40d8-ae4c-0fe19fd34e55/StemerZone.jpg",
+  Vesion_Track_Ai_ITC_2026_Version: "/media/9237c1a1-aa30-40db-aa61-2a1aff26b406/Vesion_Track_Ai_ITC_2026_Version.jpg",
+  "mousasat-story-portrait": "/media/ad194cfe-b20f-4af6-a6c5-a7a70fb34010/mousasat-story-portrait.jpg",
+  "mousasat-story-v2": "/media/101d4f19-5775-4a4b-baa8-910bbaf22423/mousasat-story-v2.jpg",
+  "whatsapp-video-2026": "/media/e8b71837-e94b-4edf-be94-1a82322f3500/whatsapp-video-2026.jpg",
+  "exterior-walkthrough": "/media/65a52420-e2c4-4190-911c-01c773f4882c/exterior-walkthrough.jpg",
+  "mousasat-story-iii": "/media/5458ec9c-3e5d-4c29-9478-1d4ae02619f7/mousasat-story-iii.jpg",
+  Vision_Track_StopMotion: "/media/568fe2f4-8a3d-4d41-827f-63247b558268/Vision_Track_StopMotion.jpg",
+  Vision_Track_Farewell_StopMotion: "/media/6e63e92a-6546-4d3d-9fd5-6cf9502a3949/Vision_Track_Farewell_StopMotion.jpg",
+  Vision_Track_Short_9x16: "/media/9c864b9c-9120-48dd-9e2d-2e09123962d4/Vision_Track_Short_9x16.jpg",
+  MousaSAT_animated: "/media/8a567004-6b75-4618-bb20-5ed6decaabd4/MousaSAT_animated.jpg",
+  MousaSAT_v2: "/media/a68668b8-1ae7-41c0-af38-641488f65559/MousaSAT_v2.jpg",
+  VisionTrack_AI_reel_v2: "/media/6fe4d577-d977-44cb-b8c3-b553af89e809/VisionTrack_AI_reel_v2.jpg",
+  "desert-jump-reel": "/media/b1ae6bdf-39d9-495b-a234-2370123de323/desert-jump-reel.jpg",
+  "sider-launch-reel_v2": "/media/885476d1-0e3c-4f65-9435-d577fae4bd12/sider-launch-reel_v2.jpg",
+  "WhatsApp_Video_2026-10-29_at_4.33.48_PM": "/media/6c503c61-3c35-40af-ac03-178cf4aef212/WhatsApp_Video_2026-10-29_at_4.33.48_PM-frame.jpg",
+  "fireharmonize-instagram-launch-clean": "/media/2dadc45b-358e-4d54-ba08-f4ccedc8d175/fireharmonize-instagram-launch-clean.jpg",
+  "synexis-presentation-v2": "/media/377649ef-3991-4d4c-9b80-fad8017e474e/synexis-presentation-v2.jpg",
+  "synexis-egyptian-presentation-v2": "/media/d0fb4c88-7abb-4b31-8bef-e84628291777/synexis-egyptian-presentation-v2.jpg",
+  "synexis-cinematic-film": "/media/e5a877c4-bee2-4692-be95-f7a5aca7ca9f/synexis-cinematic-film.jpg",
+  "visiontrack-itc2027-film": "/media/66c79762-1220-4caf-897d-3f61f13b4fe4/visiontrack-itc2027-film.jpg",
+  "visiontrack-itc2027-new-film": "/media/9a8700cb-2b3d-4063-a53e-1b4a24d96133/visiontrack-itc2027-new-film.jpg",
+  "visiontrack-isef2026-ecosystem-film": "/media/a6abf09e-1de3-4f41-9129-7b87522f8897/visiontrack-isef2026-ecosystem-film.jpg",
+  "visiontrack-swarm-v3": "/media/837d6a66-5cdc-4e06-b85b-08bca8d565d8/visiontrack-swarm-v3.jpg",
+  "fieldwise-nasa-english": "/media/8463dc4b-e777-42d3-9ab0-0058814721c3/fieldwise-nasa-english.jpg",
+  "fieldwise-nasa-egyptian": "/media/04a091e7-96e4-4174-8b50-dee467eccbb1/fieldwise-nasa-egyptian.jpg",
+  "visiontrack-ai-instagram-launch": "/media/76bfa41e-6e2c-402c-92f5-c0552453fb73/visiontrack-ai-instagram-launch.jpg",
+  "mohamed-nasser-launch-reel-v3": "/media/ca0993c0-c9fa-43a2-b0b0-55dc59a2220b/mohamed-nasser-launch-reel-v3.jpg",
+  "website-builds-itself": "/media/d3de2753-d44c-49d0-bf37-411fb437edeb/website-builds-itself.jpg",
 };
 
 type VideoItem = {
@@ -149,7 +71,7 @@ const allVideos: VideoItem[] = [
     category: "Cinematic",
     description:
       "The VisionTrack AI film for ITC 2027 — the full story in just over three minutes.",
-    src: vtFilmOld.url,
+    src: "/media/a7718a92-5d14-472e-87d8-f614d09c8a35/visiontrack-itc2027-film.mp4",
     duration: "3:10",
   },
   {
@@ -157,7 +79,7 @@ const allVideos: VideoItem[] = [
     category: "Cinematic",
     description:
       "The new cut of the VisionTrack AI film for ITC 2027 — the full story in three minutes.",
-    src: vtFilm.url,
+    src: "/media/f8657fd0-dbad-4874-b376-a25bc81d5679/visiontrack-itc2027-new-film.mp4",
     duration: "3:00",
   },
   {
@@ -165,7 +87,7 @@ const allVideos: VideoItem[] = [
     category: "Cinematic",
     description:
       "The VisionTrack AI ecosystem film for ISEF 2026 — the whole vision, in 4K.",
-    src: vtIsef.url,
+    src: "/media/0d88d57d-adb5-4056-915f-d5cc86a82c2b/visiontrack-isef2026-ecosystem-film.mp4",
     duration: "3:30",
   },
   {
@@ -173,7 +95,7 @@ const allVideos: VideoItem[] = [
     category: "Screen Recording",
     description:
       "A full walkthrough of VisionTrack AI — intake, evidence, matching, review and reporting, start to finish.",
-    src: vtSwarm.url,
+    src: "/media/03e292cb-19ab-4eef-81ab-37084cd5bd20/visiontrack-swarm-v3.mp4",
     duration: "0:37",
   },
   {
@@ -181,7 +103,7 @@ const allVideos: VideoItem[] = [
     category: "Cinematic",
     description:
       "The Synexis cinematic film for NASA Space Apps 2026 — the Moon, the mission, the landing site.",
-    src: synexisFilm.url,
+    src: "/media/c89b033f-3ef7-4b28-8b8f-8fd4992684c2/synexis-cinematic-film.mp4",
     duration: "2:20",
   },
   {
@@ -189,14 +111,14 @@ const allVideos: VideoItem[] = [
     category: "Presentation",
     description:
       "The Synexis Lunar Landing Site Navigator, presented in one minute.",
-    src: synexisPres.url,
+    src: "/media/4f26fd0d-93ef-4f4c-a38a-0114af557b0e/synexis-presentation-v2.mp4",
     duration: "1:00",
   },
   {
     title: "Synexis — Egyptian Presentation",
     category: "Presentation",
     description: "The Synexis presentation, told in Egyptian Arabic.",
-    src: synexisEg.url,
+    src: "/media/47fa4426-25cc-45e9-8193-8d0551d8a9b6/synexis-egyptian-presentation-v2.mp4",
     duration: "2:01",
   },
   {
@@ -204,14 +126,14 @@ const allVideos: VideoItem[] = [
     category: "Cinematic",
     description:
       "FieldWise in thirty seconds — NASA climate data, weather and soil, in the farmer's hands. English voiceover with Arabic captions.",
-    src: fieldwiseEn.url,
+    src: "/media/7daf5867-c556-49c7-b17d-8f6780a8065e/fieldwise-nasa-english.mp4",
     duration: "0:30",
   },
   {
     title: "FieldWise — NASA Film (Egyptian)",
     category: "Cinematic",
     description: "The same FieldWise film, told in Egyptian Arabic.",
-    src: fieldwiseEg.url,
+    src: "/media/ce3de1b7-d9c0-47d1-8a2b-7518667f3d1c/fieldwise-nasa-egyptian.mp4",
     duration: "0:30",
   },
   {
@@ -219,7 +141,7 @@ const allVideos: VideoItem[] = [
     category: "Stop Motion",
     description:
       "The VisionTrack AI story told in stop motion — cut paper, real texture, animated one frame at a time.",
-    src: visionTrackStopMotion.url,
+    src: "/media/2a420531-385f-4422-b41b-0e7a5fa344fd/Vision_Track_StopMotion.mp4",
     duration: "1:55",
   },
   {
@@ -227,14 +149,14 @@ const allVideos: VideoItem[] = [
     category: "Stop Motion",
     description:
       "The VisionTrack AI farewell — a paper-and-frame goodbye, told one frame at a time.",
-    src: visionTrackFarewell.url,
+    src: "/media/76e417b8-29ee-4d93-ab16-77d7cc260bb3/Vision_Track_Farewell_StopMotion.mp4",
     duration: "1:28",
   },
   {
     title: "Desert Jump — Reel",
     category: "Creative Reel",
     description: "A five-second desert jump cut.",
-    src: desertJumpReel.url,
+    src: "/media/c84c76d2-cef4-46a8-826c-f3bd12e22060/desert-jump-reel.webm",
     duration: "0:05",
   },
   {
@@ -242,7 +164,7 @@ const allVideos: VideoItem[] = [
     category: "3D Showcase",
     description:
       "An architectural walkthrough — a full exterior tour of a modern house, rendered and animated.",
-    src: exteriorWalkthrough.url,
+    src: "/media/607f5366-fa8c-4cdd-8466-f557150e3751/exterior-walkthrough.mp4",
     duration: "0:28",
   },
   {
@@ -250,7 +172,7 @@ const allVideos: VideoItem[] = [
     category: "Showcase",
     description:
       "A cinematic preview of this very portfolio — the story, the chapters, the craft.",
-    src: websitePreview.url,
+    src: "/media/406dba4c-e48f-42bd-ae82-c8a363eb6c52/Mohamed_Nasser_Website_Preview.mp4",
     duration: "0:19",
   },
   {
@@ -258,7 +180,7 @@ const allVideos: VideoItem[] = [
     category: "Motion Showcase",
     description:
       "A luxury motion piece — a website assembling itself piece by piece, from blank canvas to finished page.",
-    src: wbiVid.url,
+    src: "/media/e3c1cab0-a709-481f-b950-108d4487e4ef/website-builds-itself.mp4",
     duration: "0:30",
   },
   {
@@ -266,7 +188,7 @@ const allVideos: VideoItem[] = [
     category: "Motion Showcase",
     description:
       "A full walkthrough of the Moo Team website — every section, every interaction, captured in motion.",
-    src: mooTeam.url,
+    src: "/media/d5a5d5b0-579d-462b-b85b-5fbc896a57f3/Moo_Team_Site_Overview.mp4",
     duration: "0:48",
   },
   {
@@ -274,7 +196,7 @@ const allVideos: VideoItem[] = [
     category: "Project Showcase",
     description:
       "A full look at StemerZone in motion — the interface, the flow, the feel.",
-    src: stemerZone.url,
+    src: "/media/880471b5-60f3-40bd-be69-4fc0a023598e/StemerZone.mp4",
     duration: "0:20",
   },
   {
@@ -282,7 +204,7 @@ const allVideos: VideoItem[] = [
     category: "Personal Reel",
     description:
       "A quick-cut personal reel — who I am, what I build, and the energy behind it.",
-    src: reel1.url,
+    src: "/media/adfbe7f0-4d17-4f67-9559-2f5e86e293f0/Mohamed_Nasser_Reel.mp4",
     duration: "0:24",
   },
   {
@@ -290,7 +212,7 @@ const allVideos: VideoItem[] = [
     category: "Personal Reel",
     description:
       "Second cut of the reel — different pace, same story: a builder in motion.",
-    src: reel2.url,
+    src: "/media/9291c40b-ac98-4e4c-b820-e74916f37ca8/Mohamed_Nasser_Reel-2.mp4",
     duration: "0:24",
   },
   {
@@ -298,7 +220,7 @@ const allVideos: VideoItem[] = [
     category: "AI Project",
     description:
       "An animated showcase of the Coforge AI model I built — concept to interface.",
-    src: coforgeAi.url,
+    src: "/media/bdbfe100-4599-4e05-afba-07e21fe41cb6/Coforge_Ai_Model_By_Mohamed_Nasser.mp4",
     duration: "0:18",
   },
   {
@@ -306,7 +228,7 @@ const allVideos: VideoItem[] = [
     category: "Motion Design",
     description:
       "The animated intro I designed for ITC 2026 — bold type, sharp timing.",
-    src: itcIntro.url,
+    src: "/media/a35d73a4-1100-4672-b1a5-857e9a241e52/ITC_2026_Animation_Intro_By_Mohamed_Nasser.mp4",
     duration: "0:16",
   },
   {
@@ -314,7 +236,7 @@ const allVideos: VideoItem[] = [
     category: "Motion Design",
     description:
       "The extended version track for AI ITC 2026 — nearly two minutes of motion, built end to end.",
-    src: vesionTrack.url,
+    src: "/media/ac38c350-7654-4015-885c-1bc3420a5b23/Vesion_Track_Ai_ITC_2026_Version.mp4",
     duration: "1:56",
   },
   {
@@ -322,7 +244,7 @@ const allVideos: VideoItem[] = [
     category: "Personal Reel",
     description:
       "A point-of-view reel — a day in the life of a student who builds.",
-    src: povReel.url,
+    src: "/media/a2e5a96c-14bd-4e89-8eea-210610919bd2/Mohamed_Nasser_Pov_Reel.mp4",
     duration: "0:12",
   },
   {
@@ -330,7 +252,7 @@ const allVideos: VideoItem[] = [
     category: "Motion Design",
     description:
       "The intro animation for RealSATPrep — ten seconds that open the experience.",
-    src: realSatPrep.url,
+    src: "/media/8abb7880-24b4-49d7-bb44-73cdb3aa48c8/RealSATPrep_Intro.mp4",
     duration: "0:10",
   },
   {
@@ -338,14 +260,14 @@ const allVideos: VideoItem[] = [
     category: "Motion Design",
     description:
       "The opening sting for MouSaSAT — five seconds that set the tone.",
-    src: mousasatIntro.url,
+    src: "/media/8c087721-c6a9-4bfc-b50c-9df81113e1e9/Mousasat_Intro.mp4",
     duration: "0:05",
   },
   {
     title: "MouSaSAT — Outro",
     category: "Motion Design",
     description: "The closing sting for MouSaSAT — a clean sign-off.",
-    src: mousasatOutro.url,
+    src: "/media/205b486e-9256-4b50-af72-70443a05e79e/Mousasat_Outro.mp4",
     duration: "0:05",
   },
   {
@@ -353,7 +275,7 @@ const allVideos: VideoItem[] = [
     category: "Personal Reel",
 
     description: "A three-second hit — straight to the point.",
-    src: whatsappVideo.url,
+    src: "/media/53213b62-a66c-4a9d-b85a-f2b00a658e5e/whatsapp-video-2026.mp4",
     duration: "0:03",
     portrait: true,
   },
@@ -361,7 +283,7 @@ const allVideos: VideoItem[] = [
     title: "MouSaSAT — Story",
     category: "Motion Design",
     description: "MouSaSAT — portrait story.",
-    src: mousasatStory.url,
+    src: "/media/a2aadc55-9318-432b-ad82-810cdb9446ea/mousasat-story-portrait.mp4",
     duration: "0:19",
     portrait: true,
   },
@@ -369,7 +291,7 @@ const allVideos: VideoItem[] = [
     title: "MouSaSAT — Story II",
     category: "Motion Design",
     description: "MouSaSAT — second story cut.",
-    src: mousasatStoryV2.url,
+    src: "/media/b5c5f87a-eaa7-456f-9923-288dd68c671c/mousasat-story-v2.mp4",
     duration: "0:19",
     portrait: true,
   },
@@ -377,7 +299,7 @@ const allVideos: VideoItem[] = [
     title: "MouSaSAT — Story III",
     category: "Motion Design",
     description: "MouSaSAT — third story cut.",
-    src: mousasatStoryIii.url,
+    src: "/media/b671779b-6d17-45e7-9329-6dec71d27d43/mousasat-story-iii.mp4",
     duration: "0:34",
     portrait: true,
   },
@@ -386,7 +308,7 @@ const allVideos: VideoItem[] = [
     category: "Stop Motion",
     description:
       "The VisionTrack AI story in a vertical cut — made for the phone, one frame at a time.",
-    src: visionTrackShort.url,
+    src: "/media/340c7cbf-ddf3-456a-a7ca-d5424d761d89/Vision_Track_Short_9x16.mp4",
     duration: "0:56",
     portrait: true,
   },
@@ -395,7 +317,7 @@ const allVideos: VideoItem[] = [
     category: "Motion Design",
     description:
       "The animated MouSaSAT guide — the SAT story, told frame by frame.",
-    src: mousaSatAnimated.url,
+    src: "/media/73da62d9-03bd-446f-9888-70275c6fa726/MousaSAT_animated.mp4",
     duration: "0:18",
     portrait: true,
   },
@@ -404,7 +326,7 @@ const allVideos: VideoItem[] = [
     category: "Motion Design",
     description:
       "The MouSaSAT story continues — another animated cut, made for the phone.",
-    src: mousaSatV2.url,
+    src: "/media/ce25929b-60d0-4250-9922-2704316d66ff/MousaSAT_v2.mp4",
     duration: "0:18",
     portrait: true,
   },
@@ -413,7 +335,7 @@ const allVideos: VideoItem[] = [
     category: "Motion Design",
     description:
       "The VisionTrack AI v2 reel — search, match, and find them faster, cut for the phone.",
-    src: visionTrackReelV2.url,
+    src: "/media/8c8e4040-8acc-4918-9cdb-2d3ccced012a/VisionTrack_AI_reel_v2.mp4",
     duration: "0:50",
     portrait: true,
   },
@@ -421,7 +343,7 @@ const allVideos: VideoItem[] = [
     title: "SiderEdu — Launch Reel",
     category: "Motion Design",
     description: "The SiderEdu launch, in a vertical reel.",
-    src: siderLaunch.url,
+    src: "/media/708dacd5-c9bb-4230-bef5-b7ea2d0a68d3/sider-launch-reel_v2.mp4",
     duration: "0:16",
     portrait: true,
   },
@@ -430,7 +352,7 @@ const allVideos: VideoItem[] = [
     category: "Motion Design",
     description:
       "A vertical showcase of MouSaSAT practice questions and exams.",
-    src: mousasatLaunch.url,
+    src: "/media/389a520e-2cc4-4470-ad30-d53849821161/WhatsApp_Video_2026-10-29_at_4.33.48_PM.mp4",
     duration: "0:18",
     portrait: true,
   },
@@ -438,7 +360,7 @@ const allVideos: VideoItem[] = [
     title: "FireHarmonize — Launch Reel",
     category: "Motion Design",
     description: "The FireHarmonize Instagram launch reel.",
-    src: fireLaunch.url,
+    src: "/media/54b0da5b-a14d-4d2b-ba65-99f7b9cdec52/fireharmonize-instagram-launch-clean.mp4",
     duration: "0:15",
     portrait: true,
   },
@@ -446,7 +368,7 @@ const allVideos: VideoItem[] = [
     title: "VisionTrack AI — Launch Reel",
     category: "Motion Design",
     description: "The VisionTrack AI Instagram launch reel.",
-    src: visionLaunch.url,
+    src: "/media/6bd7bbb8-9816-426f-9ffc-7c3b112643e8/visiontrack-ai-instagram-launch.mp4",
     duration: "0:15",
     portrait: true,
   },
@@ -455,7 +377,7 @@ const allVideos: VideoItem[] = [
     category: "Personal Reel",
     description:
       "My projects, skills, and creative work in a thirty-second launch reel.",
-    src: personalLaunch.url,
+    src: "/media/1a1202e9-f37f-45d4-b538-72b4f529c9dc/mohamed-nasser-launch-reel-v3.mp4",
     duration: "0:30",
     portrait: true,
   },

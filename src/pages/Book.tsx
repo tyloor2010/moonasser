@@ -2,15 +2,13 @@ import { useEffect } from "react";
 import { ArrowLeft, BookOpen, Moon, Sun, Download } from "lucide-react";
 import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
-import darkBook from "@/assets/dev-field-book-dark-v3.pdf.asset.json";
-import lightBook from "@/assets/dev-field-book-light.pdf.asset.json";
 
 const editions = [
   {
     title: "Dark Edition",
     description:
       "The site-style version. Deep navy pages, blue accents, mono code blocks — made for late-night reading.",
-    href: darkBook.url,
+    href: "/media/2008455e-a8bb-4028-816e-dd30131b1b78/dev-field-book-dark-v3.pdf",
     icon: Moon,
     tag: "MATCHES THE SITE",
   },
@@ -18,7 +16,7 @@ const editions = [
     title: "Light Edition",
     description:
       "The classic version. Clean white pages, easy on the printer — made for desks and notebooks.",
-    href: lightBook.url,
+    href: "/media/098bfb2c-a229-4ba9-a909-298659a63e49/dev-field-book-light.pdf",
     icon: Sun,
     tag: "PRINT FRIENDLY",
   },

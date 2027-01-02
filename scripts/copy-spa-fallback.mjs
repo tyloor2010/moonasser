@@ -1,3 +1,11 @@
-import { copyFile } from "node:fs/promises";
+import { copyFile, mkdir } from "node:fs/promises";
 
-await copyFile("dist/index.html", "dist/404.html");
+const appShell = "dist/index.html";
+
+for (const route of ["designs", "book"]) {
+  const directory = `dist/${route}`;
+  await mkdir(directory, { recursive: true });
+  await copyFile(appShell, `${directory}/index.html`);
+}
+
+await copyFile(appShell, "dist/404.html");

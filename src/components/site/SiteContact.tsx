@@ -1,5 +1,4 @@
 import { EMAIL, SOCIALS } from "@/lib/socials";
-import resumeAsset from "@/assets/resume.pdf.asset.json";
 import Reveal from "./Reveal";
 
 const SiteContact = () => (
@@ -61,7 +60,7 @@ const SiteContact = () => (
           Gumroad Store
         </a>
         <a
-          href={resumeAsset.url}
+          href={"/media/d6d1dd25-2cf8-432a-99b7-b9bbfb3f279c/Mohamed_Nasser_Resume.pdf"}
           download="Mohamed_Nasser_Resume.pdf"
           className="rounded-md border-2 border-reel-yellow bg-reel-yellow px-3 py-1.5 text-sm font-black text-reel-ink"
         >

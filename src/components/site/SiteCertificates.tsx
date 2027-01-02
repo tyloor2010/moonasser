@@ -1,9 +1,5 @@
 import { useState } from "react";
 import Reveal from "./Reveal";
-import synexisCert from "@/assets/certs/synexis-nasa-cert.webp.asset.json";
-import itcCert from "@/assets/certs/itc-2026-visiontrack-cert.webp.asset.json";
-import nasaPersonalCert from "@/assets/certs/nasa-cert-mohamed-nasser.webp.asset.json";
-import nasaSedikCert from "@/assets/certs/nasa-cert-mohamed-nasser-sedik.webp.asset.json";
 import {
   Dialog,
   DialogContent,
@@ -24,28 +20,28 @@ const certs: Cert[] = [
     tag: "NASA Space Apps 2026",
     detail:
       "Awarded to team Synexis for outstanding participation in the 2026 NASA Space Apps Challenge.",
-    src: synexisCert.url,
+    src: "/media/5655b5a1-eda0-424f-8ae2-d2b11456f3e2/synexis-nasa-cert.webp",
   },
   {
     title: "Certificate of Appreciation",
     tag: "ITC-Egypt 2026",
     detail:
       "Outstanding performance in the ITC-Egypt 2026 competition with the Vision Track AI project.",
-    src: itcCert.url,
+    src: "/media/b8ddf72b-acb7-4353-9715-597f6dc46e7c/itc-2026-visiontrack-cert.webp",
   },
   {
     title: "Galactic Problem Solver",
     tag: "NASA Space Apps 2026 — Synexis",
     detail:
       "Personal certificate awarded to Mohamed Nasser for the 2026 NASA Space Apps Challenge with team Synexis.",
-    src: nasaPersonalCert.url,
+    src: "/media/63b6249f-269e-4ecd-92fd-0a9e6edc7834/nasa-cert-mohamed-nasser.webp",
   },
   {
     title: "Galactic Problem Solver",
     tag: "NASA Space Apps 2026 — Quartella Apex",
     detail:
       "Awarded to Mohamed Nasser Sedik for the 2026 NASA Space Apps Challenge (Giza, online) with team Quartella Apex and the FieldWise project.",
-    src: nasaSedikCert.url,
+    src: "/media/b91a04ee-8fd2-4500-a1ac-66cc0b6fab78/nasa-cert-mohamed-nasser-sedik.webp",
   },
 ];
 
